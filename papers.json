@@ -1,8 +1,33 @@
 {
-  "generated_at": "2026-11-29T15:36:17Z",
+  "generated_at": "2026-12-02T02:37:02Z",
   "source_summary": "Updated daily from Crossref using a journal watchlist plus person-focused filters, plus optional cross-domain keyword queries",
   "schema_version": "1.0",
   "papers": [
+    {
+      "id": "10.1007/s10803-026-07628-2",
+      "title": "Between Policy and Reality: Parental Experiences of Kindergarten Transition for Children With Autism in Saudi Arabia",
+      "authors": [
+        "Rahaf Alsaidalani",
+        "Salih Rakap"
+      ],
+      "journal": "Journal of Autism and Developmental Disorders",
+      "year": 2026,
+      "published_date": "2026-12-01",
+      "doi": "10.1007/s10803-026-07628-2",
+      "url": "https://doi.org/10.1007/s10803-026-07628-2",
+      "neurotype": [
+        "Autism"
+      ],
+      "domains": [
+        "Education"
+      ],
+      "tags": [
+        "access",
+        "lived experience"
+      ],
+      "abstract": "Abstract Purpose The transition to kindergarten is a critical developmental milestone that may present unique challenges for children with autism spectrum disorder and their families. Despite extensive international research, little is known about families’ experiences with this transition in Saudi Arabia. This study explored the perspectives of parents whose children with autism spectrum disorder had recently transitioned to kindergarten. Methods Semi-structured interviews were conducted with 15 parents of children with autism spectrum disorder in Saudi Arabia. The interview data were analyzed using a thematic analysis approach. Results Six themes emerged: parents’ emotional experiences, family advocacy, systemic and institutional barriers, supportive networks, parental learning and empowerment, and parents’ vision for an inclusive educational system. Many families encountered barriers, including school rejection and limited teacher preparedness to support children with autism spectrum disorder. Consequently, parents often assumed extensive advocacy roles to secure appropriate educational opportunities for their children. Conclusion The findings highlighted the need for more coord…",
+      "framing": "Mixed or transitional framing"
+    },
     {
       "id": "10.1007/s10803-026-07482-2",
       "title": "Correction: Stepped-Care Digital Gaming Intervention Enhanced Emotion Recognition in Autistic Children: A Randomized Controlled Trial",
@@ -502,6 +527,25 @@
       "framing": "Neurodiversity-informed"
     },
     {
+      "id": "10.1080/1034912x.2026.2772353",
+      "title": "A Journey of Discovery: Unveiling the Experiences of Women Diagnosed with ADHD in Emerging Adulthood",
+      "authors": [
+        "Danielle Veronica R. Mananghaya",
+        "Maria Lourdes L. Chavez"
+      ],
+      "journal": "International Journal of Disability, Development and Education",
+      "year": 2026,
+      "published_date": "2026-12-01",
+      "doi": "10.1080/1034912x.2026.2772353",
+      "url": "https://doi.org/10.1080/1034912x.2026.2772353",
+      "neurotype": [
+        "ADHD"
+      ],
+      "domains": [
+        "Education"
+      ]
+    },
+    {
       "id": "10.1177/10883576261484922",
       "title": "Increasing Self-Feeding Using Spatial Fading and Error Correction",
       "authors": [
@@ -589,6 +633,151 @@
         "Mental health"
       ],
       "abstract": "Objective: Cognitive-behavioral therapy (CBT) for attention-deficit/hyperactivity disorder (ADHD) in adults emphasize the role of dysfunctional cognitions in reinforcing and exacerbating distress and impairment. However, research supporting theorized connections between ADHD symptoms, maladaptive schemas, negative automatic thoughts (NAT; e.g., “I’m stupid”; “It’s pointless”), overly-positive avoidant thoughts (OPAT; e.g., “I have plenty of time—I’ll do it later”), and impairment is limited. Methods: The current study sought to evaluate the cognitive behavioral framework for adult ADHD in a community sample of 141 emerging adults ( M age = 19.84; 85.5% White; 72.1% female; 20% reported ADHD diagnosis), while controlling for relevant covariates (age, sex, and self-reported symptoms of anxiety and depression). Hierarchical stepwise regressions were used to test theorized relationships between ADHD symptoms, maladaptive schemas, and dysfunctional automatic thoughts, and examine how each of these are related to impairment. Results: ADHD symptoms and two maladaptive schemas (Insufficient Self-Control and Dependence/Incompetence) jointly predicted OPAT: ADHD symptoms and Insufficient Sel…"
+    },
+    {
+      "id": "10.1007/s10803-026-07625-5",
+      "title": "Atypical Switching, Not Local Bias: Divided and Focused Attention in Navon Letters Task Among ASD Participants When Salience is Controlled",
+      "authors": [
+        "Ayelet Baisa",
+        "Lilach Shalev"
+      ],
+      "journal": "Journal of Autism and Developmental Disorders",
+      "year": 2026,
+      "published_date": "2026-11-30",
+      "doi": "10.1007/s10803-026-07625-5",
+      "url": "https://doi.org/10.1007/s10803-026-07625-5",
+      "neurotype": [
+        "Autism"
+      ],
+      "framing": "Medical or diagnostic framing"
+    },
+    {
+      "id": "10.1177/25739581261512598",
+      "title": "<i>Letter:</i>\n                    Keeping the Double Empathy Problem a Progressive Research Program. On Kilgallon et al. (2026)",
+      "authors": [
+        "Constanza Ruiz-Danegger"
+      ],
+      "journal": "Autism in Adulthood",
+      "year": 2026,
+      "published_date": "2026-11-30",
+      "doi": "10.1177/25739581261512598",
+      "url": "https://doi.org/10.1177/25739581261512598",
+      "neurotype": [
+        "Autism"
+      ]
+    },
+    {
+      "id": "10.1177/13623613261506023",
+      "title": "Workplace Microaggressions Are Uniquely Associated With Symptoms of Depression and Social Anxiety Among Employed Autistic Adults",
+      "authors": [
+        "Kari L. Sherwood",
+        "Shanna K. Kattari",
+        "Jane K. Burke-Miller",
+        "Matthew J. Smith"
+      ],
+      "journal": "Autism",
+      "year": 2026,
+      "published_date": "2026-11-29",
+      "doi": "10.1177/13623613261506023",
+      "url": "https://doi.org/10.1177/13623613261506023",
+      "neurotype": [
+        "Autism"
+      ],
+      "domains": [
+        "Communication",
+        "Employment",
+        "Mental health"
+      ],
+      "abstract": "Autistic workers experience stigma in the workplace at disproportionate rates; particularly those with multiple marginalized identities. Stigma has been associated with higher rates of social maltreatment, including microaggressions. However, the relationship between microaggressions in the workplace and mental health has not been widely studied among autistic adults. The objective of the present study was to examine the prevalence of autism-related microaggressions at work and its relationship with sociodemographic characteristics and mental health symptoms. Participants included n = 167 employed autistic adults aged 18 to 61 years, with 55% female, 49% white, and 62% non-heterosexual. A negative binomial generalized linear model was run to determine the relationship between frequency of microaggressions and sociodemographic characteristics, while linear regression models were run to determine the relationship between frequency of microaggressions and symptoms of depression and social interaction anxiety. Analyses revealed that 88% of participants had experienced microaggressions at work within the past month. More frequent microaggressions were significantly associated with being…",
+      "framing": "Neurodiversity-informed"
+    },
+    {
+      "id": "10.1177/13623613261506012",
+      "title": "Acceptability and Feasibility of Bloom: A Co-Produced, Co-Facilitated Parent Programme to Enhance the Quality of Life and Well-Being of Young Autistic Children",
+      "authors": [
+        "Dawn Adams",
+        "Kathryn Ambrose",
+        "Rachael Bowen",
+        "Annette Carroll",
+        "Martin Downes",
+        "Helen Heussler",
+        "Melanie Heyworth",
+        "Jacquiline Elisabeth den Houting",
+        "Jessica Paynter",
+        "Elizabeth Pellicano",
+        "Janneke Roth",
+        "Kate Simpson"
+      ],
+      "journal": "Autism",
+      "year": 2026,
+      "published_date": "2026-11-29",
+      "doi": "10.1177/13623613261506012",
+      "url": "https://doi.org/10.1177/13623613261506012",
+      "neurotype": [
+        "Autism"
+      ],
+      "domains": [
+        "Healthcare",
+        "Quality of life"
+      ],
+      "tags": [
+        "participatory"
+      ],
+      "abstract": "Improving quality of life (QoL) and well-being is a research priority of Autistic people and the broader autism community. Despite this, few evidence-based supports explicitly focus on these outcomes. Bloom was purposefully developed to address this gap. Bloom is an eight-session, co-produced neurodiversity-affirming parent group, co-facilitated by an autistic adult and an allied health professional. Seventy-five parents of 3- to 8-year old autistic children participated in a trial to assess feasibility and acceptability. Child and parent well-being were measured at baseline, post-group (T2) and 3-month follow-up (T3). The study followed a published protocol and was preregistered; Universal Trial Number U1111-1305-0305; Australian New Zealand Clinical Trials Registry (ANZCTR) number ACTRN12624000350527. Feasibility, acceptability and retention were high. Parents attended 84.3% of sessions and reported strong session ratings (relevance: M = 93.25/100; respect: M = 96.13/100). At T2, 86.2% of parents reported improvements in their child’s well-being and 86.2% in their own well-being; these were sustained at T3. Medium effect sizes indicated improvements in child, parent and family Qo…",
+      "framing": "Neurodiversity-informed"
+    },
+    {
+      "id": "10.1177/13623613261506387",
+      "title": "Partnering With Families and Providers to Culturally Adapt a Telehealth Developmental Assessment for Latino Infants",
+      "authors": [
+        "Adriana Kaori Terol",
+        "Walter Cervantes",
+        "Gabriela Barriga Tapia",
+        "Safa Amer",
+        "Meagan R. Talbott"
+      ],
+      "journal": "Autism",
+      "year": 2026,
+      "published_date": "2026-11-29",
+      "doi": "10.1177/13623613261506387",
+      "url": "https://doi.org/10.1177/13623613261506387",
+      "neurotype": [
+        "Autism"
+      ],
+      "domains": [
+        "Communication",
+        "Healthcare",
+        "Service design"
+      ],
+      "tags": [
+        "access",
+        "communication"
+      ],
+      "abstract": "Infants with early social communication delays are at elevated likelihood for autism and are more likely to have language disorders. Early screening to identify social communication delays is essential to connect families with early supports to improve developmental outcomes. However, Spanish-speaking Latino families face disparities in access to early screening and assessment. One barrier is the lack of culturally adapted, validated screening tools. In this study, we describe the process for the cultural adaptation and translation into Spanish of the Telehealth Evaluation of Development for Infants (TEDI), a telehealth protocol to assess the social communication skills of infants 6 to 18 months old. Our approach included a two-phase process involving expert review, iterative refinement with input from community members, and pre-testing with 10 Spanish-speaking caregiver-child dyads. Findings indicated feasibility and acceptability of the resulting assessment protocol, the TEDI-Español (TEDI-Es). Psychometric testing is a critical next step to evaluate the clinical validity of the TEDI-Es. TEDI-Es has the potential to address a critical gap in early autism screening for Spanish-spe…"
+    },
+    {
+      "id": "10.1177/13623613261511053",
+      "title": "Short Report: What Does It Take to Develop Diagnostic Confidence in Autism Assessment? A National Study of UK Paediatricians",
+      "authors": [
+        "Claire Elizabeth Stewart",
+        "Victoria Smith",
+        "Pavneet Sandhu",
+        "Sam Williams",
+        "Ian Male"
+      ],
+      "journal": "Autism",
+      "year": 2026,
+      "published_date": "2026-11-29",
+      "doi": "10.1177/13623613261511053",
+      "url": "https://doi.org/10.1177/13623613261511053",
+      "neurotype": [
+        "Autism"
+      ],
+      "domains": [
+        "Healthcare",
+        "Mental health"
+      ],
+      "abstract": "Clinician confidence in autism assessment is essential to meeting rising global demand, yet little is known about how it develops during clinical training or how it is affected by diagnostic uncertainty and the need for integrative formulation. We conducted a national cross-sectional mixed-methods survey of UK community paediatric trainees and early-career consultants ( n = 108) to examine how self-reported confidence varies with experience and across different assessment contexts. Professional grade was significantly associated with confidence for three of the six scenarios, although for one of these no individual pairwise comparison remained significant after adjustment. For the scenarios involving prominent co-occurring developmental, mental health or psychosocial factors, no significant differences in confidence were identified between professional grades. Clinicians across all grades reported persistent uncertainty in these scenarios. Training exposure was variable and was predominantly based on supervised clinical experience within autism-focused services or training in locally used assessment tools rather than structured or standardised approaches. These findings suggest tha…"
     },
     {
       "id": "10.1007/s40489-026-00610-9",
@@ -9286,35 +9475,6 @@
       ]
     },
     {
-      "id": "10.1177/13623613261469909",
-      "title": "Navigating Mixed-Neurotype Dialogue: Environmental and Affective Influences on Autistic Speakers",
-      "authors": [
-        "Zachary A. Miller",
-        "Caitlin M. Conner",
-        "Judy C. Chang",
-        "Carla A. Mazefsky"
-      ],
-      "journal": "Autism",
-      "year": 2026,
-      "published_date": "2026-09-01",
-      "doi": "10.1177/13623613261469909",
-      "url": "https://doi.org/10.1177/13623613261469909",
-      "neurotype": [
-        "Autism"
-      ],
-      "domains": [
-        "Communication",
-        "Mental health",
-        "Sensory environment"
-      ],
-      "tags": [
-        "communication",
-        "lived experience"
-      ],
-      "abstract": "In this reflective report study, we examined communication challenges for autistic adults by examining the influences of emotional state and environmental context across neurotype conversation partners. Using the Neurotype Communication and Assistive Technology Survey (NCATS), we surveyed 165 autistic adults (18–35 years old) and analyzed 154 responses to capture both quantitative ratings and qualitative descriptions of past contextual conversations. The majority of the participants noted that environmental factors, such as crowdedness, noise levels, and familiarity, at least somewhat impacted their communication. Autistic adults reported that noisy or unpredictable settings were associated with word loss, scripting, and social withdrawal, while quiet and familiar spaces facilitated openness and authentic self-expression. In addition, participants stated that conversations with allistic (non-autistic) partners required more conscious effort, social masking, and cognitive load than conversations with autistic partners, consistent with the Double Empathy Problem. Finally, survey responses revealed that negative emotions such as stress, frustration, and anxiety may worsen communicatio…",
-      "framing": "Neurodiversity-informed"
-    },
-    {
       "id": "10.1177/25739581261478008",
       "title": "“A Delightful Embodiment of Dichotomies”: A Qualitative Exploration of Self-Concept and Identity Among Autistic and Non-Autistic People",
       "authors": [
@@ -9453,67 +9613,6 @@
         "lived experience"
       ],
       "abstract": "ABSTRACT A growing body of work on robot‐mediated therapy suggests that robots can elicit engagement and novel social behaviors among users with autism. In this narrative review, we trace the full historical arc of this field to date, from its inception in 2001 to 2024, covering 304 studies that present a robot for autism support. Early work largely consisted of short, highly structured sessions conducted in controlled laboratory or clinical environments. More recent research has shifted toward longer‐term, real‐world deployments in which robots operate with greater autonomy and engage users over multiple days or weeks. However, evidence for lasting and generalized benefits is still limited. The literature also remains focused primarily on children, with comparatively little research involving adults or individuals across a wider range of support needs. Despite rapid growth over these past two decades, the research remains fragmented across disciplinary boundaries, with robotics and clinical communities advancing similar goals without a cohesive, shared research framework. To address this, we offer a translational roadmap that details what interventions work, for whom, under which…"
-    },
-    {
-      "id": "10.1002/aur.70329",
-      "title": "Heterogeneity of Response to Early Start Denver Model: Identifying Developmental Trajectories and Predictors of Cognitive Outcomes",
-      "authors": [
-        "I. Ilaridou",
-        "N. Kojovic",
-        "T. Chataing",
-        "K. Latrèche",
-        "F. Journal",
-        "S. Akhavan",
-        "C. Sandini",
-        "M. Schaer"
-      ],
-      "journal": "Autism Research",
-      "year": 2026,
-      "published_date": "2026-09-01",
-      "doi": "10.1002/aur.70329",
-      "url": "https://doi.org/10.1002/aur.70329",
-      "neurotype": [
-        "Autism"
-      ],
-      "domains": [
-        "Communication",
-        "Employment",
-        "Quality of life"
-      ],
-      "tags": [
-        "communication"
-      ],
-      "abstract": "ABSTRACT Autism is a highly heterogenous neurodevelopmental condition that can significantly compromise the quality of life. For children showing atypical trajectories of development in their early years, early and intensive intervention has shown promise in enhancing the development of language, cognition, and social skills. Yet, marked variability in intervention response remains insufficiently understood. Characterizing this heterogeneity is essential for informing intervention strategies tailored to each child's developmental profile. The aim of the present work was to identify subgroups based on intervention response trajectories and investigate subgroup‐specific predictors of intervention outcomes. We analyzed longitudinal data from 125 children (15.2–42.0 months) receiving the Early Start Denver Model (ESDM) intervention over an average follow‐up period of 2 years (mean = 1.93 ± 0.25). Children gained an average of 17 points in Developmental Quotient (DQ), showed significant improvement in their adaptive skills and exhibited diminution of autism features. Using K‐means clustering, we identified 3 subgroups: Progressive Group A (PrGA; 36%), which had the highest baseline cogn…"
-    },
-    {
-      "id": "10.1002/aur.70339",
-      "title": "Intact Visual Correlation Detection in Autistic Adults",
-      "authors": [
-        "Lukas Vogelsang",
-        "Marin Vogelsang",
-        "Cindy E. Li",
-        "Margaret Kjelgaard",
-        "Annie Cardinaux",
-        "Charles A. Nelson",
-        "Pawan Sinha"
-      ],
-      "journal": "Autism Research",
-      "year": 2026,
-      "published_date": "2026-09-01",
-      "doi": "10.1002/aur.70339",
-      "url": "https://doi.org/10.1002/aur.70339",
-      "neurotype": [
-        "Autism"
-      ],
-      "domains": [
-        "Employment",
-        "Sensory environment"
-      ],
-      "tags": [
-        "sensory"
-      ],
-      "abstract": "ABSTRACT The ability to detect recurring temporal co‐occurrence, or temporal correlation, of sensory events is fundamental for organizing perceptual input into coherent representations. Although past work has revealed differences across several aspects of temporal processing in autism, it is unknown whether autistic and non‐autistic individuals differ in the key computation of correlation detection. Here, we examined this question in the visual domain using an online task. A total of 143 age‐ and sex‐matched adults (73 autistic, 70 non‐autistic) viewed sequences in which three visual elements stochastically alternated between bright and dark states. Two of these were disks, and the third was a surrounding annulus. Participants indicated which of the two disks co‐occurred more reliably with the annulus. Accuracy increased systematically with correlation strength in both groups, but there were no significant group differences and no negative association between performance and autistic trait scores when controlling for nonverbal IQ. These findings suggest that visual correlation detection, under the conditions tested here, is preserved in autistic adults. This points to a key aspect…",
-      "framing": "Neurodiversity-informed"
     },
     {
       "id": "10.1177/10870547261483443",
@@ -11267,239 +11366,6 @@
       "neurotype": [
         "Autism"
       ]
-    },
-    {
-      "id": "10.1007/s10803-026-07476-0",
-      "title": "“I Try to Act Like a Neurotypical so it Makes Customers More Comfortable”: A Mixed Methods Analysis of Autistic Camouflaging at Work",
-      "authors": [
-        "Kari L. Sherwood",
-        "Debra Erickson",
-        "Jane Burke-Miller",
-        "Matthew J. Smith"
-      ],
-      "journal": "Journal of Autism and Developmental Disorders",
-      "year": 2026,
-      "published_date": "2026-08-03",
-      "doi": "10.1007/s10803-026-07476-0",
-      "url": "https://doi.org/10.1007/s10803-026-07476-0",
-      "neurotype": [
-        "Autism"
-      ],
-      "domains": [
-        "Employment",
-        "Mental health"
-      ],
-      "tags": [
-        "disclosure",
-        "lived experience"
-      ],
-      "abstract": "Abstract Purpose As many as 75% of autistic individuals report camouflaging to appear less autistic, with workplace camouflaging linked to poor mental health, thwarted advancement, and early job departure. However, few studies have investigated why and how autistic adults camouflage at work. Methods This mixed-methods study explored workplace camouflaging frequency and experiences among N = 131 employed autistic adults. Linear regression examined whether camouflaging differed across identity groups, logistic regression tested whether camouflaging predicted changes in coworker behavior, and reflexive thematic analysis was used to analyze qualitative data. Results Overall, 86% of participants reported camouflaging often or sometimes at work. More camouflaging was associated with being female (B=0.94, p &lt;.001), non-binary (B=0.78, p =.011), and transgender (B = 1.10, p =.007) compared to male identity, but was not associated with race, ethnicity, sexual orientation, or autism disclosure. More frequent camouflaging was associated with nearly three times greater likelihood of noticing changes in others’ behavior. Thematic analysis revealed five themes: camouflaging as a response to e…",
-      "framing": "Neurodiversity-informed"
-    },
-    {
-      "id": "10.1007/s10803-026-07469-z",
-      "title": "Early Screen Time and Behavioral Symptom Trajectories in Children With Autism and ADHD: A Longitudinal Cohort Study",
-      "authors": [
-        "Yuhka E. Saito",
-        "Josephine Turner",
-        "Erick Messias",
-        "Ping-I Lin"
-      ],
-      "journal": "Journal of Autism and Developmental Disorders",
-      "year": 2026,
-      "published_date": "2026-08-03",
-      "doi": "10.1007/s10803-026-07469-z",
-      "url": "https://doi.org/10.1007/s10803-026-07469-z",
-      "neurotype": [
-        "ADHD",
-        "Autism"
-      ],
-      "framing": "Person-first language used"
-    },
-    {
-      "id": "10.1007/s10803-026-07368-3",
-      "title": "Risk Factors for Autism Spectrum Disorder in the Middle East and North Africa Region: A Systematic Review and Meta-Analysis of Confounder-Adjusted Studies",
-      "authors": [
-        "Aishat F. Akomolafe",
-        "Fathima R. Mahmood",
-        "Bushra M. Abdallah",
-        "Amgad M. Elshoeibi",
-        "Elhassan Mahmoud",
-        "Aisha Abdulla Al-Khulaifi",
-        "Nour Darwish",
-        "Yara Dweidri",
-        "Duaa Yousif",
-        "Hafsa Khalid",
-        "Majed Al-Theyab",
-        "Muhammad Waqar Azeem",
-        "Durre Shahwar",
-        "Madeeha Kamal",
-        "Majid Alabdulla",
-        "Salma M. Khaled",
-        "Tawanda Chivese"
-      ],
-      "journal": "Journal of Autism and Developmental Disorders",
-      "year": 2026,
-      "published_date": "2026-08-03",
-      "doi": "10.1007/s10803-026-07368-3",
-      "url": "https://doi.org/10.1007/s10803-026-07368-3",
-      "neurotype": [
-        "Autism"
-      ],
-      "framing": "Medical or diagnostic framing"
-    },
-    {
-      "id": "10.1007/s40489-026-00584-8",
-      "title": "Disentangling Autism and Alexithymia in Empathy Research: A Systematic Review",
-      "authors": [
-        "Danay Gonzalez",
-        "Constanza Muñoz",
-        "Natalia Ortega",
-        "Constanza Palacios",
-        "Juan Carlos Oliveros",
-        "Idalmis Santiesteban"
-      ],
-      "journal": "Review Journal of Autism and Developmental Disorders",
-      "year": 2026,
-      "published_date": "2026-08-03",
-      "doi": "10.1007/s40489-026-00584-8",
-      "url": "https://doi.org/10.1007/s40489-026-00584-8",
-      "neurotype": [
-        "Autism"
-      ]
-    },
-    {
-      "id": "10.1007/s40489-026-00582-w",
-      "title": "Correction to: Systematic Review of Authorship in Rapid Prompting Method, Spelling to Communicate, and Variants: Outcomes, Significance and Clinical Implications",
-      "authors": [
-        "Ralf W. Schlosser",
-        "Howard Shane",
-        "Lucy Bryant",
-        "Katharine Beals",
-        "James Todd",
-        "Russell Lang",
-        "Sharon Skinner",
-        "Bronwyn Hemsley"
-      ],
-      "journal": "Review Journal of Autism and Developmental Disorders",
-      "year": 2026,
-      "published_date": "2026-08-03",
-      "doi": "10.1007/s40489-026-00582-w",
-      "url": "https://doi.org/10.1007/s40489-026-00582-w",
-      "neurotype": [
-        "Autism"
-      ],
-      "domains": [
-        "Healthcare"
-      ]
-    },
-    {
-      "id": "10.1186/s11689-026-09703-2",
-      "title": "Self- and parent-reported executive function and self-determination in autistic teens: domain-specific relationships and cross-rater considerations",
-      "authors": [
-        "Jennifer R. Bertollo",
-        "Lauren Baczewski",
-        "Hannah Behar",
-        "Elizabeth R. Black",
-        "Tara Anderson",
-        "K. Sharp",
-        "Andrea Lopez",
-        "Chloe C. Neuman",
-        "Alyssa Verbalis",
-        "Cara E. Pugliese",
-        "Lauren Kenworthy"
-      ],
-      "journal": "Journal of Neurodevelopmental Disorders",
-      "year": 2026,
-      "published_date": "2026-08-03",
-      "doi": "10.1186/s11689-026-09703-2",
-      "url": "https://doi.org/10.1186/s11689-026-09703-2",
-      "neurotype": [
-        "Autism"
-      ],
-      "domains": [
-        "Education",
-        "Employment",
-        "Quality of life"
-      ],
-      "abstract": "Abstract Background Self-determination, or the degree to which an individual perceives they have “causal agency” over their life plans, is an important predictor of quality of life, employment, and education for autistic people. However, little research has explored predictors of self-determination in autism. Limited research links executive function (EF) to self-determination, but tends to focus on EF globally and fails to address specific EF subdomains. Report of cross-rater links between EF and self-determination (e.g., parent-report EF and self-report self-determination) is also missing. As such, the current study evaluates the relation between real-world EF subdomains and self-determination, both within and between raters. Methods 226 autistic teens ages 14–22 years ( M = 16.17; 73% male, 75% white, 89% non-Hispanic) and their parent/caregiver completed rating scales about the teens’ EF and self-determination at enrollment for one of two EF intervention studies. Through a series of linear regressions, the relationship between EF subscales on the BRIEF-2 and Self-Determination capacity and opportunity at home (on the AIR Self-Determination Scale) were evaluated within each rate…",
-      "framing": "Neurodiversity-informed"
-    },
-    {
-      "id": "10.1007/s10803-026-07451-9",
-      "title": "Brief Report: Evaluating the Brief Observation of Social Communication Change (BOSCC) Scores Between Interaction Partners",
-      "authors": [
-        "Caitlin M. Grieve",
-        "Annelies de Bildt",
-        "Michelle I.J. Snijder",
-        "Jan K. Buitelaar",
-        "Pieter J. Hoekstra",
-        "Iris J. Oosterling"
-      ],
-      "journal": "Journal of Autism and Developmental Disorders",
-      "year": 2026,
-      "published_date": "2026-08-01",
-      "doi": "10.1007/s10803-026-07451-9",
-      "url": "https://doi.org/10.1007/s10803-026-07451-9",
-      "neurotype": [
-        "Autism"
-      ],
-      "domains": [
-        "Communication"
-      ],
-      "tags": [
-        "communication"
-      ]
-    },
-    {
-      "id": "10.1007/s10803-026-07455-5",
-      "title": "Comprehension of Agentive and Psychological Verb Passives in Autistic Children With and Without Language Impairment: Evidence for Distinct Developmental Trajectories",
-      "authors": [
-        "Alexandra Perovic",
-        "Kenneth Wexler"
-      ],
-      "journal": "Journal of Autism and Developmental Disorders",
-      "year": 2026,
-      "published_date": "2026-08-01",
-      "doi": "10.1007/s10803-026-07455-5",
-      "url": "https://doi.org/10.1007/s10803-026-07455-5",
-      "neurotype": [
-        "Autism"
-      ],
-      "domains": [
-        "Communication"
-      ],
-      "tags": [
-        "communication"
-      ],
-      "abstract": "Abstract Purpose While distinct pragmatic profiles are well-documented, grammatical abilities in autistic children show considerable heterogeneity: some exhibit grammatical difficulties, while others demonstrate age-appropriate grammar. Yet, one construction remains underinvestigated: passives of psychological/mental state verbs (“remember”, “love”). This is critical because young children are known to comprehend passives of agentive verbs (“kiss”, “push”) via an adjectival passive strategy before acquiring passive grammar. This strategy fails for psychological verbs, making them the true test of passive knowledge. Despite extensive research in typically developing (TD) populations and populations with other neurodevelopmental conditions, there is little research examining both types of verbal passive in English-speaking autistic children. Methods We examined comprehension of agentive and psychological passives, short and long, in 48 autistic children divided into those with co-occurring language impairment (ALI, n = 26, mean age: 11;10), and those without (ALN, n = 22, mean age = 11;02), compared to two control groups matched on non-verbal reasoning (TD-Match-ALI, n = 22, mean age…",
-      "framing": "Neurodiversity-informed"
-    },
-    {
-      "id": "10.1177/10870547261474901",
-      "title": "Sex Differences in the Age at First Health Service Use for ADHD Among Australian Children",
-      "authors": [
-        "Melissa Mei Yin Cheung",
-        "Tasmia Hai",
-        "Oliver J. Watkeys",
-        "Kristin R. Laurens",
-        "Vaughan J. Carr",
-        "Melissa J. Green"
-      ],
-      "journal": "Journal of Attention Disorders",
-      "year": 2026,
-      "published_date": "2026-08-01",
-      "doi": "10.1177/10870547261474901",
-      "url": "https://doi.org/10.1177/10870547261474901",
-      "neurotype": [
-        "ADHD"
-      ],
-      "domains": [
-        "Emergency care",
-        "Healthcare",
-        "Mental health"
-      ],
-      "abstract": "Objective: There is evidence to suggest that girls with ADHD are less likely to be diagnosed with and receive treatment for ADHD in childhood compared to boys. However, it is unclear whether there are sex differences in first use health services for ADHD. This study compared the age at which girls and boys first accessed health services for ADHD. Methods: Participants were 89,587 children followed from birth to age ~18 years with linked administrative health records within a longitudinal population cohort study in New South Wales, Australia. The age at the first use of health services for ADHD was identified from records of subsidised medication prescriptions, ambulatory mental health service use, emergency department presentations and hospital admissions, and examined in relation to the child’s sex assigned at birth. Results: In this population cohort, 7,402 (8.3%) children accessed health services for ADHD before their 18th birthday. The percentage of girls with a record of using health services for ADHD (5.5%) was approximately half that for boys (10.9%). Girls were older at their first use of health services for ADHD (median age 13.6 years, modal age 17 years) than boys (median…"
     }
   ]
 }
