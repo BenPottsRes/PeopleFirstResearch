@@ -1,8 +1,67 @@
 {
-  "generated_at": "2026-12-02T02:37:02Z",
+  "generated_at": "2026-12-03T07:26:49Z",
   "source_summary": "Updated daily from Crossref using a journal watchlist plus person-focused filters, plus optional cross-domain keyword queries",
   "schema_version": "1.0",
   "papers": [
+    {
+      "id": "10.1007/s10882-026-10110-7",
+      "title": "Unmet and Previously Unrecognised Physical Health Needs in a Predominantly Young Autistic Cohort: Findings from an Adapted Multidisciplinary Outpatient Clinic",
+      "authors": [
+        "Stefania Seidenari",
+        "Luciana di Pancrazio",
+        "Monica Cellini",
+        "Ivan Selmi",
+        "Martina Rossetti",
+        "Alessandro Rebuttini",
+        "Alessia Mantovani",
+        "Maria Chiara Pioppi",
+        "Chiara Neri",
+        "Alice Ternelli",
+        "Marta Cavazza",
+        "Francesco Nardocci"
+      ],
+      "journal": "Journal of Developmental and Physical Disabilities",
+      "year": 2026,
+      "published_date": "2026-12-02",
+      "doi": "10.1007/s10882-026-10110-7",
+      "url": "https://doi.org/10.1007/s10882-026-10110-7",
+      "neurotype": [
+        "Autism"
+      ],
+      "domains": [
+        "Healthcare"
+      ]
+    },
+    {
+      "id": "10.1002/aur.70396",
+      "title": "Alpha Power in Autistic Youth: Links to Age, Sex, Cortical Volume, and Sensory Traits",
+      "authors": [
+        "Daniela L. Seczon",
+        "Hannah M. Rea",
+        "Megha Santhosh",
+        "James C. McPartland",
+        "John D. Van Horn",
+        "Kevin A. Pelphrey",
+        "Sara Jane Webb",
+        "Scott O. Murray"
+      ],
+      "journal": "Autism Research",
+      "year": 2026,
+      "published_date": "2026-12-02",
+      "doi": "10.1002/aur.70396",
+      "url": "https://doi.org/10.1002/aur.70396",
+      "neurotype": [
+        "Autism"
+      ],
+      "domains": [
+        "Sensory environment"
+      ],
+      "tags": [
+        "sensory"
+      ],
+      "abstract": "ABSTRACT Autism spectrum disorder (ASD) is a neurodevelopmental condition involving differences in sensory processing, yet the neural mechanisms underlying these traits remain poorly understood. Occipital alpha band oscillations (8–13 Hz) have been linked to inhibitory regulation of sensory cortical activity and attentional allocation and are increasingly studied as possible neural correlates of sensory traits in autism. However, findings in the literature have been inconsistent, with variability in age ranges and imbalanced gender representations in samples. In adults, we previously observed increased alpha magnitude in autistic participants and links to sensory traits. This study seeks to extend these findings. We tested demographic and structural predictors of resting‐state absolute alpha power in a sex‐balanced youth cohort (8–18 years; 131 autistic, 119 nonautistic) and quantified individual deviations with normative modeling. Linear models showed that age was a consistent negative predictor of alpha power and that males exhibited higher alpha power than females, while total cortical volume showed positive associations in a subset of models. In a primary covariate‐adjusted mod…",
+      "framing": "Medical or diagnostic framing"
+    },
     {
       "id": "10.1007/s10803-026-07628-2",
       "title": "Between Policy and Reality: Parental Experiences of Kindergarten Transition for Children With Autism in Saudi Arabia",
@@ -48,6 +107,22 @@
         "Autism"
       ],
       "framing": "Neurodiversity-informed"
+    },
+    {
+      "id": "10.1177/13623613261493635",
+      "title": "Autism Prevalence associated with Higher-Intensity Childhood Vaccination Schedules: Cross-Country Evidence",
+      "authors": [
+        "Mario Coccia"
+      ],
+      "journal": "Autism",
+      "year": 2026,
+      "published_date": "2026-12-01",
+      "doi": "10.1177/13623613261493635",
+      "url": "https://doi.org/10.1177/13623613261493635",
+      "neurotype": [
+        "Autism"
+      ],
+      "abstract": "This study proposes the Age-adjusted Vaccine Burden Index (BIV) to quantify vaccine exposure in infants aged &lt;12 months. The BIV combines the number and timing of vaccine doses into a single metric, providing a standardized measure that enables comparisons of vaccination intensity (more vaccine doses, earlier administration, and shorter intervals) in child immunization schedules across nations. The BIV can support vaccination policy evaluation across countries, providing clear and concise immunization information for clinicians, researchers, and public health policymakers. Using real data of national immunization programs in infants aged &lt;1 year from countries with varying autism rates, the BIV explores cross-national differences in vaccine burden (defined as exposure to a greater number of vaccine doses, administered earlier in infants and at shorter intervals). Statistical evidence from multiple regression analysis suggests that countries with higher autism rates tend to have elevated BIV scores, reflecting higher-intensity childhood immunization schedules (defined as a greater number of vaccine doses administered in infants aged &lt;1 year). Specifically, a 1% increase in…"
     },
     {
       "id": "10.1177/13623613261496337",
@@ -633,6 +708,39 @@
         "Mental health"
       ],
       "abstract": "Objective: Cognitive-behavioral therapy (CBT) for attention-deficit/hyperactivity disorder (ADHD) in adults emphasize the role of dysfunctional cognitions in reinforcing and exacerbating distress and impairment. However, research supporting theorized connections between ADHD symptoms, maladaptive schemas, negative automatic thoughts (NAT; e.g., “I’m stupid”; “It’s pointless”), overly-positive avoidant thoughts (OPAT; e.g., “I have plenty of time—I’ll do it later”), and impairment is limited. Methods: The current study sought to evaluate the cognitive behavioral framework for adult ADHD in a community sample of 141 emerging adults ( M age = 19.84; 85.5% White; 72.1% female; 20% reported ADHD diagnosis), while controlling for relevant covariates (age, sex, and self-reported symptoms of anxiety and depression). Hierarchical stepwise regressions were used to test theorized relationships between ADHD symptoms, maladaptive schemas, and dysfunctional automatic thoughts, and examine how each of these are related to impairment. Results: ADHD symptoms and two maladaptive schemas (Insufficient Self-Control and Dependence/Incompetence) jointly predicted OPAT: ADHD symptoms and Insufficient Sel…"
+    },
+    {
+      "id": "10.1002/aur.70397",
+      "title": "Increased Prevalence of Autism in the Children of Fibromyalgia Patients",
+      "authors": [
+        "A. Hirst",
+        "R. Mountford",
+        "R. Berwick",
+        "P. Christiansen",
+        "S. Sandin",
+        "W. Yin",
+        "D. A. Andersson",
+        "F. Happé",
+        "N. Fallon",
+        "A. Goebel"
+      ],
+      "journal": "Autism Research",
+      "year": 2026,
+      "published_date": "2026-12-01",
+      "doi": "10.1002/aur.70397",
+      "url": "https://doi.org/10.1002/aur.70397",
+      "neurotype": [
+        "Autism"
+      ],
+      "domains": [
+        "Healthcare",
+        "Sensory environment"
+      ],
+      "tags": [
+        "sensory"
+      ],
+      "abstract": "ABSTRACT Recent research has outlined a symptom overlap between FMS and autism, whereby both conditions commonly present with fatigue, cognitive difficulties, and sensory hypersensitivities. Autism often co‐occurs with chronic pain and central sensitization syndromes. Moreover, chronic pain patients, and notably FMS patients, often present with elevated autistic traits. No previous study, however, has specifically assessed a potential link between maternal FMS and autism in offspring. The current studies were prompted by clinical observations at a tertiary pain center where patients with severe FMS frequently reported having autistic children. Using multimodal data collection techniques, including a clinical service evaluation ( N = 589), an exploratory phenotyping study ( N = 59), an online patient survey ( N = 710), and a clinical prospective investigation ( N = 66), the present study aimed to investigate factors which may point to a relationship between maternal FMS and autistic offspring. For the clinical and online data collection, the studies used comparator patients with complex regional pain syndrome (CRPS) and a variety of other chronic pain conditions. Maternal factors of…",
+      "framing": "Neurodiversity-informed"
     },
     {
       "id": "10.1007/s10803-026-07625-5",
@@ -2756,6 +2864,23 @@
       ]
     },
     {
+      "id": "10.1007/s10803-026-07590-z",
+      "title": "Digital Masking Profiles and Academic Self-Concept Among Gifted Autistic Students and Students With Learning Difficulties: A Two-Wave Person-Centered Study",
+      "authors": [
+        "Abdullah Ahmed Almulla",
+        "Mohamad Ahmad Saleem Khasawneh"
+      ],
+      "journal": "Journal of Autism and Developmental Disorders",
+      "year": 2026,
+      "published_date": "2026-11-05",
+      "doi": "10.1007/s10803-026-07590-z",
+      "url": "https://doi.org/10.1007/s10803-026-07590-z",
+      "neurotype": [
+        "Autism"
+      ],
+      "framing": "Neurodiversity-informed"
+    },
+    {
       "id": "10.1007/s10803-026-07607-7",
       "title": "Socioeconomic Hardship and Cumulative Adverse Experiences in Relation to Anxiety and Depression in Autistic Children: Exploring the Role of Physical Activity",
       "authors": [
@@ -2771,23 +2896,6 @@
       ],
       "domains": [
         "Mental health"
-      ],
-      "framing": "Neurodiversity-informed"
-    },
-    {
-      "id": "10.1007/s10803-026-07590-z",
-      "title": "Digital Masking Profiles and Academic Self-Concept Among Gifted Autistic Students and Students With Learning Difficulties: A Two-Wave Person-Centered Study",
-      "authors": [
-        "Abdullah Ahmed Almulla",
-        "Mohamad Ahmad Saleem Khasawneh"
-      ],
-      "journal": "Journal of Autism and Developmental Disorders",
-      "year": 2026,
-      "published_date": "2026-11-05",
-      "doi": "10.1007/s10803-026-07590-z",
-      "url": "https://doi.org/10.1007/s10803-026-07590-z",
-      "neurotype": [
-        "Autism"
       ],
       "framing": "Neurodiversity-informed"
     },
@@ -5455,6 +5563,25 @@
       ]
     },
     {
+      "id": "10.1007/s10803-026-07557-0",
+      "title": "Autistic Masking and Mental Health Outcomes in Autistic Women: A Systematic Review (2015–2025)",
+      "authors": [
+        "E. Cuni",
+        "M. Cantero-García"
+      ],
+      "journal": "Journal of Autism and Developmental Disorders",
+      "year": 2026,
+      "published_date": "2026-10-16",
+      "doi": "10.1007/s10803-026-07557-0",
+      "url": "https://doi.org/10.1007/s10803-026-07557-0",
+      "neurotype": [
+        "Autism"
+      ],
+      "domains": [
+        "Mental health"
+      ]
+    },
+    {
       "id": "10.1007/s10803-026-07580-1",
       "title": "Cyber Dependent Crime May Be Predicted by Autism Diagnosis but Not Autistic Traits",
       "authors": [
@@ -5473,25 +5600,6 @@
         "disclosure"
       ],
       "abstract": "Abstract Purpose Previous research has produced mixed findings on the question of whether autism or the degree of autistic traits influence the prevalence of cybercrime. Our objective was to resolve some of these inconsistencies by investigating the relationships between autism diagnosis, autistic traits, advanced computer skills and different types of cybercrime in adults. Methods Autistic ( N = 138) and non-autistic ( N = 206) adults completed (a) the 50-item Autism Spectrum Quotient to assess degree of autistic traits, (b) the Cyber-Dependent Crime Questionnaire and the Cyber Crime Index to measure the prevalence of cyber-dependent and cyber-enabled crime, and (c) the LiES and the BIDR-16 to permit control for any tendency of participants to lie and provide socially desirable responses. Participants who endorsed any engagement in cybercrime also described the activity to ensure that any disclosure of cybercrime was in fact criminal activity. Results Autism diagnosis, but not autistic traits, was a significant predictor of cyber-dependent crime. However, this relationship was not mediated by advanced digital skills or theory of mind. Furthermore, neither autism diagnosis nor auti…"
-    },
-    {
-      "id": "10.1007/s10803-026-07557-0",
-      "title": "Autistic Masking and Mental Health Outcomes in Autistic Women: A Systematic Review (2015–2025)",
-      "authors": [
-        "E. Cuni",
-        "M. Cantero-García"
-      ],
-      "journal": "Journal of Autism and Developmental Disorders",
-      "year": 2026,
-      "published_date": "2026-10-16",
-      "doi": "10.1007/s10803-026-07557-0",
-      "url": "https://doi.org/10.1007/s10803-026-07557-0",
-      "neurotype": [
-        "Autism"
-      ],
-      "domains": [
-        "Mental health"
-      ]
     },
     {
       "id": "10.1007/s10803-026-07581-0",
@@ -9590,31 +9698,6 @@
       "framing": "Mixed or transitional framing"
     },
     {
-      "id": "10.1002/aur.70338",
-      "title": "Robots for Autism Therapy",
-      "authors": [
-        "Rebecca Ramnauth",
-        "Frederick Shic",
-        "Brian Scassellati"
-      ],
-      "journal": "Autism Research",
-      "year": 2026,
-      "published_date": "2026-09-01",
-      "doi": "10.1002/aur.70338",
-      "url": "https://doi.org/10.1002/aur.70338",
-      "neurotype": [
-        "Autism"
-      ],
-      "domains": [
-        "Employment",
-        "Healthcare"
-      ],
-      "tags": [
-        "lived experience"
-      ],
-      "abstract": "ABSTRACT A growing body of work on robot‐mediated therapy suggests that robots can elicit engagement and novel social behaviors among users with autism. In this narrative review, we trace the full historical arc of this field to date, from its inception in 2001 to 2024, covering 304 studies that present a robot for autism support. Early work largely consisted of short, highly structured sessions conducted in controlled laboratory or clinical environments. More recent research has shifted toward longer‐term, real‐world deployments in which robots operate with greater autonomy and engage users over multiple days or weeks. However, evidence for lasting and generalized benefits is still limited. The literature also remains focused primarily on children, with comparatively little research involving adults or individuals across a wider range of support needs. Despite rapid growth over these past two decades, the research remains fragmented across disciplinary boundaries, with robotics and clinical communities advancing similar goals without a cohesive, shared research framework. To address this, we offer a translational roadmap that details what interventions work, for whom, under which…"
-    },
-    {
       "id": "10.1177/10870547261483443",
       "title": "Barriers Associated With the Implementation of Homework in Behavioral Parent Training Among Parents With ADHD Symptoms",
       "authors": [
@@ -11311,61 +11394,6 @@
       ],
       "abstract": "At the intersection of two highly pathologized experiences, research increasingly investigates autistic trans people as a medicalized cause for concern, and anti-trans—or “gender critical”—arguments against trans rights, lives, and health care repeatedly weaponize the perceived vulnerability of autistic people. The interplay of the “vulnerable” autistic person and “predatory” or “seductive” transness (or “gender ideology”) combines with a research literature which focuses on causation to incorrectly paint a picture that autistic trans people cannot exist: lacking in epistemic authority and self-knowledge, autistic people cannot “truly” be trans; we must just think we are. Researchers continue to generate co-occurrence theories but often fail to acknowledge or take accountability for the harm caused by their continued signaling that autistic trans people are a problem which research must solve. In a time of such politicization, where anti-trans narratives of “vulnerability” and “social contagion” increasingly highlight autistic trans people, it is both a major oversight for research not to acknowledge this context and an ethical failing not to consider the impact that research might…",
       "framing": "Neurodiversity-informed"
-    },
-    {
-      "id": "10.1007/s10803-026-07471-5",
-      "title": "Burden of Co-occurring Conditions and Perinatal Predictors of Epilepsy in Autism Spectrum Disorder: A Cross-Sectional Study of 1015 Children From Northwestern Mexico",
-      "authors": [
-        "Jesús Javier Martínez-García",
-        "Jesús Elmer Pérez-Parra",
-        "Rossela de Jesús Vega-Castro",
-        "Esthela María Robledo-Conde",
-        "Angélica Martínez-Félix",
-        "Nidia León-Sicairos",
-        "Uriel A. Angulo-Zamudio",
-        "Adrián Canizalez-Román"
-      ],
-      "journal": "Journal of Autism and Developmental Disorders",
-      "year": 2026,
-      "published_date": "2026-08-04",
-      "doi": "10.1007/s10803-026-07471-5",
-      "url": "https://doi.org/10.1007/s10803-026-07471-5",
-      "neurotype": [
-        "Autism"
-      ],
-      "framing": "Medical or diagnostic framing"
-    },
-    {
-      "id": "10.1186/s13229-026-00736-x",
-      "title": "Predicting early intervention outcomes in autism via individual participant data mega-analysis",
-      "authors": [
-        "Veronica Mandelli",
-        "Elena Maria Busuoli",
-        "Michel Godel",
-        "Nada Kojovic",
-        "Yana Sinai-Gavrilov",
-        "Tali Gev",
-        "Annarita Contaldo",
-        "Eric Courchesne",
-        "Karen Pierce",
-        "Ofer Golan",
-        "Antonio Narzisi",
-        "Filippo Muratori",
-        "Costanza Colombi",
-        "Sally J. Rogers",
-        "Giacomo Vivanti",
-        "Marie Schaer",
-        "Liliana Ruta",
-        "Michael V. Lombardo"
-      ],
-      "journal": "Molecular Autism",
-      "year": 2026,
-      "published_date": "2026-08-04",
-      "doi": "10.1186/s13229-026-00736-x",
-      "url": "https://doi.org/10.1186/s13229-026-00736-x",
-      "neurotype": [
-        "Autism"
-      ]
     }
   ]
 }
