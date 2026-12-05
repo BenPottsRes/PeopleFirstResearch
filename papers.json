@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T14:54:31Z",
+  "generated_at": "2026-12-05T15:40:13Z",
   "source_summary": "Updated daily from Crossref using a journal watchlist plus person-focused filters, plus optional cross-domain keyword queries",
   "schema_version": "1.0",
   "papers": [
@@ -27,6 +27,51 @@
       ],
       "abstract": "Purpose Imprisoned fathers face significant barriers to supporting meaningful relationships with their children. These challenges may be intensified when children are autistic, particularly when fathers have limited knowledge of autism and little opportunities to access relevant parenting support. Although there are initiatives on prison-based parenting support, there exists a gap in autism-specific knowledge within this context. Therefore the purpose of this study is to explore the impact of a prison based autism-informed parenting programme. Design/methodology/approach This study assesses a programme designed to increase fathers’ understanding of autism and support more meaningful interactions with their autistic children during family visits. The programme was delivered in a Scottish prison, with nine fathers, across seven distinct but interconnected sessions. Post-programme insights from fathers who accessed the programme were analysed using reflexive thematic analysis. Findings The findings suggest that fathers benefitted from an enhanced confidence in communicating, connecting and playing with their children. The identified themes highlight an improved understanding of their…",
       "framing": "Neurodiversity-informed"
+    },
+    {
+      "id": "10.1007/s10803-026-07635-3",
+      "title": "Correction: Improving Student-Teacher Relationships for Autistic Children: Pilot Randomized Controlled Trial of a Professional Development Program",
+      "authors": [
+        "J. Blacher",
+        "A. Eisenhower",
+        "Y. Bolourian",
+        "N. Hamsho",
+        "M. Ledoux Galligan"
+      ],
+      "journal": "Journal of Autism and Developmental Disorders",
+      "year": 2026,
+      "published_date": "2026-12-05",
+      "doi": "10.1007/s10803-026-07635-3",
+      "url": "https://doi.org/10.1007/s10803-026-07635-3",
+      "neurotype": [
+        "Autism"
+      ],
+      "domains": [
+        "Education"
+      ],
+      "framing": "Neurodiversity-informed"
+    },
+    {
+      "id": "10.1007/s10803-026-07644-2",
+      "title": "Knowledge About Violence Predicts Psychological Resilience of Children with Developmental Difficulties: A Mediating Role of Classroom Climate",
+      "authors": [
+        "M. Kvedaraite",
+        "I. Daniunaite",
+        "M. Álvarez-Segura",
+        "I. Truskauskaite"
+      ],
+      "journal": "Journal of Autism and Developmental Disorders",
+      "year": 2026,
+      "published_date": "2026-12-05",
+      "doi": "10.1007/s10803-026-07644-2",
+      "url": "https://doi.org/10.1007/s10803-026-07644-2",
+      "neurotype": [
+        "Autism"
+      ],
+      "tags": [
+        "lived experience"
+      ],
+      "abstract": "Abstract Purpose Children with developmental difficulties experience violence at rates 3.44 times higher than children without disabilities, yet little is known about factors that support their psychological resilience. This study examined whether classroom climate mediates the relationship between knowledge about violence and psychological resilience among children with developmental difficulties. Methods Individual interviews were conducted with 107 children and adolescents with developmental difficulties (aged 10–18 years, 65.4% male) from four special educational institutions in Lithuania​. Participants completed assessments of knowledge about violence (12-item questionnaire covering children’s rights, emotions, body safety, violence, internet safety, and help-seeking), classroom climate focusing on awareness/reporting behaviors (7-item Classroom Climate Scale), and psychological resilience (17-item Child &amp; Youth Resilience Measure-Revised). Structural equation modeling was used to test the mediating role of classroom climate. Results Higher knowledge about violence was associated with better classroom climate (β = 0.59, p &lt; .001), which in turn predicted greater psychol…"
     },
     {
       "id": "10.1007/s10803-026-07641-5",
@@ -7531,44 +7576,6 @@
       "framing": "Neurodiversity-informed"
     },
     {
-      "id": "10.1177/13623613261471572",
-      "title": "Special Interests in Autism: Functions, Benefits, and Challenges",
-      "authors": [
-        "Mareike Bayer",
-        "Isabel Dziobek"
-      ],
-      "journal": "Autism",
-      "year": 2026,
-      "published_date": "2026-10-01",
-      "doi": "10.1177/13623613261471572",
-      "url": "https://doi.org/10.1177/13623613261471572",
-      "neurotype": [
-        "Autism"
-      ],
-      "domains": [
-        "Employment",
-        "Mental health"
-      ],
-      "abstract": "Special interests are a highly prevalent feature of autism spectrum conditions (ASC) and have long been described primarily from a deficit-oriented perspective. More recent work has pointed to their potential as psychological resources, yet systematic evidence and direct comparisons with non-autistic groups remain limited. The present study examined the significance of special interests for well-being, self-related aspects and emotion regulation in autistic adults, as well as negative consequences and stigma. Furthermore, we directly compared the likelihood of engaging in special interests versus seeking social contact across a range of emotional contexts. A total of 182 participants (60 autistic and 122 non-autistic) completed an online survey on multiple aspects of their (special) interests and measures of social anxiety and self-esteem. Autistic individuals reported a stronger role of special interests in emotion regulation and as a source of learning and knowledge, while also experiencing greater stigma and negative consequences compared with non-autistic participants. Autistic participants further showed a higher likelihood of relying on their interests as a coping strategy in…",
-      "framing": "Neurodiversity-informed"
-    },
-    {
-      "id": "10.1177/13623613261470852",
-      "title": "Embedding Child-Centred Information in Developmental Care Pathways for Autistic Children: A Response to Albin et al.",
-      "authors": [
-        "Liping Yang"
-      ],
-      "journal": "Autism",
-      "year": 2026,
-      "published_date": "2026-10-01",
-      "doi": "10.1177/13623613261470852",
-      "url": "https://doi.org/10.1177/13623613261470852",
-      "neurotype": [
-        "Autism"
-      ],
-      "framing": "Neurodiversity-informed"
-    },
-    {
       "id": "10.1002/aur.70350",
       "title": "Predictors of Change in Severity of Self‐Injurious Behaviors in Preschool‐Aged Autistic Children",
       "authors": [
@@ -10969,24 +10976,6 @@
       "framing": "Neurodiversity-informed"
     },
     {
-      "id": "10.1080/20473869.2026.2718189",
-      "title": "Biallelic TCF20 variants with a co-occurring PRKN microdeletion in two siblings with autism spectrum disorder: a case report",
-      "authors": [
-        "Bilgihan Bikmazer",
-        "Oğuzhan Koyuncu",
-        "Elif Yilmaz Güleç"
-      ],
-      "journal": "International Journal of Developmental Disabilities",
-      "year": 2026,
-      "published_date": "2026-08-18",
-      "doi": "10.1080/20473869.2026.2718189",
-      "url": "https://doi.org/10.1080/20473869.2026.2718189",
-      "neurotype": [
-        "Autism"
-      ],
-      "framing": "Medical or diagnostic framing"
-    },
-    {
       "id": "10.1080/20473869.2026.2718177",
       "title": "Digital technology empowerment for preschool teachers in inclusive kindergartens: effects on teacher attitudes and social skills development in children with autism",
       "authors": [
@@ -11006,6 +10995,24 @@
         "Education"
       ],
       "framing": "Person-first language used"
+    },
+    {
+      "id": "10.1080/20473869.2026.2718189",
+      "title": "Biallelic TCF20 variants with a co-occurring PRKN microdeletion in two siblings with autism spectrum disorder: a case report",
+      "authors": [
+        "Bilgihan Bikmazer",
+        "Oğuzhan Koyuncu",
+        "Elif Yilmaz Güleç"
+      ],
+      "journal": "International Journal of Developmental Disabilities",
+      "year": 2026,
+      "published_date": "2026-08-18",
+      "doi": "10.1080/20473869.2026.2718189",
+      "url": "https://doi.org/10.1080/20473869.2026.2718189",
+      "neurotype": [
+        "Autism"
+      ],
+      "framing": "Medical or diagnostic framing"
     },
     {
       "id": "10.1007/s10803-026-07497-9",
@@ -11550,96 +11557,6 @@
         "service improvement"
       ],
       "framing": "Medical or diagnostic framing"
-    },
-    {
-      "id": "10.1080/20473869.2026.2710252",
-      "title": "Block building training enhances visual perspective taking in autistic children",
-      "authors": [
-        "Mi Tian",
-        "Shiyue Cao",
-        "Juncen Lu",
-        "Xin Li"
-      ],
-      "journal": "International Journal of Developmental Disabilities",
-      "year": 2026,
-      "published_date": "2026-08-06",
-      "doi": "10.1080/20473869.2026.2710252",
-      "url": "https://doi.org/10.1080/20473869.2026.2710252",
-      "neurotype": [
-        "Autism"
-      ],
-      "framing": "Neurodiversity-informed"
-    },
-    {
-      "id": "10.1080/20473869.2026.2712433",
-      "title": "Clinical features associated with autism spectrum disorder diagnosed before 30 months of age: evidence from tertiary care hospitals in Thailand",
-      "authors": [
-        "Yongyuth Chumkomlue",
-        "Anya Laopongsit",
-        "Nontiya Homkham",
-        "Pimwarat Srikummoon",
-        "Kamonrut Koobubpha",
-        "Patrinee Traisathit"
-      ],
-      "journal": "International Journal of Developmental Disabilities",
-      "year": 2026,
-      "published_date": "2026-08-06",
-      "doi": "10.1080/20473869.2026.2712433",
-      "url": "https://doi.org/10.1080/20473869.2026.2712433",
-      "neurotype": [
-        "Autism"
-      ],
-      "domains": [
-        "Healthcare"
-      ],
-      "framing": "Medical or diagnostic framing"
-    },
-    {
-      "id": "10.1177/10870547261475377",
-      "title": "Depressed or Disengaged? Disentangling Cognitive Disengagement Syndrome, ADHD, and Depression in Adults",
-      "authors": [
-        "Julian Kafka",
-        "Deborah Ebener",
-        "Serena Bujtor",
-        "Louis K. Nicholas"
-      ],
-      "journal": "Journal of Attention Disorders",
-      "year": 2026,
-      "published_date": "2026-08-06",
-      "doi": "10.1177/10870547261475377",
-      "url": "https://doi.org/10.1177/10870547261475377",
-      "neurotype": [
-        "ADHD"
-      ],
-      "domains": [
-        "Healthcare",
-        "Mental health"
-      ],
-      "abstract": "Objective: This study examined the associations between cognitive disengagement syndrome (CDS), ADHD, and depression in adults to clarify patterns of comorbidity and inform efforts to establish the nosological status of CDS. In addition, the latent structure of adult CDS symptoms was examined, and the clinical relevance of empirically derived CDS dimensions was evaluated. Method: Clinically referred adults completed self-report measures of CDS and depressive symptoms and were assessed for ADHD, anxiety, and depression using multi-informant diagnostic procedures. Exploratory factor analysis was conducted to evaluate the dimensional structure of CDS symptoms. Group comparisons examined differences in depressive symptom severity across diagnostic groups, and correlational analyses evaluated associations between CDS factor scores and depression. Results: Exploratory factor analysis supported a two-factor structure of CDS symptoms reflecting cognitive complaints and lethargy. Individuals with CDS reported significantly greater depressive symptom severity than individuals with ADHD. Both CDS factors were significantly associated with depressive symptoms, with lethargy demonstrating a str…"
-    },
-    {
-      "id": "10.1177/10870547261474553",
-      "title": "Prevalence of Attention-Deficit/Hyperactivity Disorder Across Gender and Sexual Identity Groups in Youth: A Whole-of-Population Study",
-      "authors": [
-        "Byron Rangiwai",
-        "Nicholas Bowden",
-        "Brodie Fraser",
-        "Zoe Kristensen",
-        "Sujin Kwak",
-        "Sujata Saha",
-        "Hiran Thabrew",
-        "Hien Vu",
-        "Rachael Lawrence Lodge"
-      ],
-      "journal": "Journal of Attention Disorders",
-      "year": 2026,
-      "published_date": "2026-08-06",
-      "doi": "10.1177/10870547261474553",
-      "url": "https://doi.org/10.1177/10870547261474553",
-      "neurotype": [
-        "ADHD"
-      ],
-      "abstract": "Purpose: To estimate attention-deficit/hyperactivity disorder (ADHD) prevalence across gender identity, transgender status, and sexual identity using whole-population linked data in Aotearoa New Zealand (NZ). Methods: A nationwide cohort study using the 2023 NZ Census linked to administrative health data within Stats NZ’s Integrated Data Infrastructure. Individuals aged 5 to 24 years were included. ADHD was identified from lifetime diagnosis and treatment records. Modified Poisson regression models estimated adjusted incident rate ratios (IRRs) by gender, transgender status, and sexual identity. Results: Among 1,266,456 individuals, 43,095 (3.4%) had ADHD. ADHD prevalence was higher among those identifying with another gender (10.3%) than males (4.6%) or females (2.0%), and among transgender (9.9%) than non-transgender individuals (3.4%). Among those aged 15 to 24 years, ADHD prevalence was higher in non-heterosexual (8.0%) than heterosexual individuals (3.6%). Adjusted analyses showed similarly elevated rates. Conclusion: ADHD prevalence was substantially higher among gender-diverse, transgender, and sexual diverse populations, highlighting the need for inclusive and equitable ass…"
     }
   ]
 }
