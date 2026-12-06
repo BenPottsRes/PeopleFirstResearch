@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T15:40:13Z",
+  "generated_at": "2026-12-06T15:41:57Z",
   "source_summary": "Updated daily from Crossref using a journal watchlist plus person-focused filters, plus optional cross-domain keyword queries",
   "schema_version": "1.0",
   "papers": [
@@ -2378,41 +2378,6 @@
       ]
     },
     {
-      "id": "10.1177/13623613261498478",
-      "title": "Everyday Sensory Experiences of Autistic University Students in Australia: An Experience Sampling Approach",
-      "authors": [
-        "Patrick Dwyer",
-        "Laura T. Broadbent",
-        "Max Bower",
-        "Sarah Curtis",
-        "Caden Hariz",
-        "Keira Plozza",
-        "Elizabeth Briese",
-        "Katy Unwin"
-      ],
-      "journal": "Autism",
-      "year": 2026,
-      "published_date": "2026-11-16",
-      "doi": "10.1177/13623613261498478",
-      "url": "https://doi.org/10.1177/13623613261498478",
-      "neurotype": [
-        "Autism"
-      ],
-      "domains": [
-        "Education",
-        "Mental health",
-        "Sensory environment",
-        "Service design"
-      ],
-      "tags": [
-        "access",
-        "lived experience",
-        "sensory"
-      ],
-      "abstract": "Sensory differences and discomfort are significant on-campus barriers for many autistic postsecondary students, but we know relatively little about what makes sensory environments accessible or inaccessible for autistic students. In this study, 19 autistic university students in Australia answered experience sampling questions thrice daily for 2 weeks. Quantitative sensory comfort ratings were significantly poorer when participants reported states of greater anxiety, irritability, emotional reactivity and exhaustion. Participants also reported more quantitative sensory discomfort when open-ended answers described feeling tired/exhausted, anxious or stressed/overwhelmed, rather than feeling relaxed/good. Our study cannot resolve the causality of these relationships. Notably, however, between-person trait differences in anxiety, irritability and exhaustion were not statistically related to sensory comfort. Qualitative-quantitative triangulation suggested that participants experienced less sensory comfort: in open-access spaces (notably, on campus, travelling and shopping) compared to closed-access spaces (notably, at home); to high-intensity (e.g., loud) than low-intensity (e.g., qui…",
-      "framing": "Neurodiversity-informed"
-    },
-    {
       "id": "10.1177/13623613261500528",
       "title": "Data Sharing in Autism Research: Case Studies From the United States and the United Kingdom and Recommendations for Practice",
       "authors": [
@@ -2455,6 +2420,41 @@
         "participatory"
       ],
       "abstract": "Data sharing has become common in Autism research. In the context of a history of eugenics, additional risks are present, including re-identification, misinterpretation and deficit-framing of Autism. We, a group of community members and researchers, aimed to (a) describe our ‘opt-in’ data-sharing approach in two Community-Based Participatory Research studies based in the United States (AASPIRE Outcomes Project) and the United Kingdom (Autism from Menstruation to Menopause; AM2M), (b) report on how many people opted to data share and (c) co-develop recommendations for ethical data sharing in Autism research. In the AASPIRE Outcomes Project, 680 of 870 (78.2%) participants opted to share quantitative survey data, with no differences by demographic, disability, or health characteristics. In AM2M, 36 of 100 (36.0%) participants opted to share longitudinal qualitative data, with significant variation when controlling for family-wise error rate by menopause status ( p = .007). We provide recommendations for ethical data sharing in Autism research, directed at governments, policy makers, research funders, data repositories, ethics boards and researchers. We favour approaches that centre a…"
+    },
+    {
+      "id": "10.1177/13623613261498478",
+      "title": "Everyday Sensory Experiences of Autistic University Students in Australia: An Experience Sampling Approach",
+      "authors": [
+        "Patrick Dwyer",
+        "Laura T. Broadbent",
+        "Max Bower",
+        "Sarah Curtis",
+        "Caden Hariz",
+        "Keira Plozza",
+        "Elizabeth Briese",
+        "Katy Unwin"
+      ],
+      "journal": "Autism",
+      "year": 2026,
+      "published_date": "2026-11-16",
+      "doi": "10.1177/13623613261498478",
+      "url": "https://doi.org/10.1177/13623613261498478",
+      "neurotype": [
+        "Autism"
+      ],
+      "domains": [
+        "Education",
+        "Mental health",
+        "Sensory environment",
+        "Service design"
+      ],
+      "tags": [
+        "access",
+        "lived experience",
+        "sensory"
+      ],
+      "abstract": "Sensory differences and discomfort are significant on-campus barriers for many autistic postsecondary students, but we know relatively little about what makes sensory environments accessible or inaccessible for autistic students. In this study, 19 autistic university students in Australia answered experience sampling questions thrice daily for 2 weeks. Quantitative sensory comfort ratings were significantly poorer when participants reported states of greater anxiety, irritability, emotional reactivity and exhaustion. Participants also reported more quantitative sensory discomfort when open-ended answers described feeling tired/exhausted, anxious or stressed/overwhelmed, rather than feeling relaxed/good. Our study cannot resolve the causality of these relationships. Notably, however, between-person trait differences in anxiety, irritability and exhaustion were not statistically related to sensory comfort. Qualitative-quantitative triangulation suggested that participants experienced less sensory comfort: in open-access spaces (notably, on campus, travelling and shopping) compared to closed-access spaces (notably, at home); to high-intensity (e.g., loud) than low-intensity (e.g., qui…",
+      "framing": "Neurodiversity-informed"
     },
     {
       "id": "10.1177/13623613261502235",
@@ -3604,24 +3604,6 @@
       "framing": "Neurodiversity-informed"
     },
     {
-      "id": "10.1007/s10803-026-07475-1",
-      "title": "Correction: The Links Between Parents’ Self-Stigma, Parental Burnout, Parental Competence, and Socio-Emotional Adjustment Among Parents of Children With Autism Spectrum Disorder",
-      "authors": [
-        "Yahya Aktu",
-        "Sabri Toğluk",
-        "Bilal Vural"
-      ],
-      "journal": "Journal of Autism and Developmental Disorders",
-      "year": 2026,
-      "published_date": "2026-11-01",
-      "doi": "10.1007/s10803-026-07475-1",
-      "url": "https://doi.org/10.1007/s10803-026-07475-1",
-      "neurotype": [
-        "Autism"
-      ],
-      "framing": "Mixed or transitional framing"
-    },
-    {
       "id": "10.1177/13623613261493269",
       "title": "“It Is Awful for Your Morale”: A Need for Person-Centered Approaches to Speech-Language Services for Autistic Young Adults",
       "authors": [
@@ -4199,28 +4181,6 @@
         "Healthcare"
       ],
       "abstract": "Objective: ADHD imposes substantial societal costs. This randomized controlled trial examined the cost-effectiveness of family mindfulness training (“MYmind”) versus medication in childhood ADHD. Method: An economic evaluation with a 10-month time horizon was conducted from a societal perspective. Children ( N = 88, M = 11.27 years, 70% boys) with ADHD were randomized to MYmind (8 weekly 1.5-hr group mindfulness sessions for children and parallel for their parents, plus a 2-months follow-up) or medication (4-months immediate-release methylphenidate). During the following 6 months, families had free treatment choice, allowing crossover. Costs were assessed using retrospective cost-questionnaires. Primary outcome measures were children’s inattention and quality-adjusted life years (QALYs). Secondary analyses included: hyperactivity/impulsivity, internalizing and externalizing problems as outcome measures, taking a healthcare (payers) perspective, shorter time horizons (2 and 4 months), a different inattention questionnaire, per protocol analyses, and exclusion of crossover participants. Results: At 10 months, primary cost-effectiveness analyses indicated that MYmind was inferior to m…"
-    },
-    {
-      "id": "10.1177/10870547261474912",
-      "title": "Pilot Randomized Trial of the Parental Friendship Coaching+ Program for Parents With Elevated ADHD and/or Depressive Symptoms",
-      "authors": [
-        "Sophie Smit",
-        "Sébastien Normand",
-        "Amori Yee Mikami"
-      ],
-      "journal": "Journal of Attention Disorders",
-      "year": 2026,
-      "published_date": "2026-11-01",
-      "doi": "10.1177/10870547261474912",
-      "url": "https://doi.org/10.1177/10870547261474912",
-      "neurotype": [
-        "ADHD"
-      ],
-      "domains": [
-        "Mental health",
-        "Quality of life"
-      ],
-      "abstract": "Introduction: Many parents of children with attention-deficit/hyperactivity disorder (ADHD) experience mental health challenges that may hinder engagement in behavioral parent training. This pilot randomized trial evaluated the feasibility and acceptability, and explored preliminary parent-related outcomes, of Parental Friendship Coaching+ (PFC+). PFC+ is an engagement-enhanced adaptation of Parental Friendship Coaching (PFC) for parents with elevated ADHD and/or depressive symptoms raising children with ADHD and peer difficulties. PFC trains parents to support their child’s friendships through social coaching. Method: Thirty-three Canadian parents ( M age = 38.9 years; 97% mothers) were randomized to 6 weeks of PFC+ ( n = 18) or waitlist control ( n = 15). Afterward, control parents received PFC+, while PFC+ parents entered naturalistic follow-up. PFC+ included participation-enhancing adaptations (e.g., one-time workshop, flexible coaching, online delivery) and connection-promoting adaptations (e.g., extended intake, treatment menu, peer-pairing). Results: On primary outcomes of treatment engagement, session completion was 97%, homework adherence averaged 81%, and alliance ratings…"
     },
     {
       "id": "10.1002/aur.70378",
@@ -10976,6 +10936,24 @@
       "framing": "Neurodiversity-informed"
     },
     {
+      "id": "10.1080/20473869.2026.2718189",
+      "title": "Biallelic TCF20 variants with a co-occurring PRKN microdeletion in two siblings with autism spectrum disorder: a case report",
+      "authors": [
+        "Bilgihan Bikmazer",
+        "Oğuzhan Koyuncu",
+        "Elif Yilmaz Güleç"
+      ],
+      "journal": "International Journal of Developmental Disabilities",
+      "year": 2026,
+      "published_date": "2026-08-18",
+      "doi": "10.1080/20473869.2026.2718189",
+      "url": "https://doi.org/10.1080/20473869.2026.2718189",
+      "neurotype": [
+        "Autism"
+      ],
+      "framing": "Medical or diagnostic framing"
+    },
+    {
       "id": "10.1080/20473869.2026.2718177",
       "title": "Digital technology empowerment for preschool teachers in inclusive kindergartens: effects on teacher attitudes and social skills development in children with autism",
       "authors": [
@@ -10995,24 +10973,6 @@
         "Education"
       ],
       "framing": "Person-first language used"
-    },
-    {
-      "id": "10.1080/20473869.2026.2718189",
-      "title": "Biallelic TCF20 variants with a co-occurring PRKN microdeletion in two siblings with autism spectrum disorder: a case report",
-      "authors": [
-        "Bilgihan Bikmazer",
-        "Oğuzhan Koyuncu",
-        "Elif Yilmaz Güleç"
-      ],
-      "journal": "International Journal of Developmental Disabilities",
-      "year": 2026,
-      "published_date": "2026-08-18",
-      "doi": "10.1080/20473869.2026.2718189",
-      "url": "https://doi.org/10.1080/20473869.2026.2718189",
-      "neurotype": [
-        "Autism"
-      ],
-      "framing": "Medical or diagnostic framing"
     },
     {
       "id": "10.1007/s10803-026-07497-9",
@@ -11505,58 +11465,6 @@
       ],
       "abstract": "Abstract This scoping review is the first to systematically map the literature on suicidality in autistic adults through the lens of Joiner’s Interpersonal Theory of Suicide (ITS). Reviewing 51 studies and distinguishing between those directly assessing ITS constructs and those conceptually interpreted in relation to its components, we find preliminary support for the relevance of thwarted belongingness, perceived burdensomeness, and acquired capability in this population, while identifying meaningful variability in how these constructs manifest compared to non-autistic individuals. A cluster of autism-specific risk processes, including camouflaging, intersecting minority identities, emotional and physiological dysregulation, and intolerance of uncertainty, extends beyond the original framework and warrants further longitudinal empirical investigation. Developed in collaboration with autistic co-researchers, we propose an autism-specific adaptation of the ITS as a theoretically informed scaffold, intended as a pragmatic starting point for future research and for informing suicide risk formulation in clinical practice with autistic adults.",
       "framing": "Neurodiversity-informed"
-    },
-    {
-      "id": "10.1007/s10803-026-07477-z",
-      "title": "Autism Stigma and Employment: A Scoping Review",
-      "authors": [
-        "Lacy M. Poiencot",
-        "Laura K. Vogtle",
-        "Ingrid Franc"
-      ],
-      "journal": "Journal of Autism and Developmental Disorders",
-      "year": 2026,
-      "published_date": "2026-08-07",
-      "doi": "10.1007/s10803-026-07477-z",
-      "url": "https://doi.org/10.1007/s10803-026-07477-z",
-      "neurotype": [
-        "Autism"
-      ],
-      "domains": [
-        "Employment"
-      ],
-      "tags": [
-        "lived experience"
-      ],
-      "abstract": "Abstract Purpose Despite the growing awareness of neurodivergence, autistic adults continue to face disproportionately low employment rates worldwide compared to the neurotypical population. This scoping review investigates the impact of social stigma on the employment outcomes of autistic individuals, aiming to understand the experiences of autistic adults in the workplace with the research question: How does the stigma surrounding autism affect the employment outcomes of autistic individuals? Methods This scoping review examined 14 qualitative studies published over the last 10 years and synthesized the perspectives of both employers and autistic employees to identify key themes shaping their workplace experiences. Results The findings suggest that stigma, evident through misconceptions and a lack of inclusive workplace cultures, often results in discriminatory practices and limits employment opportunities while negatively affecting the well-being of autistic individuals. Four consolidated themes emerged from the autistic perspective: inclusive practices, the importance of fitting in, generalizations about autism, and masking or social camouflaging. From the employer’s perspectiv…",
-      "framing": "Neurodiversity-informed"
-    },
-    {
-      "id": "10.1080/20473869.2026.2713737",
-      "title": "Blended learning in autism spectrum disorder: a systematic review of efficacy and implementation",
-      "authors": [
-        "Ahmed Ghorbel",
-        "Mohamed Yaakoubi",
-        "Mohamed Moncef Kammoun",
-        "Faical Farhat",
-        "Adnene Gharbi",
-        "Omar Trabelsi"
-      ],
-      "journal": "International Journal of Developmental Disabilities",
-      "year": 2026,
-      "published_date": "2026-08-07",
-      "doi": "10.1080/20473869.2026.2713737",
-      "url": "https://doi.org/10.1080/20473869.2026.2713737",
-      "neurotype": [
-        "Autism"
-      ],
-      "domains": [
-        "Service design"
-      ],
-      "tags": [
-        "service improvement"
-      ],
-      "framing": "Medical or diagnostic framing"
     }
   ]
 }
