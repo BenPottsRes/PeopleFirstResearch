@@ -1,8 +1,53 @@
 {
-  "generated_at": "2026-12-06T15:41:57Z",
+  "generated_at": "2026-12-07T19:38:26Z",
   "source_summary": "Updated daily from Crossref using a journal watchlist plus person-focused filters, plus optional cross-domain keyword queries",
   "schema_version": "1.0",
   "papers": [
+    {
+      "id": "10.1177/13623613261517516",
+      "title": "Editor’s Note: Autism Prevalence associated with Higher-Intensity Childhood Vaccination Schedules: Cross-Country Evidence",
+      "journal": "Autism",
+      "year": 2026,
+      "published_date": "2026-12-07",
+      "doi": "10.1177/13623613261517516",
+      "url": "https://doi.org/10.1177/13623613261517516",
+      "neurotype": [
+        "Autism"
+      ]
+    },
+    {
+      "id": "10.1177/25739581261514560",
+      "title": "Movement Woven into Perception—An Account of Motor Stereotypy in Autism",
+      "authors": [
+        "Gavin Schoch"
+      ],
+      "journal": "Autism in Adulthood",
+      "year": 2026,
+      "published_date": "2026-12-07",
+      "doi": "10.1177/25739581261514560",
+      "url": "https://doi.org/10.1177/25739581261514560",
+      "neurotype": [
+        "Autism"
+      ]
+    },
+    {
+      "id": "10.1007/s40489-026-00611-8",
+      "title": "Attunement Between Autistic Individuals and Caregivers: A Systematic Review",
+      "authors": [
+        "Felicia B. Bernhard",
+        "Camille Skubik-Peplaski",
+        "Jenny M. Dorich"
+      ],
+      "journal": "Review Journal of Autism and Developmental Disorders",
+      "year": 2026,
+      "published_date": "2026-12-07",
+      "doi": "10.1007/s40489-026-00611-8",
+      "url": "https://doi.org/10.1007/s40489-026-00611-8",
+      "neurotype": [
+        "Autism"
+      ],
+      "framing": "Neurodiversity-informed"
+    },
     {
       "id": "10.1108/aia-04-2026-0048",
       "title": "Breaking down barriers to parental support and strengthening family relationships for imprisoned fathers of autistic children",
@@ -27,6 +72,105 @@
       ],
       "abstract": "Purpose Imprisoned fathers face significant barriers to supporting meaningful relationships with their children. These challenges may be intensified when children are autistic, particularly when fathers have limited knowledge of autism and little opportunities to access relevant parenting support. Although there are initiatives on prison-based parenting support, there exists a gap in autism-specific knowledge within this context. Therefore the purpose of this study is to explore the impact of a prison based autism-informed parenting programme. Design/methodology/approach This study assesses a programme designed to increase fathers’ understanding of autism and support more meaningful interactions with their autistic children during family visits. The programme was delivered in a Scottish prison, with nine fathers, across seven distinct but interconnected sessions. Post-programme insights from fathers who accessed the programme were analysed using reflexive thematic analysis. Findings The findings suggest that fathers benefitted from an enhanced confidence in communicating, connecting and playing with their children. The identified themes highlight an improved understanding of their…",
       "framing": "Neurodiversity-informed"
+    },
+    {
+      "id": "10.1177/13623613261509492",
+      "title": "Examining Accessibility of the Values in Action Inventory of Strengths – Youth Survey to Identify Character Strengths in Autistic Young People Through Multiple Informant Perspectives: A Cognitive Interview Study",
+      "authors": [
+        "Jiedi Lei",
+        "Daniela Krouzkova"
+      ],
+      "journal": "Autism",
+      "year": 2026,
+      "published_date": "2026-12-06",
+      "doi": "10.1177/13623613261509492",
+      "url": "https://doi.org/10.1177/13623613261509492",
+      "neurotype": [
+        "Autism"
+      ],
+      "domains": [
+        "Communication",
+        "Mental health",
+        "Sensory environment"
+      ],
+      "tags": [
+        "communication",
+        "lived experience",
+        "sensory"
+      ],
+      "abstract": "Strengths-based autism research has called for greater use of positive psychology approaches, including the Character Strengths (CS) framework, to understand individual differences. However, the use of standardised CS assessments remains limited. This study explored the feasibility of the Values in Action Youth (VIA-Y) survey for assessing CS in autistic youths using a multi-informant approach (self, parent/carer and professional reports). Cognitive interviews were conducted with 13 autistic youths (12–15 years), 15 parents/carers and 11 professionals supporting autistic youths (8–15 years) in the United Kingdom. Responses were coded for alignment with the intended item meaning and requested clarifications alongside conventional content analysis of contextual factors influencing strengths expression. Overall, participants found the VIA-Y accessible, as approximately 50% of items were completed without assistance by each participant group. For measurement revision, participants highlighted the need to reduce abstract language used to improve clarity, and the need for items to have greater context specificity, as individual differences in social, cognitive, sensory and mental health…"
+    },
+    {
+      "id": "10.1080/20473869.2026.2770850",
+      "title": "The impact of restructured picture book-based intervention on emotional competence in autistic children",
+      "authors": [
+        "Jiahe Li",
+        "Kelan Qiu",
+        "Xu Liu",
+        "Liao Xu",
+        "Yi Chen",
+        "Jing Zhao"
+      ],
+      "journal": "International Journal of Developmental Disabilities",
+      "year": 2026,
+      "published_date": "2026-12-06",
+      "doi": "10.1080/20473869.2026.2770850",
+      "url": "https://doi.org/10.1080/20473869.2026.2770850",
+      "neurotype": [
+        "Autism"
+      ],
+      "framing": "Neurodiversity-informed"
+    },
+    {
+      "id": "10.1080/20473869.2026.2768286",
+      "title": "Serum zonulin, occludin, and vitamin D levels in children with autism spectrum disorder: associations with clinical severity and repetitive behaviors",
+      "authors": [
+        "Merve Soyhan Bal",
+        "Elif Abanoz",
+        "Ayla Uzun Cicek",
+        "Serkan Bolat"
+      ],
+      "journal": "International Journal of Developmental Disabilities",
+      "year": 2026,
+      "published_date": "2026-12-06",
+      "doi": "10.1080/20473869.2026.2768286",
+      "url": "https://doi.org/10.1080/20473869.2026.2768286",
+      "neurotype": [
+        "Autism"
+      ],
+      "domains": [
+        "Healthcare"
+      ],
+      "framing": "Mixed or transitional framing"
+    },
+    {
+      "id": "10.1002/aur.70379",
+      "title": "Pain Conditions in Medicare‐Enrolled Autistic Older Adults by Intellectual Disability Status",
+      "authors": [
+        "Michelle D. Failla",
+        "Andrew Gothard",
+        "Alison Deitsch",
+        "Diamantis I. Tsilimigras",
+        "Frank J. Symons",
+        "Chantel C. Burkitt",
+        "Brittany N. Hand"
+      ],
+      "journal": "Autism Research",
+      "year": 2026,
+      "published_date": "2026-12-06",
+      "doi": "10.1002/aur.70379",
+      "url": "https://doi.org/10.1002/aur.70379",
+      "neurotype": [
+        "Autism"
+      ],
+      "domains": [
+        "Sensory environment"
+      ],
+      "tags": [
+        "sensory"
+      ],
+      "abstract": "ABSTRACT Autistic individuals may communicate pain differently, complicating diagnosis and management of pain‐related conditions. Chronic pain prevalence increases with age in the general population, but little is known about chronic pain in aging autistic people. Given altered sensory responsiveness and higher odds of other aging‐related conditions among autistic individuals, we hypothesized autistic older adults with and without intellectual disability (ID) would have higher odds of 54 chronic pain‐related conditions than controls. We performed a retrospective cohort study analyzing inpatient and outpatient Medicare standard analytical files from 2016 to 2021. We used propensity score matching to balance cohorts on key characteristics. Our cohorts included 5839 autistic older adults without ID, 4528 autistic older adults with ID, 91,331 older adults with ID only, and 199,229 controls. Older adults with autism and/or ID had significantly greater odds of conditions typically diagnosed with physical exams or imaging than controls including: scoliosis, Parkinson's disease, chronic prostatitis, chronic ulcer, and traumatic brain injury sequelae. They also had significantly lower odds…",
+      "framing": "Mixed or transitional framing"
     },
     {
       "id": "10.1007/s10803-026-07635-3",
@@ -10936,24 +11080,6 @@
       "framing": "Neurodiversity-informed"
     },
     {
-      "id": "10.1080/20473869.2026.2718189",
-      "title": "Biallelic TCF20 variants with a co-occurring PRKN microdeletion in two siblings with autism spectrum disorder: a case report",
-      "authors": [
-        "Bilgihan Bikmazer",
-        "Oğuzhan Koyuncu",
-        "Elif Yilmaz Güleç"
-      ],
-      "journal": "International Journal of Developmental Disabilities",
-      "year": 2026,
-      "published_date": "2026-08-18",
-      "doi": "10.1080/20473869.2026.2718189",
-      "url": "https://doi.org/10.1080/20473869.2026.2718189",
-      "neurotype": [
-        "Autism"
-      ],
-      "framing": "Medical or diagnostic framing"
-    },
-    {
       "id": "10.1080/20473869.2026.2718177",
       "title": "Digital technology empowerment for preschool teachers in inclusive kindergartens: effects on teacher attitudes and social skills development in children with autism",
       "authors": [
@@ -10973,6 +11099,24 @@
         "Education"
       ],
       "framing": "Person-first language used"
+    },
+    {
+      "id": "10.1080/20473869.2026.2718189",
+      "title": "Biallelic TCF20 variants with a co-occurring PRKN microdeletion in two siblings with autism spectrum disorder: a case report",
+      "authors": [
+        "Bilgihan Bikmazer",
+        "Oğuzhan Koyuncu",
+        "Elif Yilmaz Güleç"
+      ],
+      "journal": "International Journal of Developmental Disabilities",
+      "year": 2026,
+      "published_date": "2026-08-18",
+      "doi": "10.1080/20473869.2026.2718189",
+      "url": "https://doi.org/10.1080/20473869.2026.2718189",
+      "neurotype": [
+        "Autism"
+      ],
+      "framing": "Medical or diagnostic framing"
     },
     {
       "id": "10.1007/s10803-026-07497-9",
@@ -11403,68 +11547,6 @@
         "Education"
       ],
       "framing": "Mixed or transitional framing"
-    },
-    {
-      "id": "10.1007/s10803-026-07463-5",
-      "title": "“It is Just Too Overwhelming and Constant”: Environmental Influences on Anxiety and Depression in Autistic Young People",
-      "authors": [
-        "Sarah Hampton",
-        "Will Mandy",
-        "Reesha Zahir",
-        "Odette Miller",
-        "Susannah Carter",
-        "Emily Midouhas",
-        "Eirini Flouri",
-        "Kate Cooper"
-      ],
-      "journal": "Journal of Autism and Developmental Disorders",
-      "year": 2026,
-      "published_date": "2026-08-08",
-      "doi": "10.1007/s10803-026-07463-5",
-      "url": "https://doi.org/10.1007/s10803-026-07463-5",
-      "neurotype": [
-        "Autism"
-      ],
-      "domains": [
-        "Education",
-        "Mental health",
-        "Sensory environment",
-        "Service design"
-      ],
-      "tags": [
-        "access",
-        "lived experience",
-        "sensory"
-      ],
-      "abstract": "Abstract Purpose Autistic people experience high rates of anxiety and depression, yet an evidence-based understanding of how and why these difficulties first develop is lacking. By centring autistic young people’s accounts, this study aims to understand how interactions between autistic people and their environment throughout childhood and adolescence give rise to anxiety and depression. Methods Twenty autistic young people aged 10–18 and 30 parents of autistic young people aged 5–18 completed semi-structured qualitative interviews about experiences of anxiety and depression. Results Framework Analysis identified three themes. External demands and pressures : Participants described the weight of pressures to meet non-autistic standards within school, social and sensory environments. Autonomy and control : Young people struggled with environments not under their control. They benefited from a balance of structure and autonomy within home and school settings. Safety , trust and predictability : Trust and acceptance from others (such as family, peers, teachers and professionals), access to safe places (such as home and nature), and engaging in interests were important protective facto…",
-      "framing": "Neurodiversity-informed"
-    },
-    {
-      "id": "10.1007/s40489-026-00580-y",
-      "title": "Using the Interpersonal Theory of Suicide to Inform Our Understanding of Suicide Risk in Autism Spectrum Disorder: A Scoping Review",
-      "authors": [
-        "Caitlin M. Grieve",
-        "Annelieke M. Roest",
-        "Susan W. White",
-        "Colin O.W. Ganzevoort",
-        "R.W.H. Smit",
-        "Jeroen Bekius",
-        "Ingrid D.C. van Balkom",
-        "Kirstin Greaves-Lord"
-      ],
-      "journal": "Review Journal of Autism and Developmental Disorders",
-      "year": 2026,
-      "published_date": "2026-08-08",
-      "doi": "10.1007/s40489-026-00580-y",
-      "url": "https://doi.org/10.1007/s40489-026-00580-y",
-      "neurotype": [
-        "Autism"
-      ],
-      "domains": [
-        "Healthcare"
-      ],
-      "abstract": "Abstract This scoping review is the first to systematically map the literature on suicidality in autistic adults through the lens of Joiner’s Interpersonal Theory of Suicide (ITS). Reviewing 51 studies and distinguishing between those directly assessing ITS constructs and those conceptually interpreted in relation to its components, we find preliminary support for the relevance of thwarted belongingness, perceived burdensomeness, and acquired capability in this population, while identifying meaningful variability in how these constructs manifest compared to non-autistic individuals. A cluster of autism-specific risk processes, including camouflaging, intersecting minority identities, emotional and physiological dysregulation, and intolerance of uncertainty, extends beyond the original framework and warrants further longitudinal empirical investigation. Developed in collaboration with autistic co-researchers, we propose an autism-specific adaptation of the ITS as a theoretically informed scaffold, intended as a pragmatic starting point for future research and for informing suicide risk formulation in clinical practice with autistic adults.",
-      "framing": "Neurodiversity-informed"
     }
   ]
 }
