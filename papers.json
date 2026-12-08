@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T19:38:26Z",
+  "generated_at": "2026-12-08T18:32:14Z",
   "source_summary": "Updated daily from Crossref using a journal watchlist plus person-focused filters, plus optional cross-domain keyword queries",
   "schema_version": "1.0",
   "papers": [
@@ -2522,6 +2522,41 @@
       ]
     },
     {
+      "id": "10.1177/13623613261498478",
+      "title": "Everyday Sensory Experiences of Autistic University Students in Australia: An Experience Sampling Approach",
+      "authors": [
+        "Patrick Dwyer",
+        "Laura T. Broadbent",
+        "Max Bower",
+        "Sarah Curtis",
+        "Caden Hariz",
+        "Keira Plozza",
+        "Elizabeth Briese",
+        "Katy Unwin"
+      ],
+      "journal": "Autism",
+      "year": 2026,
+      "published_date": "2026-11-16",
+      "doi": "10.1177/13623613261498478",
+      "url": "https://doi.org/10.1177/13623613261498478",
+      "neurotype": [
+        "Autism"
+      ],
+      "domains": [
+        "Education",
+        "Mental health",
+        "Sensory environment",
+        "Service design"
+      ],
+      "tags": [
+        "access",
+        "lived experience",
+        "sensory"
+      ],
+      "abstract": "Sensory differences and discomfort are significant on-campus barriers for many autistic postsecondary students, but we know relatively little about what makes sensory environments accessible or inaccessible for autistic students. In this study, 19 autistic university students in Australia answered experience sampling questions thrice daily for 2 weeks. Quantitative sensory comfort ratings were significantly poorer when participants reported states of greater anxiety, irritability, emotional reactivity and exhaustion. Participants also reported more quantitative sensory discomfort when open-ended answers described feeling tired/exhausted, anxious or stressed/overwhelmed, rather than feeling relaxed/good. Our study cannot resolve the causality of these relationships. Notably, however, between-person trait differences in anxiety, irritability and exhaustion were not statistically related to sensory comfort. Qualitative-quantitative triangulation suggested that participants experienced less sensory comfort: in open-access spaces (notably, on campus, travelling and shopping) compared to closed-access spaces (notably, at home); to high-intensity (e.g., loud) than low-intensity (e.g., qui…",
+      "framing": "Neurodiversity-informed"
+    },
+    {
       "id": "10.1177/13623613261500528",
       "title": "Data Sharing in Autism Research: Case Studies From the United States and the United Kingdom and Recommendations for Practice",
       "authors": [
@@ -2564,41 +2599,6 @@
         "participatory"
       ],
       "abstract": "Data sharing has become common in Autism research. In the context of a history of eugenics, additional risks are present, including re-identification, misinterpretation and deficit-framing of Autism. We, a group of community members and researchers, aimed to (a) describe our ‘opt-in’ data-sharing approach in two Community-Based Participatory Research studies based in the United States (AASPIRE Outcomes Project) and the United Kingdom (Autism from Menstruation to Menopause; AM2M), (b) report on how many people opted to data share and (c) co-develop recommendations for ethical data sharing in Autism research. In the AASPIRE Outcomes Project, 680 of 870 (78.2%) participants opted to share quantitative survey data, with no differences by demographic, disability, or health characteristics. In AM2M, 36 of 100 (36.0%) participants opted to share longitudinal qualitative data, with significant variation when controlling for family-wise error rate by menopause status ( p = .007). We provide recommendations for ethical data sharing in Autism research, directed at governments, policy makers, research funders, data repositories, ethics boards and researchers. We favour approaches that centre a…"
-    },
-    {
-      "id": "10.1177/13623613261498478",
-      "title": "Everyday Sensory Experiences of Autistic University Students in Australia: An Experience Sampling Approach",
-      "authors": [
-        "Patrick Dwyer",
-        "Laura T. Broadbent",
-        "Max Bower",
-        "Sarah Curtis",
-        "Caden Hariz",
-        "Keira Plozza",
-        "Elizabeth Briese",
-        "Katy Unwin"
-      ],
-      "journal": "Autism",
-      "year": 2026,
-      "published_date": "2026-11-16",
-      "doi": "10.1177/13623613261498478",
-      "url": "https://doi.org/10.1177/13623613261498478",
-      "neurotype": [
-        "Autism"
-      ],
-      "domains": [
-        "Education",
-        "Mental health",
-        "Sensory environment",
-        "Service design"
-      ],
-      "tags": [
-        "access",
-        "lived experience",
-        "sensory"
-      ],
-      "abstract": "Sensory differences and discomfort are significant on-campus barriers for many autistic postsecondary students, but we know relatively little about what makes sensory environments accessible or inaccessible for autistic students. In this study, 19 autistic university students in Australia answered experience sampling questions thrice daily for 2 weeks. Quantitative sensory comfort ratings were significantly poorer when participants reported states of greater anxiety, irritability, emotional reactivity and exhaustion. Participants also reported more quantitative sensory discomfort when open-ended answers described feeling tired/exhausted, anxious or stressed/overwhelmed, rather than feeling relaxed/good. Our study cannot resolve the causality of these relationships. Notably, however, between-person trait differences in anxiety, irritability and exhaustion were not statistically related to sensory comfort. Qualitative-quantitative triangulation suggested that participants experienced less sensory comfort: in open-access spaces (notably, on campus, travelling and shopping) compared to closed-access spaces (notably, at home); to high-intensity (e.g., loud) than low-intensity (e.g., qui…",
-      "framing": "Neurodiversity-informed"
     },
     {
       "id": "10.1177/13623613261502235",
@@ -7626,60 +7626,6 @@
       "abstract": "Health care and early education systems are common entry points for autism identification and specialized services. However, culturally and linguistically diverse families are less likely to experience timely or positive interactions within these systems. This pilot feasibility study examined implementation outcomes of using non-specialist providers (NSPs) within a community-based non-profit organization to support early service navigation while also promoting caregiver use of evidence-based parenting and self-care strategies. Six multilingual NSPs completed a web-based training and delivered a four-session program, the Family Care Project, to 35 families of children aged 16 months to 5 years for whom there were developmental concerns. Implementation outcomes were assessed using Proctor’s taxonomy, including acceptability, feasibility, appropriateness, adoption, penetration, and sustainability. All families completed all four sessions within 5 weeks. NSPs reported high acceptability, feasibility, and appropriateness of the training and caregiver-facing materials; adoption was high, with 95% of planned module content delivered. At the 5-month follow-up, NSPs reported continued progr…"
     },
     {
-      "id": "10.1177/13623613261472991",
-      "title": "Health Care Transition Experiences for Rural and Urban Autistic Adolescents and Young Adults: A Qualitative Analysis",
-      "authors": [
-        "E Zhang",
-        "Makenna Snyder",
-        "Wafaa Alduraidi",
-        "Spencer Hunley",
-        "Kristin Sohl",
-        "Nancy Cheak-Zamora",
-        "Eve-Lynn Nelson"
-      ],
-      "journal": "Autism",
-      "year": 2026,
-      "published_date": "2026-10-01",
-      "doi": "10.1177/13623613261472991",
-      "url": "https://doi.org/10.1177/13623613261472991",
-      "neurotype": [
-        "Autism"
-      ],
-      "domains": [
-        "Mental health"
-      ],
-      "tags": [
-        "lived experience"
-      ],
-      "abstract": "Health care transition (HCT) is underexplored among autistic adolescents and young adults (AYAs). We explored autistic AYAs’ HCT experiences through virtual semi-structured interviews with 19 participants (mean age = 21.4 years; range = 15–25). Data were analyzed using reflexive thematic analysis and interpreted through self-determination theory (SDT). Participants described HCT as marked by increased expectations for independent health care management without commensurate preparation, relational continuity, or structural support. Findings were organized around SDT domains of competence, autonomy, and relatedness, which were interconnected. Gaps in competence constrained autonomy and contributed to stress and care avoidance. Autonomy was negotiated and situational, often supported through ongoing caregiver involvement rather than full independence. Relatedness was undermined by fragmented care, limited continuity, and experiences of being dismissed by providers. Structural factors (transportation, insurance acceptance, provider availability, and rurality) shaped when and how these psychological needs could be met, amplifying transition-related challenges. Autistic AYAs want to take…"
-    },
-    {
-      "id": "10.1177/13623613261472939",
-      "title": "The Use of the Clinical Global Impressions Scale in Psychosocial Interventions for Autism Characteristics: A Systematic Review",
-      "authors": [
-        "Magdalena Glod",
-        "Victoria Grahame",
-        "Jacqui Rodgers"
-      ],
-      "journal": "Autism",
-      "year": 2026,
-      "published_date": "2026-10-01",
-      "doi": "10.1177/13623613261472939",
-      "url": "https://doi.org/10.1177/13623613261472939",
-      "neurotype": [
-        "Autism"
-      ],
-      "domains": [
-        "Communication",
-        "Healthcare"
-      ],
-      "tags": [
-        "communication"
-      ],
-      "abstract": "The increase in intervention diversity to improve core difficulties in autism has resulted in the development and proliferation of a variety of measures to assess change. The Clinical Global Impressions (CGI) scale has been recommended for use in pharmacological autism clinical trials to monitor individuals’ progress. No specific recommendations have been made for an outcome measure for psychosocial interventions. This review aimed to evaluate available evidence of a use of the CGI scale as an outcome measure in psychosocial interventions for autism characteristics. A systematic search of electronic databases identified 22 primary studies utilising the CGI scale to evaluate change across a range of social, communication and behavioural interventions for autistic people. The lack of consistency in the use of the measure was evident. This applied to the variety of constructs being measured, inconsistent application and scoring methods, which all limited the CGI scale’s reliability and validity. Despite the widespread use of the CGI scale in psychosocial clinical trials for autistic people, the lack of standardisation hampers conclusions regarding the evidence of its effectiveness in…",
-      "framing": "Neurodiversity-informed"
-    },
-    {
       "id": "10.1002/aur.70350",
       "title": "Predictors of Change in Severity of Self‐Injurious Behaviors in Preschool‐Aged Autistic Children",
       "authors": [
@@ -9179,6 +9125,25 @@
       "framing": "Neurodiversity-informed"
     },
     {
+      "id": "10.1108/aia-01-2026-0006",
+      "title": "Diagnostic stability of autism spectrum disorder across the lifespan: systematic review and meta-analysis",
+      "authors": [
+        "Ola Khalid Alsalmi",
+        "Ruth D. Taylor",
+        "Steven Jones"
+      ],
+      "journal": "Advances in Autism",
+      "year": 2026,
+      "published_date": "2026-09-14",
+      "doi": "10.1108/aia-01-2026-0006",
+      "url": "https://doi.org/10.1108/aia-01-2026-0006",
+      "neurotype": [
+        "Autism"
+      ],
+      "abstract": "Purpose Autism spectrum disorder (ASD) is a neurodevelopmental disorder with highly variable presentation, developmental trajectories and outcomes. While traditionally considered a lifelong condition, recent evidence suggests that the diagnostic status may evolve over time in certain individuals. The aim of this systematic review with meta-analysis is to investigate long-term stability of ASD diagnosis at different developmental periods, considering the impact of diagnostic instruments, duration of follow-up and characteristics of individuals. Design/methodology/approach A systematic search following PRISMA 2020 guidelines using MEDLINE, PsycINFO and CINAHL. Studies included were longitudinal in design, published from 2014, with a follow-up period of 24 months or longer and had defined diagnostic criteria applied at both baseline and follow-up. Nine eligible studies (n = 4,436) were identified, and the pooled estimates of diagnostic stability were derived from the fixed- and random-effects models. Subgroup analyses assessed differences by follow-up, approach to diagnosis and age at diagnosis to age at follow-up. Findings Diagnostic stability estimates varied widely, with a pooled p…",
+      "framing": "Medical or diagnostic framing"
+    },
+    {
       "id": "10.1108/aia-06-2026-0082",
       "title": "Co-existing autism and personality disorder needs in adult inpatient services: prevalence and demographic profiling",
       "authors": [
@@ -9205,25 +9170,6 @@
         "access"
       ],
       "abstract": "Purpose Evidence suggests a complex relationship between autism and personality disorder, including overlap and co-occurrence of symptomology and aetiology. Yet, missed and misdiagnosis remain key challenges, particularly within secure care. This study aims to profile those with and without co-existing autism and personality disorder diagnoses, for the purpose of identifying potential disparities in care and ensuring access to holistic care pathways and better outcomes. Design/methodology/approach A retrospective file review of data was conducted to ascertain the prevalence of autism and personality disorder diagnoses, independently and concurrently, in 226 service users admitted to inpatient mental health services. Findings Overall, 9.7% of participants were autistic with a co-occurring personality disorder diagnosis. Participants more commonly had a personality disorder diagnosis without autism (29.2%), autism without a personality disorder diagnosis (16.4%), or neither diagnosis (44.7%). Gender was predictive of diagnostic group, with females more commonly having a personality disorder diagnosis (65.2% vs 20.1%) or co-existing diagnoses (15.2% vs 7.8%). Males were more commonly…"
-    },
-    {
-      "id": "10.1108/aia-01-2026-0006",
-      "title": "Diagnostic stability of autism spectrum disorder across the lifespan: systematic review and meta-analysis",
-      "authors": [
-        "Ola Khalid Alsalmi",
-        "Ruth D. Taylor",
-        "Steven Jones"
-      ],
-      "journal": "Advances in Autism",
-      "year": 2026,
-      "published_date": "2026-09-14",
-      "doi": "10.1108/aia-01-2026-0006",
-      "url": "https://doi.org/10.1108/aia-01-2026-0006",
-      "neurotype": [
-        "Autism"
-      ],
-      "abstract": "Purpose Autism spectrum disorder (ASD) is a neurodevelopmental disorder with highly variable presentation, developmental trajectories and outcomes. While traditionally considered a lifelong condition, recent evidence suggests that the diagnostic status may evolve over time in certain individuals. The aim of this systematic review with meta-analysis is to investigate long-term stability of ASD diagnosis at different developmental periods, considering the impact of diagnostic instruments, duration of follow-up and characteristics of individuals. Design/methodology/approach A systematic search following PRISMA 2020 guidelines using MEDLINE, PsycINFO and CINAHL. Studies included were longitudinal in design, published from 2014, with a follow-up period of 24 months or longer and had defined diagnostic criteria applied at both baseline and follow-up. Nine eligible studies (n = 4,436) were identified, and the pooled estimates of diagnostic stability were derived from the fixed- and random-effects models. Subgroup analyses assessed differences by follow-up, approach to diagnosis and age at diagnosis to age at follow-up. Findings Diagnostic stability estimates varied widely, with a pooled p…",
-      "framing": "Medical or diagnostic framing"
     },
     {
       "id": "10.1007/s10803-026-07489-9",
@@ -11080,6 +11026,24 @@
       "framing": "Neurodiversity-informed"
     },
     {
+      "id": "10.1080/20473869.2026.2718189",
+      "title": "Biallelic TCF20 variants with a co-occurring PRKN microdeletion in two siblings with autism spectrum disorder: a case report",
+      "authors": [
+        "Bilgihan Bikmazer",
+        "Oğuzhan Koyuncu",
+        "Elif Yilmaz Güleç"
+      ],
+      "journal": "International Journal of Developmental Disabilities",
+      "year": 2026,
+      "published_date": "2026-08-18",
+      "doi": "10.1080/20473869.2026.2718189",
+      "url": "https://doi.org/10.1080/20473869.2026.2718189",
+      "neurotype": [
+        "Autism"
+      ],
+      "framing": "Medical or diagnostic framing"
+    },
+    {
       "id": "10.1080/20473869.2026.2718177",
       "title": "Digital technology empowerment for preschool teachers in inclusive kindergartens: effects on teacher attitudes and social skills development in children with autism",
       "authors": [
@@ -11099,24 +11063,6 @@
         "Education"
       ],
       "framing": "Person-first language used"
-    },
-    {
-      "id": "10.1080/20473869.2026.2718189",
-      "title": "Biallelic TCF20 variants with a co-occurring PRKN microdeletion in two siblings with autism spectrum disorder: a case report",
-      "authors": [
-        "Bilgihan Bikmazer",
-        "Oğuzhan Koyuncu",
-        "Elif Yilmaz Güleç"
-      ],
-      "journal": "International Journal of Developmental Disabilities",
-      "year": 2026,
-      "published_date": "2026-08-18",
-      "doi": "10.1080/20473869.2026.2718189",
-      "url": "https://doi.org/10.1080/20473869.2026.2718189",
-      "neurotype": [
-        "Autism"
-      ],
-      "framing": "Medical or diagnostic framing"
     },
     {
       "id": "10.1007/s10803-026-07497-9",
@@ -11525,28 +11471,6 @@
         "Mental health"
       ],
       "abstract": "Background: Autistic young adults face elevated risks for depression, and emerging evidence indicates that some engage in substance use. Residential status and social satisfaction may be related to these outcomes, yet little research has examined their interplay in autistic populations. Methods: We used baseline data from 267 autistic young adults aged 18–24 ( M = 21.56; SD = 1.76). Participants were predominantly female (65.63%), non-Hispanic White (75%), and enrolled in school (68.76%). Participants reported their current residential status, mental health, and substance use, and completed measures of social and role functioning, social satisfaction, and demographic characteristics. A unified mediation model tested whether social satisfaction mediated associations between residential status and (1) depression, (2) alcohol use, and (3) cannabis use, adjusting for relevant covariates. Results: Living alone, compared with living with a parental figure, was associated with greater social satisfaction, which in turn predicted fewer depression symptoms. In contrast, living alone or with friends or roommates was directly associated with elevated alcohol and cannabis use but showed no ind…"
-    },
-    {
-      "id": "10.1080/20473869.2026.2713160",
-      "title": "School bullying and cyberbullying in students with autism spectrum disorder: a systematic review (2014–2025)",
-      "authors": [
-        "Esther Heredia-Oliva",
-        "Rebeca Kerstin Alonso",
-        "María Carmen Martínez-Monteagudo",
-        "Alexander Vélez Gardoqui"
-      ],
-      "journal": "International Journal of Developmental Disabilities",
-      "year": 2026,
-      "published_date": "2026-08-09",
-      "doi": "10.1080/20473869.2026.2713160",
-      "url": "https://doi.org/10.1080/20473869.2026.2713160",
-      "neurotype": [
-        "Autism"
-      ],
-      "domains": [
-        "Education"
-      ],
-      "framing": "Mixed or transitional framing"
     }
   ]
 }
