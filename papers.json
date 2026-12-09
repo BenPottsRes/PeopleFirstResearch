@@ -1,8 +1,52 @@
 {
-  "generated_at": "2026-12-08T18:32:14Z",
+  "generated_at": "2026-12-09T21:03:59Z",
   "source_summary": "Updated daily from Crossref using a journal watchlist plus person-focused filters, plus optional cross-domain keyword queries",
   "schema_version": "1.0",
   "papers": [
+    {
+      "id": "10.1177/13623613261511045",
+      "title": "A Socioecological Perspective on Family Emotion Regulation in Autism: Social, Developmental, and Cultural Determinants",
+      "authors": [
+        "Burcu Ersöz Alan"
+      ],
+      "journal": "Autism",
+      "year": 2026,
+      "published_date": "2026-12-09",
+      "doi": "10.1177/13623613261511045",
+      "url": "https://doi.org/10.1177/13623613261511045",
+      "neurotype": [
+        "Autism"
+      ],
+      "domains": [
+        "Education",
+        "Service design"
+      ],
+      "tags": [
+        "access"
+      ],
+      "abstract": "Emotion regulation (ER) is a central transdiagnostic process associated with psychological well-being and psychopathology, and difficulties in ER are well documented in autism spectrum disorder. This commentary adopts a socioecological perspective to examine how social, developmental, and cultural contexts shape family ER in autism beyond individual-level explanations. The importance of marital and family harmony, family structure and informal support networks, extended family involvement, cultural norms of emotional socialization, developmental timing, intellectual functioning, and psychiatric comorbidities has been emphasized. While many of these factors influence ER in children, this influence may be even greater in autistic children because they may have limited access to peer and school-based reciprocal regulation, making the family the primary emotional setting. These considerations need to be integrated to strengthen future family-centered and culturally informed research and interventions aimed at supporting ER in autistic children and their families. Lay Abstract Emotion regulation (ER) is concerned with how people understand, manage, and express their emotions. Difficulti…",
+      "framing": "Neurodiversity-informed"
+    },
+    {
+      "id": "10.1186/s13229-026-00753-w",
+      "title": "Victimisation and positive psychotic experiences in clinically referred autistic adolescents",
+      "authors": [
+        "Jorge Aguado-Gracia",
+        "Rosa Calvo Escalona"
+      ],
+      "journal": "Molecular Autism",
+      "year": 2026,
+      "published_date": "2026-12-08",
+      "doi": "10.1186/s13229-026-00753-w",
+      "url": "https://doi.org/10.1186/s13229-026-00753-w",
+      "neurotype": [
+        "Autism"
+      ],
+      "domains": [
+        "Mental health"
+      ],
+      "abstract": "Abstract Background Autistic adolescents are at increased risk of interpersonal victimisation and frequently report subclinical positive psychotic experiences (PPEs). Although victimisation has been associated with psychotic experiences, the relative contribution of different victimisation domains and the potential role of sociodemographic factors remain unclear in clinically characterised autistic samples. We examined domain-specific associations between childhood victimisation and PPEs in autistic adolescents and explored potential moderation and mediation effects. Method Eighty-nine autistic adolescents aged 12–18 years (IQ ≥ 85) with a DSM-5 autism diagnosis supported by the ADI-R and/or ADOS-2 were recruited from a specialist child and adolescent mental health service. Victimisation was assessed using the Juvenile Victimization Questionnaire (JVQ), and PPEs were assessed using the positive dimension of the Community Assessment of Psychic Experiences (CAPE-P). Theory-informed and data-driven variable-selection procedures were used to identify candidate predictors, which were subsequently examined using structural equation modelling with robust maximum likelihood estimation. Res…"
+    },
     {
       "id": "10.1177/13623613261517516",
       "title": "Editor’s Note: Autism Prevalence associated with Higher-Intensity Childhood Vaccination Schedules: Cross-Country Evidence",
@@ -101,27 +145,6 @@
       "abstract": "Strengths-based autism research has called for greater use of positive psychology approaches, including the Character Strengths (CS) framework, to understand individual differences. However, the use of standardised CS assessments remains limited. This study explored the feasibility of the Values in Action Youth (VIA-Y) survey for assessing CS in autistic youths using a multi-informant approach (self, parent/carer and professional reports). Cognitive interviews were conducted with 13 autistic youths (12–15 years), 15 parents/carers and 11 professionals supporting autistic youths (8–15 years) in the United Kingdom. Responses were coded for alignment with the intended item meaning and requested clarifications alongside conventional content analysis of contextual factors influencing strengths expression. Overall, participants found the VIA-Y accessible, as approximately 50% of items were completed without assistance by each participant group. For measurement revision, participants highlighted the need to reduce abstract language used to improve clarity, and the need for items to have greater context specificity, as individual differences in social, cognitive, sensory and mental health…"
     },
     {
-      "id": "10.1080/20473869.2026.2770850",
-      "title": "The impact of restructured picture book-based intervention on emotional competence in autistic children",
-      "authors": [
-        "Jiahe Li",
-        "Kelan Qiu",
-        "Xu Liu",
-        "Liao Xu",
-        "Yi Chen",
-        "Jing Zhao"
-      ],
-      "journal": "International Journal of Developmental Disabilities",
-      "year": 2026,
-      "published_date": "2026-12-06",
-      "doi": "10.1080/20473869.2026.2770850",
-      "url": "https://doi.org/10.1080/20473869.2026.2770850",
-      "neurotype": [
-        "Autism"
-      ],
-      "framing": "Neurodiversity-informed"
-    },
-    {
       "id": "10.1080/20473869.2026.2768286",
       "title": "Serum zonulin, occludin, and vitamin D levels in children with autism spectrum disorder: associations with clinical severity and repetitive behaviors",
       "authors": [
@@ -142,6 +165,27 @@
         "Healthcare"
       ],
       "framing": "Mixed or transitional framing"
+    },
+    {
+      "id": "10.1080/20473869.2026.2770850",
+      "title": "The impact of restructured picture book-based intervention on emotional competence in autistic children",
+      "authors": [
+        "Jiahe Li",
+        "Kelan Qiu",
+        "Xu Liu",
+        "Liao Xu",
+        "Yi Chen",
+        "Jing Zhao"
+      ],
+      "journal": "International Journal of Developmental Disabilities",
+      "year": 2026,
+      "published_date": "2026-12-06",
+      "doi": "10.1080/20473869.2026.2770850",
+      "url": "https://doi.org/10.1080/20473869.2026.2770850",
+      "neurotype": [
+        "Autism"
+      ],
+      "framing": "Neurodiversity-informed"
     },
     {
       "id": "10.1002/aur.70379",
@@ -6036,6 +6080,25 @@
       ]
     },
     {
+      "id": "10.1007/s10803-026-07557-0",
+      "title": "Autistic Masking and Mental Health Outcomes in Autistic Women: A Systematic Review (2015–2025)",
+      "authors": [
+        "E. Cuni",
+        "M. Cantero-García"
+      ],
+      "journal": "Journal of Autism and Developmental Disorders",
+      "year": 2026,
+      "published_date": "2026-10-16",
+      "doi": "10.1007/s10803-026-07557-0",
+      "url": "https://doi.org/10.1007/s10803-026-07557-0",
+      "neurotype": [
+        "Autism"
+      ],
+      "domains": [
+        "Mental health"
+      ]
+    },
+    {
       "id": "10.1007/s10803-026-07580-1",
       "title": "Cyber Dependent Crime May Be Predicted by Autism Diagnosis but Not Autistic Traits",
       "authors": [
@@ -6054,25 +6117,6 @@
         "disclosure"
       ],
       "abstract": "Abstract Purpose Previous research has produced mixed findings on the question of whether autism or the degree of autistic traits influence the prevalence of cybercrime. Our objective was to resolve some of these inconsistencies by investigating the relationships between autism diagnosis, autistic traits, advanced computer skills and different types of cybercrime in adults. Methods Autistic ( N = 138) and non-autistic ( N = 206) adults completed (a) the 50-item Autism Spectrum Quotient to assess degree of autistic traits, (b) the Cyber-Dependent Crime Questionnaire and the Cyber Crime Index to measure the prevalence of cyber-dependent and cyber-enabled crime, and (c) the LiES and the BIDR-16 to permit control for any tendency of participants to lie and provide socially desirable responses. Participants who endorsed any engagement in cybercrime also described the activity to ensure that any disclosure of cybercrime was in fact criminal activity. Results Autism diagnosis, but not autistic traits, was a significant predictor of cyber-dependent crime. However, this relationship was not mediated by advanced digital skills or theory of mind. Furthermore, neither autism diagnosis nor auti…"
-    },
-    {
-      "id": "10.1007/s10803-026-07557-0",
-      "title": "Autistic Masking and Mental Health Outcomes in Autistic Women: A Systematic Review (2015–2025)",
-      "authors": [
-        "E. Cuni",
-        "M. Cantero-García"
-      ],
-      "journal": "Journal of Autism and Developmental Disorders",
-      "year": 2026,
-      "published_date": "2026-10-16",
-      "doi": "10.1007/s10803-026-07557-0",
-      "url": "https://doi.org/10.1007/s10803-026-07557-0",
-      "neurotype": [
-        "Autism"
-      ],
-      "domains": [
-        "Mental health"
-      ]
     },
     {
       "id": "10.1007/s10803-026-07581-0",
@@ -11026,24 +11070,6 @@
       "framing": "Neurodiversity-informed"
     },
     {
-      "id": "10.1080/20473869.2026.2718189",
-      "title": "Biallelic TCF20 variants with a co-occurring PRKN microdeletion in two siblings with autism spectrum disorder: a case report",
-      "authors": [
-        "Bilgihan Bikmazer",
-        "Oğuzhan Koyuncu",
-        "Elif Yilmaz Güleç"
-      ],
-      "journal": "International Journal of Developmental Disabilities",
-      "year": 2026,
-      "published_date": "2026-08-18",
-      "doi": "10.1080/20473869.2026.2718189",
-      "url": "https://doi.org/10.1080/20473869.2026.2718189",
-      "neurotype": [
-        "Autism"
-      ],
-      "framing": "Medical or diagnostic framing"
-    },
-    {
       "id": "10.1080/20473869.2026.2718177",
       "title": "Digital technology empowerment for preschool teachers in inclusive kindergartens: effects on teacher attitudes and social skills development in children with autism",
       "authors": [
@@ -11063,6 +11089,24 @@
         "Education"
       ],
       "framing": "Person-first language used"
+    },
+    {
+      "id": "10.1080/20473869.2026.2718189",
+      "title": "Biallelic TCF20 variants with a co-occurring PRKN microdeletion in two siblings with autism spectrum disorder: a case report",
+      "authors": [
+        "Bilgihan Bikmazer",
+        "Oğuzhan Koyuncu",
+        "Elif Yilmaz Güleç"
+      ],
+      "journal": "International Journal of Developmental Disabilities",
+      "year": 2026,
+      "published_date": "2026-08-18",
+      "doi": "10.1080/20473869.2026.2718189",
+      "url": "https://doi.org/10.1080/20473869.2026.2718189",
+      "neurotype": [
+        "Autism"
+      ],
+      "framing": "Medical or diagnostic framing"
     },
     {
       "id": "10.1007/s10803-026-07497-9",
@@ -11396,81 +11440,6 @@
         "Healthcare"
       ],
       "framing": "Medical or diagnostic framing"
-    },
-    {
-      "id": "10.1007/s10803-026-07480-4",
-      "title": "Brief Report: Is IQ Measured Equally in ASD, ADHD, Language Disorders, and the General Population?",
-      "authors": [
-        "Kevin G. Stephenson",
-        "Eric A. Youngstrom",
-        "Eric M. Butter"
-      ],
-      "journal": "Journal of Autism and Developmental Disorders",
-      "year": 2026,
-      "published_date": "2026-08-10",
-      "doi": "10.1007/s10803-026-07480-4",
-      "url": "https://doi.org/10.1007/s10803-026-07480-4",
-      "neurotype": [
-        "ADHD",
-        "Autism"
-      ],
-      "domains": [
-        "Communication"
-      ],
-      "tags": [
-        "communication"
-      ],
-      "framing": "Medical or diagnostic framing"
-    },
-    {
-      "id": "10.1007/s10803-026-07461-7",
-      "title": "Exploring the Relationship Between Age of Nap Cessation, Screen-Positive Autism Spectrum Disorder Traits and Diagnosis of Attention-Deficit Hyperactivity Disorder",
-      "authors": [
-        "Meghan Ellis",
-        "Andrew T. Jones",
-        "Peter Rankin",
-        "Anne Bernard",
-        "Karen Thorpe",
-        "Nick Glozier",
-        "Sally Staton"
-      ],
-      "journal": "Journal of Autism and Developmental Disorders",
-      "year": 2026,
-      "published_date": "2026-08-10",
-      "doi": "10.1007/s10803-026-07461-7",
-      "url": "https://doi.org/10.1007/s10803-026-07461-7",
-      "neurotype": [
-        "ADHD",
-        "Autism"
-      ],
-      "abstract": "Abstract Purpose This study examined whether the age of nap cessation (the transition from daytime napping to sleeping exclusively at night) is associated with screen-positive Autism Spectrum Disorder (ASD) traits or an Attention-Deficit Hyperactivity Disorder (ADHD) diagnosis in children. Methods This retrospective cohort study used data from the Avon Longitudinal Study of Parents and Children (ALSPAC), a population-based birth cohort recruited between 1991 and 1992. The analytic sample included 6,424 children with available nap cessation and covariate data. Parents reported children’s nap patterns at 6, 18, 30, 42, 57, 69, and 81 months. Binary logistic regression examined associations between age of nap cessation and later ASD traits or ADHD diagnosis. Models adjusted for gestational age, birth weight, maternal age, child sex, maternal ethnicity, older siblings, social class, and maternal alcohol use during pregnancy. Results Children who ceased napping by 18 months had higher odds of an ADHD diagnosis at age seven than those who ceased at 30 months ( OR = 5.54, 95% CI [2.52, 11.20], p &lt; .001). Nap cessation at 18 months was also associated with increased odds of ASD traits,…",
-      "framing": "Medical or diagnostic framing"
-    },
-    {
-      "id": "10.1177/25739581261474766",
-      "title": "Understanding the Impact of Living Situation and Social Satisfaction on Depression and Substance Use in Autistic Young Adults Without Intellectual Disability",
-      "authors": [
-        "María E. Contreras-Pérez",
-        "Xiangyu Tao",
-        "Olivia Vezina",
-        "Anthony Spirito",
-        "Stephen J. Sheinkopf",
-        "Casey A. Cragin",
-        "Kristina M. Jackson"
-      ],
-      "journal": "Autism in Adulthood",
-      "year": 2026,
-      "published_date": "2026-08-10",
-      "doi": "10.1177/25739581261474766",
-      "url": "https://doi.org/10.1177/25739581261474766",
-      "neurotype": [
-        "Autism"
-      ],
-      "domains": [
-        "Education",
-        "Mental health"
-      ],
-      "abstract": "Background: Autistic young adults face elevated risks for depression, and emerging evidence indicates that some engage in substance use. Residential status and social satisfaction may be related to these outcomes, yet little research has examined their interplay in autistic populations. Methods: We used baseline data from 267 autistic young adults aged 18–24 ( M = 21.56; SD = 1.76). Participants were predominantly female (65.63%), non-Hispanic White (75%), and enrolled in school (68.76%). Participants reported their current residential status, mental health, and substance use, and completed measures of social and role functioning, social satisfaction, and demographic characteristics. A unified mediation model tested whether social satisfaction mediated associations between residential status and (1) depression, (2) alcohol use, and (3) cannabis use, adjusting for relevant covariates. Results: Living alone, compared with living with a parental figure, was associated with greater social satisfaction, which in turn predicted fewer depression symptoms. In contrast, living alone or with friends or roommates was directly associated with elevated alcohol and cannabis use but showed no ind…"
     }
   ]
 }
