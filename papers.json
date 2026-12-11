@@ -1,8 +1,25 @@
 {
-  "generated_at": "2026-12-10T22:49:38Z",
+  "generated_at": "2026-12-11T23:33:44Z",
   "source_summary": "Updated daily from Crossref using a journal watchlist plus person-focused filters, plus optional cross-domain keyword queries",
   "schema_version": "1.0",
   "papers": [
+    {
+      "id": "10.1080/20473869.2026.2769326",
+      "title": "Patterns of labour market exclusion among adults with Down syndrome or autism spectrum disorder: an analytical cross-sectional study in Espírito Santo, Brazil",
+      "authors": [
+        "Eliana Caus Sampaio",
+        "Roseli Aparecida Francelin Romero"
+      ],
+      "journal": "International Journal of Developmental Disabilities",
+      "year": 2026,
+      "published_date": "2026-12-11",
+      "doi": "10.1080/20473869.2026.2769326",
+      "url": "https://doi.org/10.1080/20473869.2026.2769326",
+      "neurotype": [
+        "Autism"
+      ],
+      "framing": "Medical or diagnostic framing"
+    },
     {
       "id": "10.1007/s10803-026-07636-2",
       "title": "Differential Item Functioning on the K-CAT® Assessing Autistic Compared to Non-Autistic Youth",
@@ -1319,26 +1336,6 @@
       "abstract": "Background: Various studies highlight emotional symptoms as a crucial component of ADHD in adulthood, suggesting independent diagnostic approaches that incorporate patients’ emotional experiences into the assessment. However, the emotional symptomatology appears to be defined differently within the disorder’s different constructs: Emotional Dysregulation (ED), Emotional Lability (EL), Emotional Impulsiveness (EI) and Emotion (E). Hence, the question arises: Do these symptom domains represent the same psychopathological spectrum? Method: A total of 1240 adults seeking diagnostic evaluation at the ADHD specialist consultation in two different clinics (University Psychiatric Clinics (UPK) in Basel and Central Institute of Mental Health in Mannheim) were examined, whereas 611 participants were diagnosed with ADHD. They were further assessed in regard of their emotional symptoms using the following scales: ED, EL, EI and E. Additionally, affective lability was measured as a control using the Affective Lability Scale (ALS-18). Results and discussion: The convergent and construct validity using correlations and principal component analysis (PCA) revealed that individuals with ADHD experie…"
     },
     {
-      "id": "10.1177/10870547261478353",
-      "title": "ADHD Symptoms, Maladaptive Schemas, and Dysfunctional Automatic Thoughts: Exploring Theorized Relationships in Emerging Adults",
-      "authors": [
-        "Christie T. Pickel",
-        "Brian T. Wymbs"
-      ],
-      "journal": "Journal of Attention Disorders",
-      "year": 2026,
-      "published_date": "2026-12-01",
-      "doi": "10.1177/10870547261478353",
-      "url": "https://doi.org/10.1177/10870547261478353",
-      "neurotype": [
-        "ADHD"
-      ],
-      "domains": [
-        "Mental health"
-      ],
-      "abstract": "Objective: Cognitive-behavioral therapy (CBT) for attention-deficit/hyperactivity disorder (ADHD) in adults emphasize the role of dysfunctional cognitions in reinforcing and exacerbating distress and impairment. However, research supporting theorized connections between ADHD symptoms, maladaptive schemas, negative automatic thoughts (NAT; e.g., “I’m stupid”; “It’s pointless”), overly-positive avoidant thoughts (OPAT; e.g., “I have plenty of time—I’ll do it later”), and impairment is limited. Methods: The current study sought to evaluate the cognitive behavioral framework for adult ADHD in a community sample of 141 emerging adults ( M age = 19.84; 85.5% White; 72.1% female; 20% reported ADHD diagnosis), while controlling for relevant covariates (age, sex, and self-reported symptoms of anxiety and depression). Hierarchical stepwise regressions were used to test theorized relationships between ADHD symptoms, maladaptive schemas, and dysfunctional automatic thoughts, and examine how each of these are related to impairment. Results: ADHD symptoms and two maladaptive schemas (Insufficient Self-Control and Dependence/Incompetence) jointly predicted OPAT: ADHD symptoms and Insufficient Sel…"
-    },
-    {
       "id": "10.1002/aur.70397",
       "title": "Increased Prevalence of Autism in the Children of Fibromyalgia Patients",
       "authors": [
@@ -2638,6 +2635,41 @@
       ]
     },
     {
+      "id": "10.1177/13623613261498478",
+      "title": "Everyday Sensory Experiences of Autistic University Students in Australia: An Experience Sampling Approach",
+      "authors": [
+        "Patrick Dwyer",
+        "Laura T. Broadbent",
+        "Max Bower",
+        "Sarah Curtis",
+        "Caden Hariz",
+        "Keira Plozza",
+        "Elizabeth Briese",
+        "Katy Unwin"
+      ],
+      "journal": "Autism",
+      "year": 2026,
+      "published_date": "2026-11-16",
+      "doi": "10.1177/13623613261498478",
+      "url": "https://doi.org/10.1177/13623613261498478",
+      "neurotype": [
+        "Autism"
+      ],
+      "domains": [
+        "Education",
+        "Mental health",
+        "Sensory environment",
+        "Service design"
+      ],
+      "tags": [
+        "access",
+        "lived experience",
+        "sensory"
+      ],
+      "abstract": "Sensory differences and discomfort are significant on-campus barriers for many autistic postsecondary students, but we know relatively little about what makes sensory environments accessible or inaccessible for autistic students. In this study, 19 autistic university students in Australia answered experience sampling questions thrice daily for 2 weeks. Quantitative sensory comfort ratings were significantly poorer when participants reported states of greater anxiety, irritability, emotional reactivity and exhaustion. Participants also reported more quantitative sensory discomfort when open-ended answers described feeling tired/exhausted, anxious or stressed/overwhelmed, rather than feeling relaxed/good. Our study cannot resolve the causality of these relationships. Notably, however, between-person trait differences in anxiety, irritability and exhaustion were not statistically related to sensory comfort. Qualitative-quantitative triangulation suggested that participants experienced less sensory comfort: in open-access spaces (notably, on campus, travelling and shopping) compared to closed-access spaces (notably, at home); to high-intensity (e.g., loud) than low-intensity (e.g., qui…",
+      "framing": "Neurodiversity-informed"
+    },
+    {
       "id": "10.1177/13623613261500528",
       "title": "Data Sharing in Autism Research: Case Studies From the United States and the United Kingdom and Recommendations for Practice",
       "authors": [
@@ -2680,41 +2712,6 @@
         "participatory"
       ],
       "abstract": "Data sharing has become common in Autism research. In the context of a history of eugenics, additional risks are present, including re-identification, misinterpretation and deficit-framing of Autism. We, a group of community members and researchers, aimed to (a) describe our ‘opt-in’ data-sharing approach in two Community-Based Participatory Research studies based in the United States (AASPIRE Outcomes Project) and the United Kingdom (Autism from Menstruation to Menopause; AM2M), (b) report on how many people opted to data share and (c) co-develop recommendations for ethical data sharing in Autism research. In the AASPIRE Outcomes Project, 680 of 870 (78.2%) participants opted to share quantitative survey data, with no differences by demographic, disability, or health characteristics. In AM2M, 36 of 100 (36.0%) participants opted to share longitudinal qualitative data, with significant variation when controlling for family-wise error rate by menopause status ( p = .007). We provide recommendations for ethical data sharing in Autism research, directed at governments, policy makers, research funders, data repositories, ethics boards and researchers. We favour approaches that centre a…"
-    },
-    {
-      "id": "10.1177/13623613261498478",
-      "title": "Everyday Sensory Experiences of Autistic University Students in Australia: An Experience Sampling Approach",
-      "authors": [
-        "Patrick Dwyer",
-        "Laura T. Broadbent",
-        "Max Bower",
-        "Sarah Curtis",
-        "Caden Hariz",
-        "Keira Plozza",
-        "Elizabeth Briese",
-        "Katy Unwin"
-      ],
-      "journal": "Autism",
-      "year": 2026,
-      "published_date": "2026-11-16",
-      "doi": "10.1177/13623613261498478",
-      "url": "https://doi.org/10.1177/13623613261498478",
-      "neurotype": [
-        "Autism"
-      ],
-      "domains": [
-        "Education",
-        "Mental health",
-        "Sensory environment",
-        "Service design"
-      ],
-      "tags": [
-        "access",
-        "lived experience",
-        "sensory"
-      ],
-      "abstract": "Sensory differences and discomfort are significant on-campus barriers for many autistic postsecondary students, but we know relatively little about what makes sensory environments accessible or inaccessible for autistic students. In this study, 19 autistic university students in Australia answered experience sampling questions thrice daily for 2 weeks. Quantitative sensory comfort ratings were significantly poorer when participants reported states of greater anxiety, irritability, emotional reactivity and exhaustion. Participants also reported more quantitative sensory discomfort when open-ended answers described feeling tired/exhausted, anxious or stressed/overwhelmed, rather than feeling relaxed/good. Our study cannot resolve the causality of these relationships. Notably, however, between-person trait differences in anxiety, irritability and exhaustion were not statistically related to sensory comfort. Qualitative-quantitative triangulation suggested that participants experienced less sensory comfort: in open-access spaces (notably, on campus, travelling and shopping) compared to closed-access spaces (notably, at home); to high-intensity (e.g., loud) than low-intensity (e.g., qui…",
-      "framing": "Neurodiversity-informed"
     },
     {
       "id": "10.1177/13623613261502235",
@@ -4338,36 +4335,6 @@
       ],
       "abstract": "Autistic individuals are at increased risk of developing mental health difficulties. Self-esteem has been found to be a significant indicator of mental health in the general population yet remains underexplored in autistic adolescents. This review aimed to explore rates of low self-esteem in autistic versus non-autistic adolescents (10–19 years of age) and examine the relationship between self-esteem and mental health symptomatology. A comprehensive literature search was conducted across four databases to identify relevant studies published until March 2025. The systematic review included 30 studies of self-esteem in autistic adolescents, including 15 studies with a non-autistic comparison group, and 16 studies with measures of both self-esteem and mental health. Autistic adolescents reported significantly lower levels of self-esteem compared with non-autistic adolescents, with a moderate weighted pooled effect size (g = −0.47). Group differences were maintained when considering measure variance in self-esteem tools but observed to be greater when using the Self-Perception Profile (g = −0.55) in contrast to the Rosenberg Self-Esteem Scale ( g = −0.33). Lower self-esteem was associa…",
       "framing": "Neurodiversity-informed"
-    },
-    {
-      "id": "10.1177/13623613261474938",
-      "title": "From Waiting to Action: Why the Autism Field Must Embrace Efficient Service Delivery Models for Diagnostic Assessment",
-      "authors": [
-        "Ashley de Marchena",
-        "Andrea Trubanova Wieckowski",
-        "Brian Freedman",
-        "Lindsay Shea",
-        "Jill Locke",
-        "Peter F. Cronholm",
-        "Stephen S. Leff",
-        "Giacomo Vivanti",
-        "Diana L. Robins"
-      ],
-      "journal": "Autism",
-      "year": 2026,
-      "published_date": "2026-11-01",
-      "doi": "10.1177/13623613261474938",
-      "url": "https://doi.org/10.1177/13623613261474938",
-      "neurotype": [
-        "Autism"
-      ],
-      "domains": [
-        "Healthcare"
-      ],
-      "tags": [
-        "access"
-      ],
-      "abstract": "Waiting lists for an autism evaluation delay timely diagnosis and entry into autism-specific early intervention. To solve this crisis, our field must increase capacity by embracing efficient diagnostic processes. Traditional diagnostic pathways involve complex evaluations and rely on a highly trained but limited pool of specialists, which elongate wait times. Evidence suggests that emerging approaches, including telehealth assessments, primary care diagnosis, and tiered models, reduce barriers. We guide readers through five core issues critical to updating the standard of care for early autism assessment: (1) What are the consequences of maintaining the status quo? (2) What do families prioritize? (3) What evidence supports efficient diagnostic models? (4) What are the consequences of reducing accuracy? and (5) What level of assessment depth is needed to inform action? Our team contends that the critical advantages of adopting efficient service delivery models far outweigh the disadvantages. Collaboration across disciplines, and trust in families’ insights, will help build capacity. We conclude with actionable recommendations for clinicians and policymakers in support of adopting t…"
     },
     {
       "id": "10.1080/20473869.2026.2754948",
@@ -7662,58 +7629,6 @@
       "framing": "Mixed or transitional framing"
     },
     {
-      "id": "10.1177/13623613261469913",
-      "title": "Common and Differing Elements Across Caregiver-Mediated Social Communication Programs Supporting Autistic Children: A Scoping Review With Content Analysis",
-      "authors": [
-        "Vipula Rajesh Kumar",
-        "Lauren Choi",
-        "Janis Oram",
-        "Amanda Binns"
-      ],
-      "journal": "Autism",
-      "year": 2026,
-      "published_date": "2026-10-01",
-      "doi": "10.1177/13623613261469913",
-      "url": "https://doi.org/10.1177/13623613261469913",
-      "neurotype": [
-        "Autism"
-      ],
-      "domains": [
-        "Communication"
-      ],
-      "tags": [
-        "communication"
-      ],
-      "abstract": "Caregiver-mediated interventions are widely used to support social communication development in young autistic children. While many such interventions are evidence-informed, limited information exists about their shared and unique elements, making it challenging for caregivers and clinicians to tailor program selection to individual needs and preferences—an essential part of personalized care in autism. This scoping review with content analysis examined 18 commercially available, caregiver-mediated social communication interventions to identify similarities and differences in child skills targeted and caregiver-coached strategies. Data were extracted from program manuals, fidelity tools, published literature, and program websites for eight developmental social pragmatic (DSP) programs and 10 naturalistic developmental behavioral interventions (NDBIs). Programs varied in scope, with some supporting a broad range of child skills and others focusing on specific areas. Across all programs, 70 caregiver-coached strategies were identified, and then thematically grouped into eight categories aligned with the developmental skills the strategies aim to support. Although some strategies were…",
-      "framing": "Neurodiversity-informed"
-    },
-    {
-      "id": "10.1177/13623613261470856",
-      "title": "Understanding Autism Through Indigenous Relational Ecologies: A Phenomenographic Exploratory Study With Potawatomi Participants",
-      "authors": [
-        "Jessica C. Kitchens",
-        "Donna Wake"
-      ],
-      "journal": "Autism",
-      "year": 2026,
-      "published_date": "2026-10-01",
-      "doi": "10.1177/13623613261470856",
-      "url": "https://doi.org/10.1177/13623613261470856",
-      "neurotype": [
-        "Autism"
-      ],
-      "domains": [
-        "Healthcare",
-        "Service design"
-      ],
-      "tags": [
-        "access",
-        "lived experience"
-      ],
-      "abstract": "Autism is commonly conceptualized in research, policy, and clinical contexts as an individual condition defined by diagnostic criteria and functional impairment. While these frameworks shape access to services, they often obscure relational, cultural, and contextual meanings of autism, particularly within Indigenous communities. This article reports findings from an exploratory phenomenographic study examining how autism is understood among five Citizen Potawatomi Nation participants. Guided by Indigenous Knowledge Systems, decolonial leadership, relational epistemologies, and a neurodiversity-affirming paradigm, the study examined qualitative variation in meaning-making rather than consensus or generalizability. Semi-structured interviews were conducted with Autistic adults, parents of Autistic children, and a tribal Knowledge Keeper. Analysis followed Åkerlind’s interpretive phenomenographic approach, resulting in five categories of description illustrating coexisting understandings of autism: system-managed difference, intergenerational family patterning, natural human variation, relational identity and belonging, and spiritual gift with purpose. These categories were organized…",
-      "framing": "Neurodiversity-informed"
-    },
-    {
       "id": "10.1002/aur.70350",
       "title": "Predictors of Change in Severity of Self‐Injurious Behaviors in Preschool‐Aged Autistic Children",
       "authors": [
@@ -10123,28 +10038,6 @@
       "abstract": "Objective: This study aims to investigate the relationship between children’s multilingualism, immigration background, and their attention difficulties, as well as the prevalence of ADHD diagnoses. Methods: Questionnaire data on 70,102 children from the Norwegian Mother, Father and Child Cohort Study (MoBa), including parental ratings of attention difficulties (Child Behavior Checklist, Parent/Teacher Rating Scale for Disruptive Behavior Disorders) and multilingual language use, was linked with registry data from the Norwegian Patient Registry concerning ADHD diagnoses. Results: Our findings indicate that multilingual children exhibited higher ratings of attention difficulties compared to their monolingual peers. However, the prevalence of ADHD diagnoses did not show significant differences based on multilingualism or parental language background. Nevertheless, there are indications that children with mothers from North Africa, the Middle East, Southeast Asia, East Asia, and Oceania may be at risk of being underdiagnosed for ADHD in Norway. In addition, girls whose mothers spoke a native language other than Norwegian were diagnosed with ADHD significantly later than girls with nati…"
     },
     {
-      "id": "10.1002/aur.70302",
-      "title": "Mortality and Antidepressants Among Individuals With Autism Spectrum Disorder: A Population‐Based Cohort Study",
-      "authors": [
-        "Vincent Chin‐Hung Chen",
-        "Yu‐Hsin Huang",
-        "Yi‐Lung Chen",
-        "Michael E. Dewey",
-        "Tai‐Hsin Hung",
-        "Shu‐I Wu"
-      ],
-      "journal": "Autism Research",
-      "year": 2026,
-      "published_date": "2026-09-01",
-      "doi": "10.1002/aur.70302",
-      "url": "https://doi.org/10.1002/aur.70302",
-      "neurotype": [
-        "Autism"
-      ],
-      "abstract": "ABSTRACT Individuals with autism spectrum disorder (ASD) often experience premature mortality and co‐occurring psychiatric conditions, for which antidepressants are commonly prescribed. However, the long‐term safety of antidepressant use in this population remains unclear. Using data from the Taiwan National Health Insurance Research Database, we emulated a target trial to examine the association between antidepressant use and mortality among individuals with ASD aged 6–64 years diagnosed between 2000 and 2016. A three‐step approach of cloning, censoring, and inverse probability of censoring weighting was applied to address immortal‐time bias. Participants were followed for up to 5 years to assess all‐cause, suicide, and accidental‐cause mortality. Among 33,939 eligible individuals, 779 initiated antidepressants within a 3‐month grace period. Antidepressant use was not associated with all‐cause or suicide mortality overall. However, it was significantly associated with reduced accidental‐cause mortality at both 2 (HR = 0.15; 95% CI, 0.04–0.53) and 5 years (HR = 0.05; 95% CI, 0.01–0.20). Subgroup analysis revealed increased 2‐year all‐cause mortality among youths (HR = 4.40; 95% CI,…",
-      "framing": "Mixed or transitional framing"
-    },
-    {
       "id": "10.1177/10870547261483443",
       "title": "Barriers Associated With the Implementation of Homework in Behavioral Parent Training Among Parents With ADHD Symptoms",
       "authors": [
@@ -11114,6 +11007,24 @@
       "framing": "Neurodiversity-informed"
     },
     {
+      "id": "10.1080/20473869.2026.2718189",
+      "title": "Biallelic TCF20 variants with a co-occurring PRKN microdeletion in two siblings with autism spectrum disorder: a case report",
+      "authors": [
+        "Bilgihan Bikmazer",
+        "Oğuzhan Koyuncu",
+        "Elif Yilmaz Güleç"
+      ],
+      "journal": "International Journal of Developmental Disabilities",
+      "year": 2026,
+      "published_date": "2026-08-18",
+      "doi": "10.1080/20473869.2026.2718189",
+      "url": "https://doi.org/10.1080/20473869.2026.2718189",
+      "neurotype": [
+        "Autism"
+      ],
+      "framing": "Medical or diagnostic framing"
+    },
+    {
       "id": "10.1080/20473869.2026.2718177",
       "title": "Digital technology empowerment for preschool teachers in inclusive kindergartens: effects on teacher attitudes and social skills development in children with autism",
       "authors": [
@@ -11133,24 +11044,6 @@
         "Education"
       ],
       "framing": "Person-first language used"
-    },
-    {
-      "id": "10.1080/20473869.2026.2718189",
-      "title": "Biallelic TCF20 variants with a co-occurring PRKN microdeletion in two siblings with autism spectrum disorder: a case report",
-      "authors": [
-        "Bilgihan Bikmazer",
-        "Oğuzhan Koyuncu",
-        "Elif Yilmaz Güleç"
-      ],
-      "journal": "International Journal of Developmental Disabilities",
-      "year": 2026,
-      "published_date": "2026-08-18",
-      "doi": "10.1080/20473869.2026.2718189",
-      "url": "https://doi.org/10.1080/20473869.2026.2718189",
-      "neurotype": [
-        "Autism"
-      ],
-      "framing": "Medical or diagnostic framing"
     },
     {
       "id": "10.1007/s10803-026-07497-9",
