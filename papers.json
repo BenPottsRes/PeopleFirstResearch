@@ -1,8 +1,178 @@
 {
-  "generated_at": "2026-12-11T23:33:44Z",
+  "generated_at": "2026-12-12T22:14:04Z",
   "source_summary": "Updated daily from Crossref using a journal watchlist plus person-focused filters, plus optional cross-domain keyword queries",
   "schema_version": "1.0",
   "papers": [
+    {
+      "id": "10.1007/s10803-026-07638-0",
+      "title": "Precursory Factors of Inpatient and Outpatient Specialized Treatment for Autistic People",
+      "authors": [
+        "Hendrikje Bloemert",
+        "Elisabeth W. M. Verhoeven",
+        "Bram B. Sizoo",
+        "Adriaan W. Hoogendoorn",
+        "Aartjan Beekman",
+        "Berno van Meijel"
+      ],
+      "journal": "Journal of Autism and Developmental Disorders",
+      "year": 2026,
+      "published_date": "2026-12-12",
+      "doi": "10.1007/s10803-026-07638-0",
+      "url": "https://doi.org/10.1007/s10803-026-07638-0",
+      "neurotype": [
+        "Autism"
+      ],
+      "framing": "Neurodiversity-informed"
+    },
+    {
+      "id": "10.1177/13623613261511050",
+      "title": "Predicting Real-Time Suicidal Ideation in Autistic Adults With Daily-Life Reports and Physiological Monitoring",
+      "authors": [
+        "Xin Hu",
+        "Jacob Feldman",
+        "Caitlin M. Conner",
+        "Carla A. Mazefsky",
+        "Lori N. Scott",
+        "Lauren M. Bylsma"
+      ],
+      "journal": "Autism",
+      "year": 2026,
+      "published_date": "2026-12-12",
+      "doi": "10.1177/13623613261511050",
+      "url": "https://doi.org/10.1177/13623613261511050",
+      "neurotype": [
+        "Autism"
+      ],
+      "abstract": "Approximately 53.8% of autistic adults report a lifetime history of suicidal ideation (SI), yet little is known about when and why SI escalates in their everyday lives. We conducted the first study to examine concurrent and prospective predictors for acute increases in SI among autistic adults. One hundred autistic adults oversampled for SI completed a 14-day ecological momentary assessment (EMA) protocol with continuous electrocardiogram (ECG) and electrodermal activity (EDA) monitoring. Participants received eight prompts per day to report passive and active SI, as well as momentary experiences, behaviors, and contextual factors. Passive and active SI were strongly correlated between individuals, but only moderately correlated within individuals. In machine-learning models, self-reported hopelessness, negative emotion, perceived burdensomeness, and loneliness emerged as the strongest concurrent predictors of SI, while psychophysiological features provided incremental predictive value beyond self-reports. Mixed-effects models further highlighted skin conductance response recovery time as a robust predictor of subsequent passive and active SI, above and beyond well-established EMA…",
+      "framing": "Neurodiversity-informed"
+    },
+    {
+      "id": "10.1177/13623613261512643",
+      "title": "Psychometric Evaluation of the BSE2-A: A Clinician-Rated Observational Instrument for Autism Assessment in Adults Without Intellectual Disability",
+      "authors": [
+        "Romuald Blanc",
+        "Louise Trocmet",
+        "Guillaume Méry",
+        "Marie Gomot",
+        "Shasha Morel-Kohlmeyer",
+        "Emmanuelle Houy-Durand",
+        "Frédérique Bonnet-Brilhault"
+      ],
+      "journal": "Autism",
+      "year": 2026,
+      "published_date": "2026-12-12",
+      "doi": "10.1177/13623613261512643",
+      "url": "https://doi.org/10.1177/13623613261512643",
+      "neurotype": [
+        "Autism"
+      ],
+      "domains": [
+        "Communication",
+        "Healthcare"
+      ],
+      "abstract": "Reliable clinician-rated observational instruments specifically designed for adult autism assessment remain limited. Existing approaches often rely on standardized single-session assessments or self-report measures, which may not fully capture the heterogeneity of adult presentations. To evaluate the reliability, validity, and dimensional structure of the Behavioral Summary Evaluation Scale for Adults (BSE2-A), adapted from the child version. A clinical sample of 218 adults (18–49 years; 33.5% women) referred for specialist autism assessment completed the BSE2-A during multidisciplinary evaluation. Principal component analysis examined dimensional structure, while internal consistency, inter-rater reliability, convergent and divergent validity, and discriminative validity were assessed. Three-components (Interaction, Regulation and Adaptation) explained 54.5% of the variance. The BSE2-A demonstrated excellent internal consistency (ω = .92) and strong inter-rater reliability (intraclass correlation coefficient [ICC] = .885), strong correlation with the Childhood Autism Rating Scale (CARS; r = .72) and Autism Diagnostic Observation Schedule–Second Edition (ADOS-2) Calibrated Severity…"
+    },
+    {
+      "id": "10.1177/13623613261512102",
+      "title": "Understanding Shared and Unique Parent–Child Perspectives on Emotion Dysregulation in Autistic and General Population Youth: Insights From Trifactor Model Analyses",
+      "authors": [
+        "Soo Youn Kim",
+        "Caitlin M. Conner",
+        "Jessie B. Northrup",
+        "Carla A. Mazefsky",
+        "Kevin G. Stephenson"
+      ],
+      "journal": "Autism",
+      "year": 2026,
+      "published_date": "2026-12-12",
+      "doi": "10.1177/13623613261512102",
+      "url": "https://doi.org/10.1177/13623613261512102",
+      "neurotype": [
+        "Autism"
+      ],
+      "domains": [
+        "Emergency care",
+        "Mental health"
+      ],
+      "abstract": "Multi-informant assessment often reveals differences between caregivers’ proxy reports and the youth’s self-reports. This study employed a trifactor model to examine the latent structure of emotion dysregulation (ED) in 814 adolescents (314 autistic, 500 general population; ages 11–17) using the Emotion Dysregulation Inventory parent proxy report and youth self-report. We decomposed variance into Common, Parent-Perspective, Child-Perspective, and Item-Specific factors for two ED constructs: reactivity and dysphoria. Across groups and constructs, a robust Common factor emerged, indicating substantial agreement on a shared perception of ED. However, the Child-Perspective factor captured meaningful unique variance not detected by parents, most robustly in autistic youth, whereas the Parent-Perspective factor was negligible. In autistic youth, anxiety predicted the Common factor for both reactivity and dysphoria, whereas alexithymia (i.e., difficulty identifying emotions) predicted both the Common and Child-Perspective factors for reactivity. No predictors were significant for the Child-Perspective dysphoria factor in the autism-only model. These findings demonstrate that adolescents s…"
+    },
+    {
+      "id": "10.1177/13623613261513951",
+      "title": "Health Status and Health Care Utilization of Autistic Adults With Intellectual and Developmental Disability Living in Residential Care Settings",
+      "authors": [
+        "Eleonora Paolizzi",
+        "Philip H. Smith",
+        "Autumn Austin",
+        "Valerie Colantuono",
+        "Karen Lindgren",
+        "Giacomo Vivanti"
+      ],
+      "journal": "Autism",
+      "year": 2026,
+      "published_date": "2026-12-12",
+      "doi": "10.1177/13623613261513951",
+      "url": "https://doi.org/10.1177/13623613261513951",
+      "neurotype": [
+        "Autism"
+      ],
+      "domains": [
+        "Emergency care",
+        "Mental health"
+      ],
+      "abstract": "Literature indicates that autistic individuals experience elevated risk for medical conditions and that autistic females may experience greater risk. However, there is limited knowledge on medical conditions and health care utilization of autistic adults living in residential care settings. Addressing this gap is essential to inform equitable health care provision. We examined medical conditions and health care utilization in 395 autistic adults with co-occurring intellectual and developmental disabilities living in residential care settings aged 16–74 using retrospective electronic health records. Of the participants, 90.1% presented at least one co-occurring medical condition, with a mean of 7.81 conditions (excluding autism and neurodevelopmental conditions). The most prevalent categories included mental health (76.2%), endocrine and metabolic conditions (52.7%), and nervous system diseases (49.9%). Health care utilization across 5 years showed an average of 5.39 specialty care and 4.41 psychiatry visits per year. Emergency service use was modest but heterogeneous. Females showed higher prevalence across several condition categories, including genitourinary (30.4% vs. 9.5%) and…",
+      "framing": "Neurodiversity-informed"
+    },
+    {
+      "id": "10.1080/1034912x.2026.2772356",
+      "title": "Artificial Intelligence in Family Education for Autism: A Methodological Guide for Nurses",
+      "authors": [
+        "Filiz Özkan",
+        "FEYZA KEZBAN Çağlar"
+      ],
+      "journal": "International Journal of Disability, Development and Education",
+      "year": 2026,
+      "published_date": "2026-12-12",
+      "doi": "10.1080/1034912x.2026.2772356",
+      "url": "https://doi.org/10.1080/1034912x.2026.2772356",
+      "neurotype": [
+        "Autism"
+      ],
+      "domains": [
+        "Education"
+      ]
+    },
+    {
+      "id": "10.1177/13623613261509006",
+      "title": "Facial Expressions in Response to Experimental Heat Pain in Autistic Adults",
+      "authors": [
+        "Kimberly S. Mess",
+        "Jennifer M. Quinde-Zlibut",
+        "Michelle D. Failla",
+        "Madison B. Gerdes",
+        "Zachary J. Williams",
+        "Amy S. Weitlauf",
+        "David J. Moore",
+        "Carissa J. Cascio"
+      ],
+      "journal": "Autism",
+      "year": 2026,
+      "published_date": "2026-12-11",
+      "doi": "10.1177/13623613261509006",
+      "url": "https://doi.org/10.1177/13623613261509006",
+      "neurotype": [
+        "Autism"
+      ],
+      "domains": [
+        "Communication",
+        "Sensory environment"
+      ],
+      "tags": [
+        "communication",
+        "sensory"
+      ],
+      "abstract": "Sensory and communication differences in autistic people may impact pain perception and expression, increasing risk for pain mismanagement. We compared explicit (pain ratings) and implicit (facial expressions) pain communication from 18 autistic and 14 non-autistic adults during an experimental protocol. During alternating 20 s trials of high (46°C) and low (42°C) heat applied to the calf, participants rated pain while we measured facial responses in 18 action units (AUs), including nine that are consistently associated with pain. Using linear mixed models, we tested effects of group, temperature, and pain ratings on facial expressivity. Finally, we assessed dynamic coordination (time-series correlation) among AUs. Although autistic adults reported greater pain intensity for high heat stimuli compared to non-autistic adults, they exhibited: (a) weaker association between pain ratings and facial expressivity, (b) lower dynamic coordination among pain-associated AUs, and (c) less specificity of pain-associated versus non-pain-associated AUs compared to non-autistic adults. These preliminary findings suggest that facial expressions are a less reliable signal of subjective pain experie…",
+      "framing": "Neurodiversity-informed"
+    },
     {
       "id": "10.1080/20473869.2026.2769326",
       "title": "Patterns of labour market exclusion among adults with Down syndrome or autism spectrum disorder: an analytical cross-sectional study in Espírito Santo, Brazil",
@@ -2270,27 +2440,6 @@
       ]
     },
     {
-      "id": "10.1177/13623613261503617",
-      "title": "Patterns of Persistent Absence Among Autistic Girls in State-Funded Primary and Secondary Mainstream Schools in England From 2016/2017 to 2022/2023",
-      "authors": [
-        "Chloe G. Eddy",
-        "Sarah Parsons",
-        "Hanna Kovshoff"
-      ],
-      "journal": "Autism",
-      "year": 2026,
-      "published_date": "2026-11-19",
-      "doi": "10.1177/13623613261503617",
-      "url": "https://doi.org/10.1177/13623613261503617",
-      "neurotype": [
-        "Autism"
-      ],
-      "domains": [
-        "Education"
-      ],
-      "abstract": "Persistent school absence (missing &gt;10% of school sessions) may negatively affect educational and well-being outcomes. Autistic pupils are disproportionately absent from school, yet little is known about whether this differs across sexes. We addressed this gap by examining persistent school absence across autistic girls, autistic boys and pupils without special educational needs (SEN). Through a Freedom of Information request, we obtained available annual attendance data for all state-funded primary and secondary mainstream schools in England from 2016/2017 to 2022/2023, comprising approximately five to six million pupils annually. Attendance data were disaggregated by sex, school type and primary SEN. We explored persistent absence using pairwise z-tests of proportions and chi-square tests of independence. Among secondary school pupils, autistic girls had higher rates of persistent absence relative to autistic boys and pupils without SEN, and this difference widened following the COVID-19 pandemic. Among primary school pupils, autistic girls were more persistently absent compared with girls and boys with no SEN and autistic boys post-pandemic. Thus, persistent absence dispariti…"
-    },
-    {
       "id": "10.1177/13623613261503634",
       "title": "Teachers’ Autism Knowledge and Self-Efficacy in Supporting Autistic Students and Associations With Role, School Level, Training and Experience: A Cross-Sectional Survey in England",
       "authors": [
@@ -2312,6 +2461,27 @@
       ],
       "abstract": "Autistic students experience high rates of school-related distress, and teachers’ knowledge of autism and self-efficacy are important for students’ school experiences. This study examined teachers’ autism knowledge and self-efficacy, and whether these were associated with prior training, experience, role and school level. A cross-sectional online survey was completed by 512 mainstream school teachers in England. Participants completed the Knowledge of Autism Questionnaire–UK and the Teacher Self-Efficacy for Autism Scale. Teachers demonstrated moderate-to-high knowledge ( Mdn = 26/34) and reported relatively high self-efficacy ( Mdn = 39.5/48). Special educational needs coordinators scored significantly higher on knowledge ( r = .42) and reported higher self-efficacy ( r = .16) than classroom teachers. Greater professional development (PD) volume was associated with higher knowledge (η 2 = 0.16) and self-efficacy (η 2 = 0.09), although differences plateaued at higher levels of exposure. Autism-specific teaching experience was associated with higher knowledge (η 2 = 0.06) and self-efficacy (η 2 = 0.03) but did not predict self-efficacy in the regression model ( f 2 = 0.14). PD volum…",
       "framing": "Neurodiversity-informed"
+    },
+    {
+      "id": "10.1177/13623613261503617",
+      "title": "Patterns of Persistent Absence Among Autistic Girls in State-Funded Primary and Secondary Mainstream Schools in England From 2016/2017 to 2022/2023",
+      "authors": [
+        "Chloe G. Eddy",
+        "Sarah Parsons",
+        "Hanna Kovshoff"
+      ],
+      "journal": "Autism",
+      "year": 2026,
+      "published_date": "2026-11-19",
+      "doi": "10.1177/13623613261503617",
+      "url": "https://doi.org/10.1177/13623613261503617",
+      "neurotype": [
+        "Autism"
+      ],
+      "domains": [
+        "Education"
+      ],
+      "abstract": "Persistent school absence (missing &gt;10% of school sessions) may negatively affect educational and well-being outcomes. Autistic pupils are disproportionately absent from school, yet little is known about whether this differs across sexes. We addressed this gap by examining persistent school absence across autistic girls, autistic boys and pupils without special educational needs (SEN). Through a Freedom of Information request, we obtained available annual attendance data for all state-funded primary and secondary mainstream schools in England from 2016/2017 to 2022/2023, comprising approximately five to six million pupils annually. Attendance data were disaggregated by sex, school type and primary SEN. We explored persistent absence using pairwise z-tests of proportions and chi-square tests of independence. Among secondary school pupils, autistic girls had higher rates of persistent absence relative to autistic boys and pupils without SEN, and this difference widened following the COVID-19 pandemic. Among primary school pupils, autistic girls were more persistently absent compared with girls and boys with no SEN and autistic boys post-pandemic. Thus, persistent absence dispariti…"
     },
     {
       "id": "10.1177/13623613261503619",
@@ -2635,41 +2805,6 @@
       ]
     },
     {
-      "id": "10.1177/13623613261498478",
-      "title": "Everyday Sensory Experiences of Autistic University Students in Australia: An Experience Sampling Approach",
-      "authors": [
-        "Patrick Dwyer",
-        "Laura T. Broadbent",
-        "Max Bower",
-        "Sarah Curtis",
-        "Caden Hariz",
-        "Keira Plozza",
-        "Elizabeth Briese",
-        "Katy Unwin"
-      ],
-      "journal": "Autism",
-      "year": 2026,
-      "published_date": "2026-11-16",
-      "doi": "10.1177/13623613261498478",
-      "url": "https://doi.org/10.1177/13623613261498478",
-      "neurotype": [
-        "Autism"
-      ],
-      "domains": [
-        "Education",
-        "Mental health",
-        "Sensory environment",
-        "Service design"
-      ],
-      "tags": [
-        "access",
-        "lived experience",
-        "sensory"
-      ],
-      "abstract": "Sensory differences and discomfort are significant on-campus barriers for many autistic postsecondary students, but we know relatively little about what makes sensory environments accessible or inaccessible for autistic students. In this study, 19 autistic university students in Australia answered experience sampling questions thrice daily for 2 weeks. Quantitative sensory comfort ratings were significantly poorer when participants reported states of greater anxiety, irritability, emotional reactivity and exhaustion. Participants also reported more quantitative sensory discomfort when open-ended answers described feeling tired/exhausted, anxious or stressed/overwhelmed, rather than feeling relaxed/good. Our study cannot resolve the causality of these relationships. Notably, however, between-person trait differences in anxiety, irritability and exhaustion were not statistically related to sensory comfort. Qualitative-quantitative triangulation suggested that participants experienced less sensory comfort: in open-access spaces (notably, on campus, travelling and shopping) compared to closed-access spaces (notably, at home); to high-intensity (e.g., loud) than low-intensity (e.g., qui…",
-      "framing": "Neurodiversity-informed"
-    },
-    {
       "id": "10.1177/13623613261500528",
       "title": "Data Sharing in Autism Research: Case Studies From the United States and the United Kingdom and Recommendations for Practice",
       "authors": [
@@ -2712,6 +2847,41 @@
         "participatory"
       ],
       "abstract": "Data sharing has become common in Autism research. In the context of a history of eugenics, additional risks are present, including re-identification, misinterpretation and deficit-framing of Autism. We, a group of community members and researchers, aimed to (a) describe our ‘opt-in’ data-sharing approach in two Community-Based Participatory Research studies based in the United States (AASPIRE Outcomes Project) and the United Kingdom (Autism from Menstruation to Menopause; AM2M), (b) report on how many people opted to data share and (c) co-develop recommendations for ethical data sharing in Autism research. In the AASPIRE Outcomes Project, 680 of 870 (78.2%) participants opted to share quantitative survey data, with no differences by demographic, disability, or health characteristics. In AM2M, 36 of 100 (36.0%) participants opted to share longitudinal qualitative data, with significant variation when controlling for family-wise error rate by menopause status ( p = .007). We provide recommendations for ethical data sharing in Autism research, directed at governments, policy makers, research funders, data repositories, ethics boards and researchers. We favour approaches that centre a…"
+    },
+    {
+      "id": "10.1177/13623613261498478",
+      "title": "Everyday Sensory Experiences of Autistic University Students in Australia: An Experience Sampling Approach",
+      "authors": [
+        "Patrick Dwyer",
+        "Laura T. Broadbent",
+        "Max Bower",
+        "Sarah Curtis",
+        "Caden Hariz",
+        "Keira Plozza",
+        "Elizabeth Briese",
+        "Katy Unwin"
+      ],
+      "journal": "Autism",
+      "year": 2026,
+      "published_date": "2026-11-16",
+      "doi": "10.1177/13623613261498478",
+      "url": "https://doi.org/10.1177/13623613261498478",
+      "neurotype": [
+        "Autism"
+      ],
+      "domains": [
+        "Education",
+        "Mental health",
+        "Sensory environment",
+        "Service design"
+      ],
+      "tags": [
+        "access",
+        "lived experience",
+        "sensory"
+      ],
+      "abstract": "Sensory differences and discomfort are significant on-campus barriers for many autistic postsecondary students, but we know relatively little about what makes sensory environments accessible or inaccessible for autistic students. In this study, 19 autistic university students in Australia answered experience sampling questions thrice daily for 2 weeks. Quantitative sensory comfort ratings were significantly poorer when participants reported states of greater anxiety, irritability, emotional reactivity and exhaustion. Participants also reported more quantitative sensory discomfort when open-ended answers described feeling tired/exhausted, anxious or stressed/overwhelmed, rather than feeling relaxed/good. Our study cannot resolve the causality of these relationships. Notably, however, between-person trait differences in anxiety, irritability and exhaustion were not statistically related to sensory comfort. Qualitative-quantitative triangulation suggested that participants experienced less sensory comfort: in open-access spaces (notably, on campus, travelling and shopping) compared to closed-access spaces (notably, at home); to high-intensity (e.g., loud) than low-intensity (e.g., qui…",
+      "framing": "Neurodiversity-informed"
     },
     {
       "id": "10.1177/13623613261502235",
@@ -6119,25 +6289,6 @@
       ]
     },
     {
-      "id": "10.1007/s10803-026-07557-0",
-      "title": "Autistic Masking and Mental Health Outcomes in Autistic Women: A Systematic Review (2015–2025)",
-      "authors": [
-        "E. Cuni",
-        "M. Cantero-García"
-      ],
-      "journal": "Journal of Autism and Developmental Disorders",
-      "year": 2026,
-      "published_date": "2026-10-16",
-      "doi": "10.1007/s10803-026-07557-0",
-      "url": "https://doi.org/10.1007/s10803-026-07557-0",
-      "neurotype": [
-        "Autism"
-      ],
-      "domains": [
-        "Mental health"
-      ]
-    },
-    {
       "id": "10.1007/s10803-026-07580-1",
       "title": "Cyber Dependent Crime May Be Predicted by Autism Diagnosis but Not Autistic Traits",
       "authors": [
@@ -6156,6 +6307,25 @@
         "disclosure"
       ],
       "abstract": "Abstract Purpose Previous research has produced mixed findings on the question of whether autism or the degree of autistic traits influence the prevalence of cybercrime. Our objective was to resolve some of these inconsistencies by investigating the relationships between autism diagnosis, autistic traits, advanced computer skills and different types of cybercrime in adults. Methods Autistic ( N = 138) and non-autistic ( N = 206) adults completed (a) the 50-item Autism Spectrum Quotient to assess degree of autistic traits, (b) the Cyber-Dependent Crime Questionnaire and the Cyber Crime Index to measure the prevalence of cyber-dependent and cyber-enabled crime, and (c) the LiES and the BIDR-16 to permit control for any tendency of participants to lie and provide socially desirable responses. Participants who endorsed any engagement in cybercrime also described the activity to ensure that any disclosure of cybercrime was in fact criminal activity. Results Autism diagnosis, but not autistic traits, was a significant predictor of cyber-dependent crime. However, this relationship was not mediated by advanced digital skills or theory of mind. Furthermore, neither autism diagnosis nor auti…"
+    },
+    {
+      "id": "10.1007/s10803-026-07557-0",
+      "title": "Autistic Masking and Mental Health Outcomes in Autistic Women: A Systematic Review (2015–2025)",
+      "authors": [
+        "E. Cuni",
+        "M. Cantero-García"
+      ],
+      "journal": "Journal of Autism and Developmental Disorders",
+      "year": 2026,
+      "published_date": "2026-10-16",
+      "doi": "10.1007/s10803-026-07557-0",
+      "url": "https://doi.org/10.1007/s10803-026-07557-0",
+      "neurotype": [
+        "Autism"
+      ],
+      "domains": [
+        "Mental health"
+      ]
     },
     {
       "id": "10.1007/s10803-026-07581-0",
@@ -7605,30 +7775,6 @@
       "framing": "Neurodiversity-informed"
     },
     {
-      "id": "10.1177/13623613261477806",
-      "title": "Short Report: Divergent Sleep–Wake Regularity in U.S. Children With Autism Spectrum Disorder: Bedtime vs Wake-up Regularity",
-      "authors": [
-        "Chia-Shuan Chang",
-        "Chun-Ji Lin"
-      ],
-      "journal": "Autism",
-      "year": 2026,
-      "published_date": "2026-10-01",
-      "doi": "10.1177/13623613261477806",
-      "url": "https://doi.org/10.1177/13623613261477806",
-      "neurotype": [
-        "Autism"
-      ],
-      "domains": [
-        "Mental health"
-      ],
-      "tags": [
-        "lived experience"
-      ],
-      "abstract": "Sleep–wake regularity is an emerging dimension of sleep health, yet its association with autism spectrum disorder (ASD) remains understudied in nationally representative samples, particularly across distinct components of sleep timing. Using parent-reported data from 11,462 U.S. children aged 5–17 years in the 2022 and 2024 National Health Interview Survey, this study examined associations between ASD diagnosis and irregular bedtime and wake-up timing, including differences by age group. Multivariable logistic regression models were adjusted for sociodemographic characteristics, family context, daytime fatigue, and mental health indicators, with survey weights applied to account for the complex sampling design. In pooled analyses, ASD was associated with lower odds of irregular bedtime (adjusted odds ratio [aOR] = 0.64, 95% CI: 0.43–0.95) but higher odds of irregular wake-up times (aOR = 1.60, 95% CI: 1.01–2.56). Age-stratified analyses showed that the association with irregular wake-up timing remained in children (aOR = 2.27, 95% CI: 1.14–4.51) but not in adolescents, while no association was observed for bedtime in either age group. As one of the first nationally representative a…",
-      "framing": "Mixed or transitional framing"
-    },
-    {
       "id": "10.1002/aur.70350",
       "title": "Predictors of Change in Severity of Self‐Injurious Behaviors in Preschool‐Aged Autistic Children",
       "authors": [
@@ -7855,51 +8001,6 @@
       ],
       "abstract": "ABSTRACT Autism spectrum disorder (ASD) is frequently associated with motor difficulties that may affect daily functioning, participation in physical activity, and developmental outcomes. Although motor impairments have been widely reported in this population, comparative evidence against typically developing (TD) peers remains fragmented across studies and assessment tools. This systematic review and meta‐analysis aimed to examine whether children and adolescents with ASD show lower motor competence than TD peers and to identify the most affected motor domains. A systematic search was conducted in Scopus, Web of Science, PubMed, and SPORTDiscus up to December 10, 2025. Studies were eligible if they included children or adolescents with ASD and TD controls and assessed motor competence using standardized instruments. A total of 42 studies involving 3142 participants were included. The most frequently used tools were the Movement Assessment Battery for Children, the Bruininks–Oseretsky Test of Motor Proficiency, and the Test of Gross Motor Development. Across studies, children and adolescents with ASD consistently showed poorer performance than TD peers in manual dexterity, aiming a…",
       "framing": "Medical or diagnostic framing"
-    },
-    {
-      "id": "10.1002/aur.70342",
-      "title": "Characterization of Anticholinergic Medication Use and Its Associations With Everyday Memory Problems and Cognitive Decline in Autistic Adults With Higher Support Needs",
-      "authors": [
-        "Goldie A. McQuaid",
-        "Nancy Raitano Lee",
-        "Gregory L. Wallace"
-      ],
-      "journal": "Autism Research",
-      "year": 2026,
-      "published_date": "2026-10-01",
-      "doi": "10.1002/aur.70342",
-      "url": "https://doi.org/10.1002/aur.70342",
-      "neurotype": [
-        "Autism"
-      ],
-      "abstract": "ABSTRACT Among older adults in the general population, medications with anticholinergic (AC) effects are associated with declines in cognitive functioning and with dementia and Alzheimer's disease. Autistic people have high rates of co‐occurring medical conditions and polypharmacy across the lifespan; thus, they may be at particularly high risk of exposure to AC medications and their negative impacts on cognitive functioning, including earlier in adulthood. Consistent with this, a single study has shown AC medication use is prevalent among autistic adults without co‐occurring intellectual disability and is associated with self‐reported concurrent memory problems and declines in cognition. No study has examined AC medications and their associations with cognition among autistic adults with higher support needs. We therefore characterized AC medication use and its associations with caregiver‐rated memory problems and changes in cognition and behavior that have been linked with cognitive decline. Caregivers of autistic adults (18–68 years; Mean ~31 years) recruited via Simons Powering Autism Research's (SPARK) Research Match service reported medication use ( N = 512), memory complaint…",
-      "framing": "Neurodiversity-informed"
-    },
-    {
-      "id": "10.1002/aur.70345",
-      "title": "Social Pain Sensitivity in Autistic Adults: Associations With Gender, Self‐Esteem, Cognitive Empathy, and Sensory Sensitivity",
-      "authors": [
-        "Alvin van Asselt",
-        "Yvette Roke",
-        "Sander Begeer",
-        "Anke Scheeren"
-      ],
-      "journal": "Autism Research",
-      "year": 2026,
-      "published_date": "2026-10-01",
-      "doi": "10.1002/aur.70345",
-      "url": "https://doi.org/10.1002/aur.70345",
-      "neurotype": [
-        "Autism"
-      ],
-      "domains": [
-        "Sensory environment"
-      ],
-      "tags": [
-        "sensory"
-      ],
-      "abstract": "ABSTRACT Social pain sensitivity refers to the tendency to detect and react strongly to cues of social exclusion. Frequent social adversities and specific characteristics may make individuals with autism more sensitive to social pain, yet evidence remains inconsistent. To enhance our understanding, autistic adults aged ≥ 16 years ( n = 1425; M age = 47.3, SD = 14.2) and allistic adults ( n = 187; M age = 51.4, SD = 14.6) enrolled in the Netherlands Autism Register (NAR) completed the Social Pain Questionnaire (SPQ). A two‐way ANOVA demonstrated that autistic adults reported significantly higher social pain sensitivity than allistic adults, with a small effect size ( η 2 p = 0.02). Women reported higher social pain sensitivity than men across both groups ( η 2 p = 0.01), and this gender difference was comparable for autistic and allistic adults. Within the autistic group, in a subset of participants with complete data ( n = 234), a hierarchical multiple regression analysis showed that social pain sensitivity was moderately associated with lower self‐esteem ( β = −0.47), but not with cognitive empathy or sensory sensitivity. Exploratory analyses further indicated that self‐esteem ful…",
-      "framing": "Mixed or transitional framing"
     },
     {
       "id": "10.1007/s10882-026-10096-2",
@@ -11007,24 +11108,6 @@
       "framing": "Neurodiversity-informed"
     },
     {
-      "id": "10.1080/20473869.2026.2718189",
-      "title": "Biallelic TCF20 variants with a co-occurring PRKN microdeletion in two siblings with autism spectrum disorder: a case report",
-      "authors": [
-        "Bilgihan Bikmazer",
-        "Oğuzhan Koyuncu",
-        "Elif Yilmaz Güleç"
-      ],
-      "journal": "International Journal of Developmental Disabilities",
-      "year": 2026,
-      "published_date": "2026-08-18",
-      "doi": "10.1080/20473869.2026.2718189",
-      "url": "https://doi.org/10.1080/20473869.2026.2718189",
-      "neurotype": [
-        "Autism"
-      ],
-      "framing": "Medical or diagnostic framing"
-    },
-    {
       "id": "10.1080/20473869.2026.2718177",
       "title": "Digital technology empowerment for preschool teachers in inclusive kindergartens: effects on teacher attitudes and social skills development in children with autism",
       "authors": [
@@ -11044,6 +11127,24 @@
         "Education"
       ],
       "framing": "Person-first language used"
+    },
+    {
+      "id": "10.1080/20473869.2026.2718189",
+      "title": "Biallelic TCF20 variants with a co-occurring PRKN microdeletion in two siblings with autism spectrum disorder: a case report",
+      "authors": [
+        "Bilgihan Bikmazer",
+        "Oğuzhan Koyuncu",
+        "Elif Yilmaz Güleç"
+      ],
+      "journal": "International Journal of Developmental Disabilities",
+      "year": 2026,
+      "published_date": "2026-08-18",
+      "doi": "10.1080/20473869.2026.2718189",
+      "url": "https://doi.org/10.1080/20473869.2026.2718189",
+      "neurotype": [
+        "Autism"
+      ],
+      "framing": "Medical or diagnostic framing"
     },
     {
       "id": "10.1007/s10803-026-07497-9",
@@ -11319,40 +11420,6 @@
         "access"
       ],
       "abstract": "Purpose This study explores the mental health experiences and therapeutic needs of autistic adolescents in the context of the COVID-19 pandemic, with particular attention to their perspectives on counselling and therapy. This research aims to address the limited representation of autistic adolescents’ voices in mental health research and to better understand how pandemic-related disruptions affected wellbeing. A further aim is to explore adolescents’ perceptions of therapeutic support and the potential relevance of nondirective therapeutic approaches. By foregrounding autistic adolescents’ experiences, the study seeks to inform the development of more responsive, neurodiversity-affirming mental health support and contribute to improving therapeutic provision for this population. Design/methodology/approach A sequential explanatory mixed-methods design was used. In phase one, an online survey was completed by 32 autistic adolescents aged 13–17. The survey explored mental health experiences, access to support and the perceived impact of COVID-19. Quantitative data were analysed using descriptive statistics and inferential analysis. In phase two, an online focus group with seven autis…"
-    },
-    {
-      "id": "10.1186/s11689-026-09725-w",
-      "title": "Cascading effect of early sensory differences on subsequent autistic traits in infants later diagnosed with autism: a prospective cohort study",
-      "authors": [
-        "Shihuan Wang",
-        "Cong You",
-        "Kaiyun Chen",
-        "Linru Liu",
-        "Yu Xing",
-        "Shaoli Lv",
-        "Yuanyuan Zou",
-        "Fengjing Liang",
-        "Yanting Xu",
-        "Qianying Ye",
-        "Yijie Li",
-        "Leran Xue",
-        "Feixia Zhang",
-        "Hongzhu Deng"
-      ],
-      "journal": "Journal of Neurodevelopmental Disorders",
-      "year": 2026,
-      "published_date": "2026-08-13",
-      "doi": "10.1186/s11689-026-09725-w",
-      "url": "https://doi.org/10.1186/s11689-026-09725-w",
-      "neurotype": [
-        "Autism"
-      ],
-      "domains": [
-        "Sensory environment"
-      ],
-      "tags": [
-        "sensory"
-      ]
     }
   ]
 }
