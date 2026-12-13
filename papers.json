@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T22:14:04Z",
+  "generated_at": "2026-12-13T21:41:19Z",
   "source_summary": "Updated daily from Crossref using a journal watchlist plus person-focused filters, plus optional cross-domain keyword queries",
   "schema_version": "1.0",
   "papers": [
@@ -404,6 +404,27 @@
       "abstract": "Strengths-based autism research has called for greater use of positive psychology approaches, including the Character Strengths (CS) framework, to understand individual differences. However, the use of standardised CS assessments remains limited. This study explored the feasibility of the Values in Action Youth (VIA-Y) survey for assessing CS in autistic youths using a multi-informant approach (self, parent/carer and professional reports). Cognitive interviews were conducted with 13 autistic youths (12–15 years), 15 parents/carers and 11 professionals supporting autistic youths (8–15 years) in the United Kingdom. Responses were coded for alignment with the intended item meaning and requested clarifications alongside conventional content analysis of contextual factors influencing strengths expression. Overall, participants found the VIA-Y accessible, as approximately 50% of items were completed without assistance by each participant group. For measurement revision, participants highlighted the need to reduce abstract language used to improve clarity, and the need for items to have greater context specificity, as individual differences in social, cognitive, sensory and mental health…"
     },
     {
+      "id": "10.1080/20473869.2026.2770850",
+      "title": "The impact of restructured picture book-based intervention on emotional competence in autistic children",
+      "authors": [
+        "Jiahe Li",
+        "Kelan Qiu",
+        "Xu Liu",
+        "Liao Xu",
+        "Yi Chen",
+        "Jing Zhao"
+      ],
+      "journal": "International Journal of Developmental Disabilities",
+      "year": 2026,
+      "published_date": "2026-12-06",
+      "doi": "10.1080/20473869.2026.2770850",
+      "url": "https://doi.org/10.1080/20473869.2026.2770850",
+      "neurotype": [
+        "Autism"
+      ],
+      "framing": "Neurodiversity-informed"
+    },
+    {
       "id": "10.1080/20473869.2026.2768286",
       "title": "Serum zonulin, occludin, and vitamin D levels in children with autism spectrum disorder: associations with clinical severity and repetitive behaviors",
       "authors": [
@@ -424,27 +445,6 @@
         "Healthcare"
       ],
       "framing": "Mixed or transitional framing"
-    },
-    {
-      "id": "10.1080/20473869.2026.2770850",
-      "title": "The impact of restructured picture book-based intervention on emotional competence in autistic children",
-      "authors": [
-        "Jiahe Li",
-        "Kelan Qiu",
-        "Xu Liu",
-        "Liao Xu",
-        "Yi Chen",
-        "Jing Zhao"
-      ],
-      "journal": "International Journal of Developmental Disabilities",
-      "year": 2026,
-      "published_date": "2026-12-06",
-      "doi": "10.1080/20473869.2026.2770850",
-      "url": "https://doi.org/10.1080/20473869.2026.2770850",
-      "neurotype": [
-        "Autism"
-      ],
-      "framing": "Neurodiversity-informed"
     },
     {
       "id": "10.1002/aur.70379",
@@ -6289,6 +6289,25 @@
       ]
     },
     {
+      "id": "10.1007/s10803-026-07557-0",
+      "title": "Autistic Masking and Mental Health Outcomes in Autistic Women: A Systematic Review (2015–2025)",
+      "authors": [
+        "E. Cuni",
+        "M. Cantero-García"
+      ],
+      "journal": "Journal of Autism and Developmental Disorders",
+      "year": 2026,
+      "published_date": "2026-10-16",
+      "doi": "10.1007/s10803-026-07557-0",
+      "url": "https://doi.org/10.1007/s10803-026-07557-0",
+      "neurotype": [
+        "Autism"
+      ],
+      "domains": [
+        "Mental health"
+      ]
+    },
+    {
       "id": "10.1007/s10803-026-07580-1",
       "title": "Cyber Dependent Crime May Be Predicted by Autism Diagnosis but Not Autistic Traits",
       "authors": [
@@ -6307,25 +6326,6 @@
         "disclosure"
       ],
       "abstract": "Abstract Purpose Previous research has produced mixed findings on the question of whether autism or the degree of autistic traits influence the prevalence of cybercrime. Our objective was to resolve some of these inconsistencies by investigating the relationships between autism diagnosis, autistic traits, advanced computer skills and different types of cybercrime in adults. Methods Autistic ( N = 138) and non-autistic ( N = 206) adults completed (a) the 50-item Autism Spectrum Quotient to assess degree of autistic traits, (b) the Cyber-Dependent Crime Questionnaire and the Cyber Crime Index to measure the prevalence of cyber-dependent and cyber-enabled crime, and (c) the LiES and the BIDR-16 to permit control for any tendency of participants to lie and provide socially desirable responses. Participants who endorsed any engagement in cybercrime also described the activity to ensure that any disclosure of cybercrime was in fact criminal activity. Results Autism diagnosis, but not autistic traits, was a significant predictor of cyber-dependent crime. However, this relationship was not mediated by advanced digital skills or theory of mind. Furthermore, neither autism diagnosis nor auti…"
-    },
-    {
-      "id": "10.1007/s10803-026-07557-0",
-      "title": "Autistic Masking and Mental Health Outcomes in Autistic Women: A Systematic Review (2015–2025)",
-      "authors": [
-        "E. Cuni",
-        "M. Cantero-García"
-      ],
-      "journal": "Journal of Autism and Developmental Disorders",
-      "year": 2026,
-      "published_date": "2026-10-16",
-      "doi": "10.1007/s10803-026-07557-0",
-      "url": "https://doi.org/10.1007/s10803-026-07557-0",
-      "neurotype": [
-        "Autism"
-      ],
-      "domains": [
-        "Mental health"
-      ]
     },
     {
       "id": "10.1007/s10803-026-07581-0",
@@ -9229,6 +9229,25 @@
       "framing": "Neurodiversity-informed"
     },
     {
+      "id": "10.1108/aia-01-2026-0006",
+      "title": "Diagnostic stability of autism spectrum disorder across the lifespan: systematic review and meta-analysis",
+      "authors": [
+        "Ola Khalid Alsalmi",
+        "Ruth D. Taylor",
+        "Steven Jones"
+      ],
+      "journal": "Advances in Autism",
+      "year": 2026,
+      "published_date": "2026-09-14",
+      "doi": "10.1108/aia-01-2026-0006",
+      "url": "https://doi.org/10.1108/aia-01-2026-0006",
+      "neurotype": [
+        "Autism"
+      ],
+      "abstract": "Purpose Autism spectrum disorder (ASD) is a neurodevelopmental disorder with highly variable presentation, developmental trajectories and outcomes. While traditionally considered a lifelong condition, recent evidence suggests that the diagnostic status may evolve over time in certain individuals. The aim of this systematic review with meta-analysis is to investigate long-term stability of ASD diagnosis at different developmental periods, considering the impact of diagnostic instruments, duration of follow-up and characteristics of individuals. Design/methodology/approach A systematic search following PRISMA 2020 guidelines using MEDLINE, PsycINFO and CINAHL. Studies included were longitudinal in design, published from 2014, with a follow-up period of 24 months or longer and had defined diagnostic criteria applied at both baseline and follow-up. Nine eligible studies (n = 4,436) were identified, and the pooled estimates of diagnostic stability were derived from the fixed- and random-effects models. Subgroup analyses assessed differences by follow-up, approach to diagnosis and age at diagnosis to age at follow-up. Findings Diagnostic stability estimates varied widely, with a pooled p…",
+      "framing": "Medical or diagnostic framing"
+    },
+    {
       "id": "10.1108/aia-06-2026-0082",
       "title": "Co-existing autism and personality disorder needs in adult inpatient services: prevalence and demographic profiling",
       "authors": [
@@ -9255,25 +9274,6 @@
         "access"
       ],
       "abstract": "Purpose Evidence suggests a complex relationship between autism and personality disorder, including overlap and co-occurrence of symptomology and aetiology. Yet, missed and misdiagnosis remain key challenges, particularly within secure care. This study aims to profile those with and without co-existing autism and personality disorder diagnoses, for the purpose of identifying potential disparities in care and ensuring access to holistic care pathways and better outcomes. Design/methodology/approach A retrospective file review of data was conducted to ascertain the prevalence of autism and personality disorder diagnoses, independently and concurrently, in 226 service users admitted to inpatient mental health services. Findings Overall, 9.7% of participants were autistic with a co-occurring personality disorder diagnosis. Participants more commonly had a personality disorder diagnosis without autism (29.2%), autism without a personality disorder diagnosis (16.4%), or neither diagnosis (44.7%). Gender was predictive of diagnostic group, with females more commonly having a personality disorder diagnosis (65.2% vs 20.1%) or co-existing diagnoses (15.2% vs 7.8%). Males were more commonly…"
-    },
-    {
-      "id": "10.1108/aia-01-2026-0006",
-      "title": "Diagnostic stability of autism spectrum disorder across the lifespan: systematic review and meta-analysis",
-      "authors": [
-        "Ola Khalid Alsalmi",
-        "Ruth D. Taylor",
-        "Steven Jones"
-      ],
-      "journal": "Advances in Autism",
-      "year": 2026,
-      "published_date": "2026-09-14",
-      "doi": "10.1108/aia-01-2026-0006",
-      "url": "https://doi.org/10.1108/aia-01-2026-0006",
-      "neurotype": [
-        "Autism"
-      ],
-      "abstract": "Purpose Autism spectrum disorder (ASD) is a neurodevelopmental disorder with highly variable presentation, developmental trajectories and outcomes. While traditionally considered a lifelong condition, recent evidence suggests that the diagnostic status may evolve over time in certain individuals. The aim of this systematic review with meta-analysis is to investigate long-term stability of ASD diagnosis at different developmental periods, considering the impact of diagnostic instruments, duration of follow-up and characteristics of individuals. Design/methodology/approach A systematic search following PRISMA 2020 guidelines using MEDLINE, PsycINFO and CINAHL. Studies included were longitudinal in design, published from 2014, with a follow-up period of 24 months or longer and had defined diagnostic criteria applied at both baseline and follow-up. Nine eligible studies (n = 4,436) were identified, and the pooled estimates of diagnostic stability were derived from the fixed- and random-effects models. Subgroup analyses assessed differences by follow-up, approach to diagnosis and age at diagnosis to age at follow-up. Findings Diagnostic stability estimates varied widely, with a pooled p…",
-      "framing": "Medical or diagnostic framing"
     },
     {
       "id": "10.1007/s10803-026-07489-9",
@@ -11108,6 +11108,24 @@
       "framing": "Neurodiversity-informed"
     },
     {
+      "id": "10.1080/20473869.2026.2718189",
+      "title": "Biallelic TCF20 variants with a co-occurring PRKN microdeletion in two siblings with autism spectrum disorder: a case report",
+      "authors": [
+        "Bilgihan Bikmazer",
+        "Oğuzhan Koyuncu",
+        "Elif Yilmaz Güleç"
+      ],
+      "journal": "International Journal of Developmental Disabilities",
+      "year": 2026,
+      "published_date": "2026-08-18",
+      "doi": "10.1080/20473869.2026.2718189",
+      "url": "https://doi.org/10.1080/20473869.2026.2718189",
+      "neurotype": [
+        "Autism"
+      ],
+      "framing": "Medical or diagnostic framing"
+    },
+    {
       "id": "10.1080/20473869.2026.2718177",
       "title": "Digital technology empowerment for preschool teachers in inclusive kindergartens: effects on teacher attitudes and social skills development in children with autism",
       "authors": [
@@ -11127,24 +11145,6 @@
         "Education"
       ],
       "framing": "Person-first language used"
-    },
-    {
-      "id": "10.1080/20473869.2026.2718189",
-      "title": "Biallelic TCF20 variants with a co-occurring PRKN microdeletion in two siblings with autism spectrum disorder: a case report",
-      "authors": [
-        "Bilgihan Bikmazer",
-        "Oğuzhan Koyuncu",
-        "Elif Yilmaz Güleç"
-      ],
-      "journal": "International Journal of Developmental Disabilities",
-      "year": 2026,
-      "published_date": "2026-08-18",
-      "doi": "10.1080/20473869.2026.2718189",
-      "url": "https://doi.org/10.1080/20473869.2026.2718189",
-      "neurotype": [
-        "Autism"
-      ],
-      "framing": "Medical or diagnostic framing"
     },
     {
       "id": "10.1007/s10803-026-07497-9",
@@ -11264,162 +11264,6 @@
       ],
       "abstract": "Purpose Autistic adults navigate transport, housing and recreation daily, yet their first-hand accounts rarely reach the planning processes that shape these domains. This paper aims to examine how autistic adults experience transport, housing and recreation and how the process of involving them in city planning shapes whose voice is heard. It aims to bring autistic adults’ first-hand accounts into planning practice and to contribute evidence on making public participation genuinely inclusive. Design/methodology/approach The study used a qualitative, participatory design with three linked components: a focus group with 19 autistic adults, a design charrette workshop with 10 autistic adults and a campus-based tactical-urbanism field study with 7 autistic adults. The focus group transcript was analyzed using reflexive thematic analysis, organized across the three planning domains. The charrette and field study provided participatory corroboration. Access was mediated by a clinical and community partnership and the analysis attends reflexively to how this shaped data collection. Findings Autistic adults relied heavily on others for mobility, citing a cluster of distinct barriers to ind…",
       "framing": "Neurodiversity-informed"
-    },
-    {
-      "id": "10.1007/s10803-026-07442-w",
-      "title": "Differences in Community Recognition of Autism Between Special Education and Clinicians: Insights From Public Health Surveillance in Arizona",
-      "authors": [
-        "Joshua S. Anbar",
-        "Amber Catalan",
-        "Tyra Bozek",
-        "Jennifer Andrews"
-      ],
-      "journal": "Journal of Autism and Developmental Disorders",
-      "year": 2026,
-      "published_date": "2026-08-14",
-      "doi": "10.1007/s10803-026-07442-w",
-      "url": "https://doi.org/10.1007/s10803-026-07442-w",
-      "neurotype": [
-        "Autism"
-      ],
-      "domains": [
-        "Education"
-      ]
-    },
-    {
-      "id": "10.1007/s10803-026-07474-2",
-      "title": "Beyond Intervention: A Scoping Review of Parent Engagement in Parent-Implemented Intervention for Autistic Children",
-      "authors": [
-        "Cao Fang",
-        "Jun-Hong Chen",
-        "Melissa Jonson-Reid"
-      ],
-      "journal": "Journal of Autism and Developmental Disorders",
-      "year": 2026,
-      "published_date": "2026-08-14",
-      "doi": "10.1007/s10803-026-07474-2",
-      "url": "https://doi.org/10.1007/s10803-026-07474-2",
-      "neurotype": [
-        "Autism"
-      ],
-      "abstract": "Abstract Purpose Parent-implemented interventions (PII) are evidence-based practices that improve developmental and functional outcomes for autistic children. However, limited attention has been given to the processes of parent engagement within PII, despite its potential to shape intervention sustainability and effectiveness. This scoping review examined how parent engagement has been incorporated and reported in parent-implemented interventions for autistic children in the United States. Methods Following PRISMA-ScR guidelines, PubMed and EBSCO (nine sub-databases) were searched for peer-reviewed studies published between January 2013 and October 2023. Eligible studies were randomized controlled trials conducted in the United States, focused on autistic children, and included a parent-implemented component. Two reviewers independently screened records (94% initial agreement). Results Forty-two articles representing 29 unique trials were synthesized. Developmental interventions primarily employed dyadic or combined training formats, while non-developmental interventions more often used parent-only approaches. Fewer than half of the trials reported structured opportunities for pare…",
-      "framing": "Neurodiversity-informed"
-    },
-    {
-      "id": "10.1007/s10803-026-07496-w",
-      "title": "Physical Activity Interventions for Children and Adolescents With Autism: A Second-Order Meta-Analysis",
-      "authors": [
-        "Weihao Wang"
-      ],
-      "journal": "Journal of Autism and Developmental Disorders",
-      "year": 2026,
-      "published_date": "2026-08-14",
-      "doi": "10.1007/s10803-026-07496-w",
-      "url": "https://doi.org/10.1007/s10803-026-07496-w",
-      "neurotype": [
-        "Autism"
-      ]
-    },
-    {
-      "id": "10.1007/s10803-026-07467-1",
-      "title": "Employment of Adults With Autism Spectrum Disorder: An Integrative Review of Barriers and Facilitators",
-      "authors": [
-        "Carla Rosângela Binsfeld",
-        "Leilane Serratine Grubba",
-        "Carlo Schmidt",
-        "Luis Felipe Dias Lopes"
-      ],
-      "journal": "Journal of Autism and Developmental Disorders",
-      "year": 2026,
-      "published_date": "2026-08-14",
-      "doi": "10.1007/s10803-026-07467-1",
-      "url": "https://doi.org/10.1007/s10803-026-07467-1",
-      "neurotype": [
-        "Autism"
-      ],
-      "domains": [
-        "Communication",
-        "Employment",
-        "Service design"
-      ],
-      "tags": [
-        "access",
-        "communication",
-        "lived experience"
-      ],
-      "abstract": "Abstract Purpose This study aimed to synthesize the international literature on the employment of adults with autism spectrum disorder (ASD), identifying the main barriers and facilitators influencing access, inclusion, and retention in the labor market. Methods An integrative review was conducted following established integrative review guidelines, with a systematic search across seven national and international databases. Empirical studies published between 2013 and 2026 were included. Two independent reviewers performed study selection and data extraction. A qualitative thematic analysis was applied to synthesize the findings. Results Twenty-two empirical studies met the inclusion criteria. The thematic synthesis identified key barriers, including limited autism awareness within organizations, communication challenges, stigma, inflexible workplace practices, and inadequate managerial support. Key facilitators included supportive leadership, reasonable accommodations, structured communication, organizational flexibility, and recognition of autistic strengths. Overall, the findings highlight the central role of organizational, interpersonal, and contextual factors in shaping emplo…",
-      "framing": "Mixed or transitional framing"
-    },
-    {
-      "id": "10.1007/s10803-026-07494-y",
-      "title": "Burden, Openness to Sharing, and Parental Attention: Dimensions of Emerging Adult Siblings’ Acceptance of a Brother or Sister With Developmental Disabilities",
-      "authors": [
-        "Raaya Alon",
-        "Or Catz"
-      ],
-      "journal": "Journal of Autism and Developmental Disorders",
-      "year": 2026,
-      "published_date": "2026-08-14",
-      "doi": "10.1007/s10803-026-07494-y",
-      "url": "https://doi.org/10.1007/s10803-026-07494-y",
-      "neurotype": [
-        "Autism"
-      ]
-    },
-    {
-      "id": "10.1177/25739581261477976",
-      "title": "The TRACE Framework: Improving Reporting of Sensory, Communication, and Contextual Factors in Autistic Physical-Health Research",
-      "authors": [
-        "Hari B. Srinivasan"
-      ],
-      "journal": "Autism in Adulthood",
-      "year": 2026,
-      "published_date": "2026-08-14",
-      "doi": "10.1177/25739581261477976",
-      "url": "https://doi.org/10.1177/25739581261477976",
-      "neurotype": [
-        "Autism"
-      ],
-      "domains": [
-        "Communication",
-        "Quality of life",
-        "Sensory environment",
-        "Service design"
-      ],
-      "tags": [
-        "access",
-        "communication",
-        "sensory"
-      ],
-      "abstract": "Autistic adults frequently report that sensory load, communication constraints, unclear pacing, and unannounced proximity or touch shape whether physical-health research procedures are accessible. Yet physical-health research rarely reports these contextual conditions, limiting interpretability and obscuring who was able to participate. Existing reporting guidelines (e.g., Consolidated Standards of Reporting Trials [CONSORT], Strengthening the Reporting of Observational Studies in Epidemiology [STROBE], Template for Intervention Description and Replication, Standard Protocol Items: Recommendations for Interventional Trials, and Guidance for Reporting Involvement of Patients and the Public 2) improve transparency around study design and outcomes but do not prompt reporting of access-relevant context for autistic participants. Without this information, researchers cannot determine whether outcomes reflect the procedure itself, the conditions under which participation occurred, or whether findings generalize across autistic adults with differing support needs. This article introduces Transparent Reporting of Autistic Context and Environment (TRACE), a minimum reporting standard for ph…",
-      "framing": "Neurodiversity-informed"
-    },
-    {
-      "id": "10.1108/aia-03-2026-0027",
-      "title": "A UK-based mixed-methods study investigating the mental health of autistic adolescents",
-      "authors": [
-        "Rachel Casper-White",
-        "Netalie Shloim",
-        "Judith Hebron",
-        "Siobhan Hugh-Jones"
-      ],
-      "journal": "Advances in Autism",
-      "year": 2026,
-      "published_date": "2026-08-14",
-      "doi": "10.1108/aia-03-2026-0027",
-      "url": "https://doi.org/10.1108/aia-03-2026-0027",
-      "neurotype": [
-        "Autism"
-      ],
-      "domains": [
-        "Mental health",
-        "Quality of life",
-        "Service design"
-      ],
-      "tags": [
-        "access"
-      ],
-      "abstract": "Purpose This study explores the mental health experiences and therapeutic needs of autistic adolescents in the context of the COVID-19 pandemic, with particular attention to their perspectives on counselling and therapy. This research aims to address the limited representation of autistic adolescents’ voices in mental health research and to better understand how pandemic-related disruptions affected wellbeing. A further aim is to explore adolescents’ perceptions of therapeutic support and the potential relevance of nondirective therapeutic approaches. By foregrounding autistic adolescents’ experiences, the study seeks to inform the development of more responsive, neurodiversity-affirming mental health support and contribute to improving therapeutic provision for this population. Design/methodology/approach A sequential explanatory mixed-methods design was used. In phase one, an online survey was completed by 32 autistic adolescents aged 13–17. The survey explored mental health experiences, access to support and the perceived impact of COVID-19. Quantitative data were analysed using descriptive statistics and inferential analysis. In phase two, an online focus group with seven autis…"
     }
   ]
 }
