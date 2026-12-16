@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T02:22:35Z",
+  "generated_at": "2026-12-16T17:18:46Z",
   "source_summary": "Updated daily from Crossref using a journal watchlist plus person-focused filters, plus optional cross-domain keyword queries",
   "schema_version": "1.0",
   "papers": [
@@ -18,6 +18,129 @@
         "access"
       ],
       "framing": "Neurodiversity-informed"
+    },
+    {
+      "id": "10.1007/s10803-026-07642-4",
+      "title": "The Relationship Between Low Registration and Mood States in Autistic Adults Without Co-Occurring Intellectual Disabilities",
+      "authors": [
+        "Rinsaku Yoshikawa",
+        "Kurumi Fukuda",
+        "Atsuko Kotake",
+        "Maho Yugawa",
+        "Yujun Takahashi",
+        "Akiko Yamada",
+        "Sayaka Yoshimura"
+      ],
+      "journal": "Journal of Autism and Developmental Disorders",
+      "year": 2026,
+      "published_date": "2026-12-16",
+      "doi": "10.1007/s10803-026-07642-4",
+      "url": "https://doi.org/10.1007/s10803-026-07642-4",
+      "neurotype": [
+        "Autism"
+      ],
+      "framing": "Neurodiversity-informed"
+    },
+    {
+      "id": "10.1177/13623613261516331",
+      "title": "‘Co-Producing an Ethics Framework for Participatory Autism Research: Process, Principles and Implications’",
+      "authors": [
+        "Teresa Del Bianco",
+        "Rosemary Holt",
+        "Pierre Violland",
+        "Sarah Douglas",
+        "Nicolaas Puts",
+        "Roderik Plas",
+        "Jerneja Tercon",
+        "Eliza Eaton",
+        "Angela Middlecamp-Sommer",
+        "Declan Murphy",
+        "Simon Baron-Cohen",
+        "Emily J. H. Jones",
+        "Eva Loth",
+        "Mary Doherty"
+      ],
+      "journal": "Autism",
+      "year": 2026,
+      "published_date": "2026-12-16",
+      "doi": "10.1177/13623613261516331",
+      "url": "https://doi.org/10.1177/13623613261516331",
+      "neurotype": [
+        "Autism"
+      ],
+      "domains": [
+        "Quality of life"
+      ],
+      "tags": [
+        "access",
+        "participatory"
+      ],
+      "abstract": "Participatory approaches in autism research are gaining ground, with significant structural and epistemological change. However, ethical guidance still focuses on procedural compliance, often remaining separate from societal impacts that are prioritised by participatory research. This article reports on the co-production of an Autism Research Ethics Charter undertaken by a Working Group (WG) comprising autistic and non-autistic researchers and community members within the AIMS-2-TRIALS (Autism Innovative Medicine Studies-2-Trials) research consortium. Iterative discussions with WG members highlighted challenges arising from implicit frameworks and the need for relational accountability beside conventional top-down oversight. As a result, we articulated eight principles: Participation, Accountability, Respect, Transparency, Non-maleficence, Ethics, Research Freedom and Safeguard Inclusion (PATNERS). These principles address systemic barriers in autism research, such as the long-term consequences of outputs and the position of researchers and community members whose identities intersect. Overall, the PARTNERS Charter reframes ethical responsibility as shared and anticipatory, encompa…"
+    },
+    {
+      "id": "10.1177/25739581261512741",
+      "title": "<i>Corrigendum to:</i>\n                    “Guidelines for the Creation of Accessible Consent Materials and Procedures: Lessons from Research with Autistic People and People with Intellectual Disability”",
+      "journal": "Autism in Adulthood",
+      "year": 2026,
+      "published_date": "2026-12-16",
+      "doi": "10.1177/25739581261512741",
+      "url": "https://doi.org/10.1177/25739581261512741",
+      "neurotype": [
+        "Autism"
+      ],
+      "framing": "Neurodiversity-informed"
+    },
+    {
+      "id": "10.1007/s10882-026-10108-1",
+      "title": "Autistic Students in Irish Higher Education: Strengths, Challenges, Supports and Campus Environments",
+      "authors": [
+        "Sarah Hughes",
+        "Helena Lydon",
+        "Edith Walsh"
+      ],
+      "journal": "Journal of Developmental and Physical Disabilities",
+      "year": 2026,
+      "published_date": "2026-12-16",
+      "doi": "10.1007/s10882-026-10108-1",
+      "url": "https://doi.org/10.1007/s10882-026-10108-1",
+      "neurotype": [
+        "Autism"
+      ],
+      "domains": [
+        "Education"
+      ],
+      "framing": "Neurodiversity-informed"
+    },
+    {
+      "id": "10.1007/s10882-026-10104-5",
+      "title": "Creating Tuimani-The Development and Piloting of a Toilet Training Intervention for Children with Autism Spectrum Disorder in Western Kenya",
+      "authors": [
+        "Jasmine M Blake",
+        "Chelagat Saina",
+        "Eren Oyungu",
+        "Laurel Stewart",
+        "Anita Jerop",
+        "Emmanuel Wendwa",
+        "Rebecca McNally Keehn",
+        "Mandy Rispoli",
+        "Megan S McHenry"
+      ],
+      "journal": "Journal of Developmental and Physical Disabilities",
+      "year": 2026,
+      "published_date": "2026-12-16",
+      "doi": "10.1007/s10882-026-10104-5",
+      "url": "https://doi.org/10.1007/s10882-026-10104-5",
+      "neurotype": [
+        "Autism"
+      ],
+      "domains": [
+        "Service design"
+      ],
+      "tags": [
+        "access"
+      ],
+      "abstract": "Abstract Toilet training has long been identified as a challenge for children with autism and other developmental disorders. Lack of toilet training can be socially, emotionally, and economically impairing. While models exist for toilet training programs, none have been developed or adapted for children living in low-and-middle income countries. For these children, autism specific care is often unavailable or difficult to access due to transportation or costs, thus programs that are accessible and culturally grounded are imperative. The objective of this study is to understand toilet training practices and perspectives of children with autism in western Kenya to inform the development of a toilet training intervention based on this data suited for low resourced settings.",
+      "framing": "Mixed or transitional framing"
     },
     {
       "id": "10.1177/13623613261516330",
@@ -67,6 +190,28 @@
         "access"
       ],
       "abstract": "Background: Autistic adults are more likely to experience adverse mental health outcomes compared with the general population. Neighborhood deprivation, characterized by the concentration of low socioeconomic status in a given area, is associated with worse mental health. Neighborhood deprivation may limit access to specialized services like speech therapy, special education, and counseling, which are especially important for autistic adults. Methods: We used data collected between 2016 and 2025 from Simons Powering Autism Research for Knowledge, a large cross-sectional survey of autistic people based in the United States to (1) assess the distributions of neighborhood deprivation and mental health outcomes among autistic adults and (2) evaluate the association between neighborhood deprivation and mental health, focusing primarily on autistic adults with legal guardianship, with a supplementary analysis including those without legal guardianship. Results: In this sample of 4367 autistic adults with legal guardianship, 41.3% and 15.5% of participants demonstrated clinically significant levels of internalizing and externalizing symptoms, respectively. Higher neighborhood deprivation…",
+      "framing": "Neurodiversity-informed"
+    },
+    {
+      "id": "10.1080/20473869.2026.2768285",
+      "title": "Music education for non-speaking autistic children",
+      "authors": [
+        "Zimiao Zhang",
+        "David Cohen",
+        "Philippe Lalitte",
+        "Catherine Saint-Georges"
+      ],
+      "journal": "International Journal of Developmental Disabilities",
+      "year": 2026,
+      "published_date": "2026-12-15",
+      "doi": "10.1080/20473869.2026.2768285",
+      "url": "https://doi.org/10.1080/20473869.2026.2768285",
+      "neurotype": [
+        "Autism"
+      ],
+      "domains": [
+        "Education"
+      ],
       "framing": "Neurodiversity-informed"
     },
     {
@@ -663,6 +808,27 @@
       "abstract": "Strengths-based autism research has called for greater use of positive psychology approaches, including the Character Strengths (CS) framework, to understand individual differences. However, the use of standardised CS assessments remains limited. This study explored the feasibility of the Values in Action Youth (VIA-Y) survey for assessing CS in autistic youths using a multi-informant approach (self, parent/carer and professional reports). Cognitive interviews were conducted with 13 autistic youths (12–15 years), 15 parents/carers and 11 professionals supporting autistic youths (8–15 years) in the United Kingdom. Responses were coded for alignment with the intended item meaning and requested clarifications alongside conventional content analysis of contextual factors influencing strengths expression. Overall, participants found the VIA-Y accessible, as approximately 50% of items were completed without assistance by each participant group. For measurement revision, participants highlighted the need to reduce abstract language used to improve clarity, and the need for items to have greater context specificity, as individual differences in social, cognitive, sensory and mental health…"
     },
     {
+      "id": "10.1080/20473869.2026.2770850",
+      "title": "The impact of restructured picture book-based intervention on emotional competence in autistic children",
+      "authors": [
+        "Jiahe Li",
+        "Kelan Qiu",
+        "Xu Liu",
+        "Liao Xu",
+        "Yi Chen",
+        "Jing Zhao"
+      ],
+      "journal": "International Journal of Developmental Disabilities",
+      "year": 2026,
+      "published_date": "2026-12-06",
+      "doi": "10.1080/20473869.2026.2770850",
+      "url": "https://doi.org/10.1080/20473869.2026.2770850",
+      "neurotype": [
+        "Autism"
+      ],
+      "framing": "Neurodiversity-informed"
+    },
+    {
       "id": "10.1080/20473869.2026.2768286",
       "title": "Serum zonulin, occludin, and vitamin D levels in children with autism spectrum disorder: associations with clinical severity and repetitive behaviors",
       "authors": [
@@ -683,27 +849,6 @@
         "Healthcare"
       ],
       "framing": "Mixed or transitional framing"
-    },
-    {
-      "id": "10.1080/20473869.2026.2770850",
-      "title": "The impact of restructured picture book-based intervention on emotional competence in autistic children",
-      "authors": [
-        "Jiahe Li",
-        "Kelan Qiu",
-        "Xu Liu",
-        "Liao Xu",
-        "Yi Chen",
-        "Jing Zhao"
-      ],
-      "journal": "International Journal of Developmental Disabilities",
-      "year": 2026,
-      "published_date": "2026-12-06",
-      "doi": "10.1080/20473869.2026.2770850",
-      "url": "https://doi.org/10.1080/20473869.2026.2770850",
-      "neurotype": [
-        "Autism"
-      ],
-      "framing": "Neurodiversity-informed"
     },
     {
       "id": "10.1002/aur.70379",
@@ -3064,41 +3209,6 @@
       ]
     },
     {
-      "id": "10.1177/13623613261498478",
-      "title": "Everyday Sensory Experiences of Autistic University Students in Australia: An Experience Sampling Approach",
-      "authors": [
-        "Patrick Dwyer",
-        "Laura T. Broadbent",
-        "Max Bower",
-        "Sarah Curtis",
-        "Caden Hariz",
-        "Keira Plozza",
-        "Elizabeth Briese",
-        "Katy Unwin"
-      ],
-      "journal": "Autism",
-      "year": 2026,
-      "published_date": "2026-11-16",
-      "doi": "10.1177/13623613261498478",
-      "url": "https://doi.org/10.1177/13623613261498478",
-      "neurotype": [
-        "Autism"
-      ],
-      "domains": [
-        "Education",
-        "Mental health",
-        "Sensory environment",
-        "Service design"
-      ],
-      "tags": [
-        "access",
-        "lived experience",
-        "sensory"
-      ],
-      "abstract": "Sensory differences and discomfort are significant on-campus barriers for many autistic postsecondary students, but we know relatively little about what makes sensory environments accessible or inaccessible for autistic students. In this study, 19 autistic university students in Australia answered experience sampling questions thrice daily for 2 weeks. Quantitative sensory comfort ratings were significantly poorer when participants reported states of greater anxiety, irritability, emotional reactivity and exhaustion. Participants also reported more quantitative sensory discomfort when open-ended answers described feeling tired/exhausted, anxious or stressed/overwhelmed, rather than feeling relaxed/good. Our study cannot resolve the causality of these relationships. Notably, however, between-person trait differences in anxiety, irritability and exhaustion were not statistically related to sensory comfort. Qualitative-quantitative triangulation suggested that participants experienced less sensory comfort: in open-access spaces (notably, on campus, travelling and shopping) compared to closed-access spaces (notably, at home); to high-intensity (e.g., loud) than low-intensity (e.g., qui…",
-      "framing": "Neurodiversity-informed"
-    },
-    {
       "id": "10.1177/13623613261500528",
       "title": "Data Sharing in Autism Research: Case Studies From the United States and the United Kingdom and Recommendations for Practice",
       "authors": [
@@ -3141,6 +3251,41 @@
         "participatory"
       ],
       "abstract": "Data sharing has become common in Autism research. In the context of a history of eugenics, additional risks are present, including re-identification, misinterpretation and deficit-framing of Autism. We, a group of community members and researchers, aimed to (a) describe our ‘opt-in’ data-sharing approach in two Community-Based Participatory Research studies based in the United States (AASPIRE Outcomes Project) and the United Kingdom (Autism from Menstruation to Menopause; AM2M), (b) report on how many people opted to data share and (c) co-develop recommendations for ethical data sharing in Autism research. In the AASPIRE Outcomes Project, 680 of 870 (78.2%) participants opted to share quantitative survey data, with no differences by demographic, disability, or health characteristics. In AM2M, 36 of 100 (36.0%) participants opted to share longitudinal qualitative data, with significant variation when controlling for family-wise error rate by menopause status ( p = .007). We provide recommendations for ethical data sharing in Autism research, directed at governments, policy makers, research funders, data repositories, ethics boards and researchers. We favour approaches that centre a…"
+    },
+    {
+      "id": "10.1177/13623613261498478",
+      "title": "Everyday Sensory Experiences of Autistic University Students in Australia: An Experience Sampling Approach",
+      "authors": [
+        "Patrick Dwyer",
+        "Laura T. Broadbent",
+        "Max Bower",
+        "Sarah Curtis",
+        "Caden Hariz",
+        "Keira Plozza",
+        "Elizabeth Briese",
+        "Katy Unwin"
+      ],
+      "journal": "Autism",
+      "year": 2026,
+      "published_date": "2026-11-16",
+      "doi": "10.1177/13623613261498478",
+      "url": "https://doi.org/10.1177/13623613261498478",
+      "neurotype": [
+        "Autism"
+      ],
+      "domains": [
+        "Education",
+        "Mental health",
+        "Sensory environment",
+        "Service design"
+      ],
+      "tags": [
+        "access",
+        "lived experience",
+        "sensory"
+      ],
+      "abstract": "Sensory differences and discomfort are significant on-campus barriers for many autistic postsecondary students, but we know relatively little about what makes sensory environments accessible or inaccessible for autistic students. In this study, 19 autistic university students in Australia answered experience sampling questions thrice daily for 2 weeks. Quantitative sensory comfort ratings were significantly poorer when participants reported states of greater anxiety, irritability, emotional reactivity and exhaustion. Participants also reported more quantitative sensory discomfort when open-ended answers described feeling tired/exhausted, anxious or stressed/overwhelmed, rather than feeling relaxed/good. Our study cannot resolve the causality of these relationships. Notably, however, between-person trait differences in anxiety, irritability and exhaustion were not statistically related to sensory comfort. Qualitative-quantitative triangulation suggested that participants experienced less sensory comfort: in open-access spaces (notably, on campus, travelling and shopping) compared to closed-access spaces (notably, at home); to high-intensity (e.g., loud) than low-intensity (e.g., qui…",
+      "framing": "Neurodiversity-informed"
     },
     {
       "id": "10.1177/13623613261502235",
@@ -11317,6 +11462,24 @@
       "framing": "Neurodiversity-informed"
     },
     {
+      "id": "10.1080/20473869.2026.2718189",
+      "title": "Biallelic TCF20 variants with a co-occurring PRKN microdeletion in two siblings with autism spectrum disorder: a case report",
+      "authors": [
+        "Bilgihan Bikmazer",
+        "Oğuzhan Koyuncu",
+        "Elif Yilmaz Güleç"
+      ],
+      "journal": "International Journal of Developmental Disabilities",
+      "year": 2026,
+      "published_date": "2026-08-18",
+      "doi": "10.1080/20473869.2026.2718189",
+      "url": "https://doi.org/10.1080/20473869.2026.2718189",
+      "neurotype": [
+        "Autism"
+      ],
+      "framing": "Medical or diagnostic framing"
+    },
+    {
       "id": "10.1080/20473869.2026.2718177",
       "title": "Digital technology empowerment for preschool teachers in inclusive kindergartens: effects on teacher attitudes and social skills development in children with autism",
       "authors": [
@@ -11336,24 +11499,6 @@
         "Education"
       ],
       "framing": "Person-first language used"
-    },
-    {
-      "id": "10.1080/20473869.2026.2718189",
-      "title": "Biallelic TCF20 variants with a co-occurring PRKN microdeletion in two siblings with autism spectrum disorder: a case report",
-      "authors": [
-        "Bilgihan Bikmazer",
-        "Oğuzhan Koyuncu",
-        "Elif Yilmaz Güleç"
-      ],
-      "journal": "International Journal of Developmental Disabilities",
-      "year": 2026,
-      "published_date": "2026-08-18",
-      "doi": "10.1080/20473869.2026.2718189",
-      "url": "https://doi.org/10.1080/20473869.2026.2718189",
-      "neurotype": [
-        "Autism"
-      ],
-      "framing": "Medical or diagnostic framing"
     }
   ]
 }
