@@ -1,8 +1,128 @@
 {
-  "generated_at": "2026-12-17T13:12:22Z",
+  "generated_at": "2026-12-18T12:51:09Z",
   "source_summary": "Updated daily from Crossref using a journal watchlist plus person-focused filters, plus optional cross-domain keyword queries",
   "schema_version": "1.0",
   "papers": [
+    {
+      "id": "10.1177/10870547261489132",
+      "title": "Integrating Behavioral Sleep Medicine with Behavioral Parent Training for Preschool ADHD: Stakeholder Insights for an Early Childhood Intervention",
+      "authors": [
+        "Jessica R. Lunsford-Avery",
+        "Matthew J. Gibson",
+        "Brian Eichner",
+        "John T. Mitchell",
+        "Naomi O. Davis"
+      ],
+      "journal": "Journal of Attention Disorders",
+      "year": 2027,
+      "published_date": "2027-01-01",
+      "doi": "10.1177/10870547261489132",
+      "url": "https://doi.org/10.1177/10870547261489132",
+      "neurotype": [
+        "ADHD"
+      ],
+      "tags": [
+        "lived experience"
+      ],
+      "abstract": "Objectives: Behavioral Parenting Training (BPT), the gold-standard treatment for preschool attention-deficit/hyperactivity disorder (ADHD), does not consistently improve core symptoms of inattention and hyperactivity/impulsivity. Pairing BPT with complementary preventative therapies targeting biological mechanisms, such as sleep dysregulation, may improve treatment outcomes. This qualitative study with key stakeholders aims to inform the development of parent-based interventions that incorporate behavioral sleep medicine (BSM) strategies to improve ADHD-related outcomes in preschoolers. Method: Three stakeholder groups participated in two rounds of semi-structured focus group sessions: parents/caregivers of preschoolers with elevated ADHD symptoms ( n = 8), pediatricians ( n = 9), and pediatric behavioral health providers ( n = 6). Each session included a review of a potential integrated BPT-BSM treatment. Participants provided iterative feedback on its helpfulness, appeal, and accessibility and recommended changes. Group session transcripts were coded and thematically analyzed using inductive and deductive approaches. Results: Dominant themes across stakeholders concerned treatmen…"
+    },
+    {
+      "id": "10.1177/10870547261478017",
+      "title": "The Impact of Multilingualism and Immigration Background on Attention Difficulties and ADHD Diagnoses: Findings From a Large Cohort Study in Norway",
+      "authors": [
+        "Franziska Köder",
+        "Curtis Sharma",
+        "Cecilie Rummelhoff",
+        "Maria Garraffa",
+        "Merete Glenne Øie"
+      ],
+      "journal": "Journal of Attention Disorders",
+      "year": 2027,
+      "published_date": "2027-01-01",
+      "doi": "10.1177/10870547261478017",
+      "url": "https://doi.org/10.1177/10870547261478017",
+      "neurotype": [
+        "ADHD"
+      ],
+      "domains": [
+        "Communication",
+        "Education",
+        "Healthcare"
+      ],
+      "tags": [
+        "communication"
+      ],
+      "abstract": "Objective: This study aims to investigate the relationship between children’s multilingualism, immigration background, and their attention difficulties, as well as the prevalence of ADHD diagnoses. Methods: Questionnaire data on 70,102 children from the Norwegian Mother, Father and Child Cohort Study (MoBa), including parental ratings of attention difficulties (Child Behavior Checklist, Parent/Teacher Rating Scale for Disruptive Behavior Disorders) and multilingual language use, was linked with registry data from the Norwegian Patient Registry concerning ADHD diagnoses. Results: Our findings indicate that multilingual children exhibited higher ratings of attention difficulties compared to their monolingual peers. However, the prevalence of ADHD diagnoses did not show significant differences based on multilingualism or parental language background. Nevertheless, there are indications that children with mothers from North Africa, the Middle East, Southeast Asia, East Asia, and Oceania may be at risk of being underdiagnosed for ADHD in Norway. In addition, girls whose mothers spoke a native language other than Norwegian were diagnosed with ADHD significantly later than girls with nati…"
+    },
+    {
+      "id": "10.1177/10870547261483443",
+      "title": "Barriers Associated With the Implementation of Homework in Behavioral Parent Training Among Parents With ADHD Symptoms",
+      "authors": [
+        "Lauren M. Friedman",
+        "Gabrielle Fabrikant-Abzug",
+        "Lindsay C. Chromik"
+      ],
+      "journal": "Journal of Attention Disorders",
+      "year": 2027,
+      "published_date": "2027-01-01",
+      "doi": "10.1177/10870547261483443",
+      "url": "https://doi.org/10.1177/10870547261483443",
+      "neurotype": [
+        "ADHD"
+      ],
+      "domains": [
+        "Communication",
+        "Service design"
+      ],
+      "tags": [
+        "access",
+        "communication",
+        "lived experience",
+        "service improvement"
+      ],
+      "abstract": "Purpose: Behavioral Parent Training (BPT) is a front-line intervention for childhood ADHD, yet its effectiveness is reduced in families where parents also experience ADHD. Prior research suggests this attenuation stems from reduced BPT skill use among parents with ADHD symptoms. Beyond simply recognizing its occurrence, identifying the factors that contribute to poor skill use is essential for enhancing BPT effectiveness among parents with ADHD symptoms. The current study is the first, to our knowledge, to qualitatively examine barriers to BPT skill use in multiplex ADHD families. Methods: Parents with ADHD symptoms who recently completed a BPT program ( n = 16) and BPT clinicians ( n = 4) participated in focus groups or interviews. Qualitative data were analyzed to identify common and impairing barriers to consistent skill implementation at home. Results: Four primary themes emerged: (a) executive functioning and ADHD symptoms; (b) intervention fit (e.g., fast pace, poor skill understanding); (c) emotion regulation and motivation; and (d) child and family factors (e.g., multiple children, family communication). Conclusions: Findings highlight the unique cognitive, emotional, and c…"
+    },
+    {
+      "id": "10.1177/10870547261483451",
+      "title": "What Matters to Caregivers of Youth With ADHD: Defining the Minimum Clinically Important Difference for Sleep Treatment",
+      "authors": [
+        "Alison E. Pritchard",
+        "Rebecca Warwick",
+        "Allison E. Gornik"
+      ],
+      "journal": "Journal of Attention Disorders",
+      "year": 2027,
+      "published_date": "2027-01-01",
+      "doi": "10.1177/10870547261483451",
+      "url": "https://doi.org/10.1177/10870547261483451",
+      "neurotype": [
+        "ADHD"
+      ],
+      "abstract": "Objective: Sleep problems are common among youth with ADHD, and they worsen symptoms as well as day-to-day functioning. As a result, they are of significant concern to caregivers, who are often the ones making treatment decisions. The goal of this study is to understand what caregivers of youth with ADHD and sleep problems want out of treatment. Methods: One hundred caregivers of clinically-referred youth ages 5 to 18 with a diagnosis of ADHD and reported sleep difficulties completed a 29-item survey covering three domains: (a) the severity of their child’s ADHD and sleep symptoms; (b) the importance of improvement in specific ADHD and sleep symptoms; and (c) the degree of improvement in ADHD and sleep symptoms that would be necessary in order for them to feel that treatment was meaningful (i.e., the Minimum Clinically Important Difference or MCID). Results: Overall, improvement in ADHD symptoms, day-to-day functioning, and sleep symptoms were all reported to be at least somewhat important by the majority of caregivers, though they viewed improvements in ADHD symptoms and functioning as more important than sleep symptoms. Among sleep symptoms, longer duration of sleep and maintaini…"
+    },
+    {
+      "id": "10.1177/13623613261513521",
+      "title": "Developmental Predictors of Socialization in Autism: Implications of ADHD Traits and Executive Functioning",
+      "authors": [
+        "Fiona Journal",
+        "Michel Godel",
+        "Nada Kojovic",
+        "Kenza Latrèche",
+        "Maude Schneider",
+        "Marie Schaer"
+      ],
+      "journal": "Autism",
+      "year": 2026,
+      "published_date": "2026-12-17",
+      "doi": "10.1177/13623613261513521",
+      "url": "https://doi.org/10.1177/13623613261513521",
+      "neurotype": [
+        "ADHD",
+        "Autism"
+      ],
+      "abstract": "Socialization is a core developmental domain in autism. Attention-deficit/hyperactivity disorder (ADHD), which frequently co-occurs with autism, is also associated with social challenges through distinct mechanisms. A key developmental question is whether early social skills in autism predict later socialization similarly for children who will later show ADHD traits and how later emerging attentional and executive differences contribute to these pathways. This longitudinal study followed 108 children in Switzerland (48 autism spectrum disorder [ASD], 31 ASD + ADHD, 29 typically developing) from a visit in early childhood ( M = 3.6 years) to a visit in middle childhood ( M = 7.7 years). Early predictors included global socialization (Vineland), specific socio-communicative skills (ESCS) and restricted and repetitive behaviors (EC2R). Late outcomes included adaptive socialization, with explanatory analyses considering executive functioning (BRIEF) and ADHD traits (ACE). Results showed that autistic children with and without ADHD were indistinguishable on early socio-communicative skills, yet early adaptive socialization and specific ESCS domains predicted later socialization. Mediati…",
+      "framing": "Mixed or transitional framing"
+    },
     {
       "id": "10.1108/aia-12-2026-0206",
       "title": "Erratum: Breaking down barriers to parental support and strengthening family relationships for imprisoned fathers of autistic children",
@@ -6693,6 +6813,25 @@
       ]
     },
     {
+      "id": "10.1007/s10803-026-07557-0",
+      "title": "Autistic Masking and Mental Health Outcomes in Autistic Women: A Systematic Review (2015–2025)",
+      "authors": [
+        "E. Cuni",
+        "M. Cantero-García"
+      ],
+      "journal": "Journal of Autism and Developmental Disorders",
+      "year": 2026,
+      "published_date": "2026-10-16",
+      "doi": "10.1007/s10803-026-07557-0",
+      "url": "https://doi.org/10.1007/s10803-026-07557-0",
+      "neurotype": [
+        "Autism"
+      ],
+      "domains": [
+        "Mental health"
+      ]
+    },
+    {
       "id": "10.1007/s10803-026-07580-1",
       "title": "Cyber Dependent Crime May Be Predicted by Autism Diagnosis but Not Autistic Traits",
       "authors": [
@@ -6711,25 +6850,6 @@
         "disclosure"
       ],
       "abstract": "Abstract Purpose Previous research has produced mixed findings on the question of whether autism or the degree of autistic traits influence the prevalence of cybercrime. Our objective was to resolve some of these inconsistencies by investigating the relationships between autism diagnosis, autistic traits, advanced computer skills and different types of cybercrime in adults. Methods Autistic ( N = 138) and non-autistic ( N = 206) adults completed (a) the 50-item Autism Spectrum Quotient to assess degree of autistic traits, (b) the Cyber-Dependent Crime Questionnaire and the Cyber Crime Index to measure the prevalence of cyber-dependent and cyber-enabled crime, and (c) the LiES and the BIDR-16 to permit control for any tendency of participants to lie and provide socially desirable responses. Participants who endorsed any engagement in cybercrime also described the activity to ensure that any disclosure of cybercrime was in fact criminal activity. Results Autism diagnosis, but not autistic traits, was a significant predictor of cyber-dependent crime. However, this relationship was not mediated by advanced digital skills or theory of mind. Furthermore, neither autism diagnosis nor auti…"
-    },
-    {
-      "id": "10.1007/s10803-026-07557-0",
-      "title": "Autistic Masking and Mental Health Outcomes in Autistic Women: A Systematic Review (2015–2025)",
-      "authors": [
-        "E. Cuni",
-        "M. Cantero-García"
-      ],
-      "journal": "Journal of Autism and Developmental Disorders",
-      "year": 2026,
-      "published_date": "2026-10-16",
-      "doi": "10.1007/s10803-026-07557-0",
-      "url": "https://doi.org/10.1007/s10803-026-07557-0",
-      "neurotype": [
-        "Autism"
-      ],
-      "domains": [
-        "Mental health"
-      ]
     },
     {
       "id": "10.1007/s10803-026-07581-0",
@@ -8128,31 +8248,6 @@
       ]
     },
     {
-      "id": "10.1177/13623613261476379",
-      "title": "The Impact of “Harmful Behaviours” on Parents of Autistic Children",
-      "authors": [
-        "Melanie Heyworth",
-        "Diana Weiting Tan",
-        "Elizabeth Pellicano"
-      ],
-      "journal": "Autism",
-      "year": 2026,
-      "published_date": "2026-10-01",
-      "doi": "10.1177/13623613261476379",
-      "url": "https://doi.org/10.1177/13623613261476379",
-      "neurotype": [
-        "Autism"
-      ],
-      "domains": [
-        "Mental health"
-      ],
-      "tags": [
-        "lived experience"
-      ],
-      "abstract": "In existing literature, an Autistic child’s “externalising behaviour” (e.g., aggression, defiance) is often associated with poor parental mental health outcomes. Yet few studies have considered the extent and nature of the impact of a child’s harmful behaviours (physical harm to self, others, and property) on parents qualitatively. Here, we examined how Autistic and non-autistic parents conceptualise their Autistic children’s harmful behaviours, and the impact of such behaviours on parents. We analysed 39 Autistic and non-autistic parent interviews using reflexive thematic analysis, from which we identified four themes. Theme 1 encompassed parents’ experiences of their children’s harmful behaviours. Theme 2 captured parents’ explanations for their children’s harmful behaviours, which they understood as indicating intense distress. In Theme 3, parents reflected on their responses to periods of crisis, during which they prioritised safety but acknowledged a systemic lack of support hindered their efforts. Finally, Theme 4 describes the detrimental impacts on parent mental health, including feelings of helplessness, grief, guilt, and fear for the future. We show that it is imperative…",
-      "framing": "Neurodiversity-informed"
-    },
-    {
       "id": "10.1002/aur.70350",
       "title": "Predictors of Change in Severity of Self‐Injurious Behaviors in Preschool‐Aged Autistic Children",
       "authors": [
@@ -8559,29 +8654,6 @@
         "communication"
       ],
       "framing": "Mixed or transitional framing"
-    },
-    {
-      "id": "10.1177/10870547261489132",
-      "title": "Integrating Behavioral Sleep Medicine with Behavioral Parent Training for Preschool ADHD: Stakeholder Insights for an Early Childhood Intervention",
-      "authors": [
-        "Jessica R. Lunsford-Avery",
-        "Matthew J. Gibson",
-        "Brian Eichner",
-        "John T. Mitchell",
-        "Naomi O. Davis"
-      ],
-      "journal": "Journal of Attention Disorders",
-      "year": 2026,
-      "published_date": "2026-09-28",
-      "doi": "10.1177/10870547261489132",
-      "url": "https://doi.org/10.1177/10870547261489132",
-      "neurotype": [
-        "ADHD"
-      ],
-      "tags": [
-        "lived experience"
-      ],
-      "abstract": "Objectives: Behavioral Parenting Training (BPT), the gold-standard treatment for preschool attention-deficit/hyperactivity disorder (ADHD), does not consistently improve core symptoms of inattention and hyperactivity/impulsivity. Pairing BPT with complementary preventative therapies targeting biological mechanisms, such as sleep dysregulation, may improve treatment outcomes. This qualitative study with key stakeholders aims to inform the development of parent-based interventions that incorporate behavioral sleep medicine (BSM) strategies to improve ADHD-related outcomes in preschoolers. Method: Three stakeholder groups participated in two rounds of semi-structured focus group sessions: parents/caregivers of preschoolers with elevated ADHD symptoms ( n = 8), pediatricians ( n = 9), and pediatric behavioral health providers ( n = 6). Each session included a review of a potential integrated BPT-BSM treatment. Participants provided iterative feedback on its helpfulness, appeal, and accessibility and recommended changes. Group session transcripts were coded and thematically analyzed using inductive and deductive approaches. Results: Dominant themes across stakeholders concerned treatmen…"
     },
     {
       "id": "10.1007/s10803-026-07545-4",
@@ -9583,25 +9655,6 @@
       "framing": "Neurodiversity-informed"
     },
     {
-      "id": "10.1108/aia-01-2026-0006",
-      "title": "Diagnostic stability of autism spectrum disorder across the lifespan: systematic review and meta-analysis",
-      "authors": [
-        "Ola Khalid Alsalmi",
-        "Ruth D. Taylor",
-        "Steven Jones"
-      ],
-      "journal": "Advances in Autism",
-      "year": 2026,
-      "published_date": "2026-09-14",
-      "doi": "10.1108/aia-01-2026-0006",
-      "url": "https://doi.org/10.1108/aia-01-2026-0006",
-      "neurotype": [
-        "Autism"
-      ],
-      "abstract": "Purpose Autism spectrum disorder (ASD) is a neurodevelopmental disorder with highly variable presentation, developmental trajectories and outcomes. While traditionally considered a lifelong condition, recent evidence suggests that the diagnostic status may evolve over time in certain individuals. The aim of this systematic review with meta-analysis is to investigate long-term stability of ASD diagnosis at different developmental periods, considering the impact of diagnostic instruments, duration of follow-up and characteristics of individuals. Design/methodology/approach A systematic search following PRISMA 2020 guidelines using MEDLINE, PsycINFO and CINAHL. Studies included were longitudinal in design, published from 2014, with a follow-up period of 24 months or longer and had defined diagnostic criteria applied at both baseline and follow-up. Nine eligible studies (n = 4,436) were identified, and the pooled estimates of diagnostic stability were derived from the fixed- and random-effects models. Subgroup analyses assessed differences by follow-up, approach to diagnosis and age at diagnosis to age at follow-up. Findings Diagnostic stability estimates varied widely, with a pooled p…",
-      "framing": "Medical or diagnostic framing"
-    },
-    {
       "id": "10.1108/aia-06-2026-0082",
       "title": "Co-existing autism and personality disorder needs in adult inpatient services: prevalence and demographic profiling",
       "authors": [
@@ -9628,6 +9681,25 @@
         "access"
       ],
       "abstract": "Purpose Evidence suggests a complex relationship between autism and personality disorder, including overlap and co-occurrence of symptomology and aetiology. Yet, missed and misdiagnosis remain key challenges, particularly within secure care. This study aims to profile those with and without co-existing autism and personality disorder diagnoses, for the purpose of identifying potential disparities in care and ensuring access to holistic care pathways and better outcomes. Design/methodology/approach A retrospective file review of data was conducted to ascertain the prevalence of autism and personality disorder diagnoses, independently and concurrently, in 226 service users admitted to inpatient mental health services. Findings Overall, 9.7% of participants were autistic with a co-occurring personality disorder diagnosis. Participants more commonly had a personality disorder diagnosis without autism (29.2%), autism without a personality disorder diagnosis (16.4%), or neither diagnosis (44.7%). Gender was predictive of diagnostic group, with females more commonly having a personality disorder diagnosis (65.2% vs 20.1%) or co-existing diagnoses (15.2% vs 7.8%). Males were more commonly…"
+    },
+    {
+      "id": "10.1108/aia-01-2026-0006",
+      "title": "Diagnostic stability of autism spectrum disorder across the lifespan: systematic review and meta-analysis",
+      "authors": [
+        "Ola Khalid Alsalmi",
+        "Ruth D. Taylor",
+        "Steven Jones"
+      ],
+      "journal": "Advances in Autism",
+      "year": 2026,
+      "published_date": "2026-09-14",
+      "doi": "10.1108/aia-01-2026-0006",
+      "url": "https://doi.org/10.1108/aia-01-2026-0006",
+      "neurotype": [
+        "Autism"
+      ],
+      "abstract": "Purpose Autism spectrum disorder (ASD) is a neurodevelopmental disorder with highly variable presentation, developmental trajectories and outcomes. While traditionally considered a lifelong condition, recent evidence suggests that the diagnostic status may evolve over time in certain individuals. The aim of this systematic review with meta-analysis is to investigate long-term stability of ASD diagnosis at different developmental periods, considering the impact of diagnostic instruments, duration of follow-up and characteristics of individuals. Design/methodology/approach A systematic search following PRISMA 2020 guidelines using MEDLINE, PsycINFO and CINAHL. Studies included were longitudinal in design, published from 2014, with a follow-up period of 24 months or longer and had defined diagnostic criteria applied at both baseline and follow-up. Nine eligible studies (n = 4,436) were identified, and the pooled estimates of diagnostic stability were derived from the fixed- and random-effects models. Subgroup analyses assessed differences by follow-up, approach to diagnosis and age at diagnosis to age at follow-up. Findings Diagnostic stability estimates varied widely, with a pooled p…",
+      "framing": "Medical or diagnostic framing"
     },
     {
       "id": "10.1007/s10803-026-07489-9",
@@ -10465,62 +10537,6 @@
       "abstract": "Purpose This study aims to explore how autistic masking may be identifiable within routinely generated professional assessment narratives. While research on camouflaging has relied largely on interviews and retrospective self-report, educational and clinical assessments generate extensive narrative documentation describing pupils’ functioning across contexts. The paper advances the argument that practitioner-generated assessment narratives constitute an under-recognised form of naturally occurring qualitative data capable of illuminating masking-related processes in real-world developmental contexts. Design/methodology/approach This study adopts a conceptual and practice-informed methodological perspective drawing on three sources: existing research on autistic masking, qualitative traditions concerned with naturally occurring documentary data and practitioner-informed insights from applied educational assessment contexts. Three adapted and anonymised excerpts from routine assessment documentation are presented solely to illustrate how the proposed framework may operate in practice. The examples were reviewed with a second practitioner to consider plausible alternative interpretati…"
     },
     {
-      "id": "10.1177/10870547261478017",
-      "title": "The Impact of Multilingualism and Immigration Background on Attention Difficulties and ADHD Diagnoses: Findings From a Large Cohort Study in Norway",
-      "authors": [
-        "Franziska Köder",
-        "Curtis Sharma",
-        "Cecilie Rummelhoff",
-        "Maria Garraffa",
-        "Merete Glenne Øie"
-      ],
-      "journal": "Journal of Attention Disorders",
-      "year": 2026,
-      "published_date": "2026-09-01",
-      "doi": "10.1177/10870547261478017",
-      "url": "https://doi.org/10.1177/10870547261478017",
-      "neurotype": [
-        "ADHD"
-      ],
-      "domains": [
-        "Communication",
-        "Education",
-        "Healthcare"
-      ],
-      "tags": [
-        "communication"
-      ],
-      "abstract": "Objective: This study aims to investigate the relationship between children’s multilingualism, immigration background, and their attention difficulties, as well as the prevalence of ADHD diagnoses. Methods: Questionnaire data on 70,102 children from the Norwegian Mother, Father and Child Cohort Study (MoBa), including parental ratings of attention difficulties (Child Behavior Checklist, Parent/Teacher Rating Scale for Disruptive Behavior Disorders) and multilingual language use, was linked with registry data from the Norwegian Patient Registry concerning ADHD diagnoses. Results: Our findings indicate that multilingual children exhibited higher ratings of attention difficulties compared to their monolingual peers. However, the prevalence of ADHD diagnoses did not show significant differences based on multilingualism or parental language background. Nevertheless, there are indications that children with mothers from North Africa, the Middle East, Southeast Asia, East Asia, and Oceania may be at risk of being underdiagnosed for ADHD in Norway. In addition, girls whose mothers spoke a native language other than Norwegian were diagnosed with ADHD significantly later than girls with nati…"
-    },
-    {
-      "id": "10.1177/10870547261483443",
-      "title": "Barriers Associated With the Implementation of Homework in Behavioral Parent Training Among Parents With ADHD Symptoms",
-      "authors": [
-        "Lauren M. Friedman",
-        "Gabrielle Fabrikant-Abzug",
-        "Lindsay C. Chromik"
-      ],
-      "journal": "Journal of Attention Disorders",
-      "year": 2026,
-      "published_date": "2026-08-31",
-      "doi": "10.1177/10870547261483443",
-      "url": "https://doi.org/10.1177/10870547261483443",
-      "neurotype": [
-        "ADHD"
-      ],
-      "domains": [
-        "Communication",
-        "Service design"
-      ],
-      "tags": [
-        "access",
-        "communication",
-        "lived experience",
-        "service improvement"
-      ],
-      "abstract": "Purpose: Behavioral Parent Training (BPT) is a front-line intervention for childhood ADHD, yet its effectiveness is reduced in families where parents also experience ADHD. Prior research suggests this attenuation stems from reduced BPT skill use among parents with ADHD symptoms. Beyond simply recognizing its occurrence, identifying the factors that contribute to poor skill use is essential for enhancing BPT effectiveness among parents with ADHD symptoms. The current study is the first, to our knowledge, to qualitatively examine barriers to BPT skill use in multiplex ADHD families. Methods: Parents with ADHD symptoms who recently completed a BPT program ( n = 16) and BPT clinicians ( n = 4) participated in focus groups or interviews. Qualitative data were analyzed to identify common and impairing barriers to consistent skill implementation at home. Results: Four primary themes emerged: (a) executive functioning and ADHD symptoms; (b) intervention fit (e.g., fast pace, poor skill understanding); (c) emotion regulation and motivation; and (d) child and family factors (e.g., multiple children, family communication). Conclusions: Findings highlight the unique cognitive, emotional, and c…"
-    },
-    {
       "id": "10.1007/s10803-026-07507-w",
       "title": "Developing an Inventory of Workplace Stress Coping Strategies Among Autistic Adults: A Grounded Delphi Study",
       "authors": [
@@ -10704,24 +10720,6 @@
       "neurotype": [
         "Autism"
       ]
-    },
-    {
-      "id": "10.1177/10870547261483451",
-      "title": "What Matters to Caregivers of Youth With ADHD: Defining the Minimum Clinically Important Difference for Sleep Treatment",
-      "authors": [
-        "Alison E. Pritchard",
-        "Rebecca Warwick",
-        "Allison E. Gornik"
-      ],
-      "journal": "Journal of Attention Disorders",
-      "year": 2026,
-      "published_date": "2026-08-28",
-      "doi": "10.1177/10870547261483451",
-      "url": "https://doi.org/10.1177/10870547261483451",
-      "neurotype": [
-        "ADHD"
-      ],
-      "abstract": "Objective: Sleep problems are common among youth with ADHD, and they worsen symptoms as well as day-to-day functioning. As a result, they are of significant concern to caregivers, who are often the ones making treatment decisions. The goal of this study is to understand what caregivers of youth with ADHD and sleep problems want out of treatment. Methods: One hundred caregivers of clinically-referred youth ages 5 to 18 with a diagnosis of ADHD and reported sleep difficulties completed a 29-item survey covering three domains: (a) the severity of their child’s ADHD and sleep symptoms; (b) the importance of improvement in specific ADHD and sleep symptoms; and (c) the degree of improvement in ADHD and sleep symptoms that would be necessary in order for them to feel that treatment was meaningful (i.e., the Minimum Clinically Important Difference or MCID). Results: Overall, improvement in ADHD symptoms, day-to-day functioning, and sleep symptoms were all reported to be at least somewhat important by the majority of caregivers, though they viewed improvements in ADHD symptoms and functioning as more important than sleep symptoms. Among sleep symptoms, longer duration of sleep and maintaini…"
     },
     {
       "id": "10.1007/s10803-026-07454-6",
@@ -11360,106 +11358,6 @@
         "service improvement"
       ],
       "abstract": "Objectives: It remains unclear how much parents with ADHD benefit from standard parenting interventions such as behavioral parent training (BPT). Our objective was to systematically review the literature on BPT aimed at adults with ADHD. As few studies with this focus were identified, we exploratively broadened our scope to quantitatively combine and qualitatively analyze studies of behavioral parenting interventions reporting parental ADHD characteristics. Method: A systematic review was conducted of studies evaluating BPT for (targeting) parents with ADHD. The broader literature was explored through meta-regressions and qualitative content analysis. Results: In the systematic review, five studies focusing on parents with ADHD were identified, including two randomized controlled trials. These studies used different strategies to facilitate parents’ BPT implementation: treating the parents’ ADHD or adapting the BPT itself for adults with ADHD. The number of studies was too small to meta-analyze but narratively suggested that BPT delivered with consideration of parental ADHD functioning and needs can be associated with, for example, increased positive parenting skills. None of our m…"
-    },
-    {
-      "id": "10.1007/s40489-026-00589-3",
-      "title": "Parental Stress and Quality of Life in Families of Children with Autism Spectrum Disorder and Intellectual Disability: A Systematic Review and Meta-Analysis",
-      "authors": [
-        "Oğulcan Çiray",
-        "Eren Halaç",
-        "Ekin Sut"
-      ],
-      "journal": "Review Journal of Autism and Developmental Disorders",
-      "year": 2026,
-      "published_date": "2026-08-19",
-      "doi": "10.1007/s40489-026-00589-3",
-      "url": "https://doi.org/10.1007/s40489-026-00589-3",
-      "neurotype": [
-        "Autism"
-      ],
-      "domains": [
-        "Mental health",
-        "Quality of life"
-      ],
-      "framing": "Mixed or transitional framing"
-    },
-    {
-      "id": "10.1007/s40489-026-00586-6",
-      "title": "Teachers’ Perspectives on the Transition of Autistic Students to Secondary Education: a Systematic Literature Review",
-      "authors": [
-        "Marta Becerril",
-        "Patricia Pérez-Fuster",
-        "María Dolores Ordóñez De La Torre",
-        "Mechthild Richter"
-      ],
-      "journal": "Review Journal of Autism and Developmental Disorders",
-      "year": 2026,
-      "published_date": "2026-08-19",
-      "doi": "10.1007/s40489-026-00586-6",
-      "url": "https://doi.org/10.1007/s40489-026-00586-6",
-      "neurotype": [
-        "Autism"
-      ],
-      "domains": [
-        "Education"
-      ],
-      "tags": [
-        "access"
-      ],
-      "abstract": "Abstract In the context of inclusive education, it is essential to identify the educational conditions associated with a successful transition from primary to secondary education for autistic students. This systematic review, conducted following the PRISMA approach and a thematic synthesis method, aimed to analyze teachers' perceptions of strategies and practices that support this process. Ten articles published between 2006 and 2023, involving data from 323 teachers, were reviewed. Six key themes emerged: (1) transition planning process; (2) challenges and objectives; (3) facilitators and barriers to the transition process; (4) collaboration among stakeholders; (5) teaching and organizational practices; and (6) professional development and working conditions. The findings underline the value of using teachers' experiences as a meaningful contribution to shaping inclusive practices.",
-      "framing": "Neurodiversity-informed"
-    },
-    {
-      "id": "10.1007/s40489-026-00588-4",
-      "title": "Using Virtual Reality to Support Emotion and Sensory Regulation in Autism Spectrum Disorder: A Systematic Review",
-      "authors": [
-        "Amy Zarins",
-        "Evangelia Petropoulou",
-        "Nikos Gekas"
-      ],
-      "journal": "Review Journal of Autism and Developmental Disorders",
-      "year": 2026,
-      "published_date": "2026-08-19",
-      "doi": "10.1007/s40489-026-00588-4",
-      "url": "https://doi.org/10.1007/s40489-026-00588-4",
-      "neurotype": [
-        "Autism"
-      ],
-      "domains": [
-        "Communication",
-        "Employment",
-        "Mental health",
-        "Sensory environment"
-      ],
-      "tags": [
-        "sensory"
-      ],
-      "abstract": "Abstract Despite growing interest in virtual reality (VR) for autism, evidence on regulation as a primary therapeutic target remains limited. This systematic review (PROSPERO: CRD420251039552) synthesised evidence from 13 studies examining VR interventions targeting emotion and sensory regulation in autistic individuals. VR showed short-term benefits, particularly in reducing anxiety, emotional lability, and sensory hypersensitivity. Interventions incorporating structured repetition, ecological validity, personalisation, immersive exposure, and physiological biofeedback showed the most promising outcomes. Regulation gains were associated with broader improvements in classroom engagement, social interaction, and workplace confidence. VR shows particular promise for reducing dysregulation within safe, controllable environments while supporting transfer of regulatory skills to everyday contexts. Evidence remains limited by small samples, short follow-up periods, and underrepresentation of autistic adults and women and girls. Future research should prioritise co-designed, longitudinal studies with more diverse samples.",
-      "framing": "Neurodiversity-informed"
-    },
-    {
-      "id": "10.1108/aia-04-2026-0052",
-      "title": "“Nobody wanted to take the child”: Bavarian parents’ experiences of barriers and enabling conditions in the education of autistic children",
-      "authors": [
-        "Melika Ahmetovic"
-      ],
-      "journal": "Advances in Autism",
-      "year": 2026,
-      "published_date": "2026-08-19",
-      "doi": "10.1108/aia-04-2026-0052",
-      "url": "https://doi.org/10.1108/aia-04-2026-0052",
-      "neurotype": [
-        "Autism"
-      ],
-      "domains": [
-        "Education",
-        "Quality of life"
-      ],
-      "tags": [
-        "access"
-      ],
-      "abstract": "Purpose Despite formal inclusion mandates, autistic children in stratified educational systems continue to face systematic barriers to meaningful school participation. This study aims to examine how parents of autistic children in Bavaria, Germany, experience these barriers and what conditions, when present, make a difference. Design/methodology/approach Reflexive thematic analysis (Braun and Clarke, 2021) of 492 free-text survey responses from 529 Bavarian parents, integrating accounts collected at school entry and across the broader educational trajectory. Analysis was supported by MAXQDA Analytics Pro. Findings Six themes emerged: systematic school rejection and structural mismatch; educational outcomes as a lottery of the individual teacher; the school aide as institutional gatekeeper; compounding parental advocacy burden; the child behind the data; and enabling conditions alongside calls for systemic reform. Across all themes, a consistent pattern emerges: families do not merely experience institutional failure; they absorb it, compensating through sustained advocacy labour for what schools do not provide. Research limitations/implications Findings reflect parental perspective…",
-      "framing": "Neurodiversity-informed"
     }
   ]
 }
