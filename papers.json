@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T12:51:09Z",
+  "generated_at": "2026-12-19T12:14:32Z",
   "source_summary": "Updated daily from Crossref using a journal watchlist plus person-focused filters, plus optional cross-domain keyword queries",
   "schema_version": "1.0",
   "papers": [
@@ -99,6 +99,33 @@
         "ADHD"
       ],
       "abstract": "Objective: Sleep problems are common among youth with ADHD, and they worsen symptoms as well as day-to-day functioning. As a result, they are of significant concern to caregivers, who are often the ones making treatment decisions. The goal of this study is to understand what caregivers of youth with ADHD and sleep problems want out of treatment. Methods: One hundred caregivers of clinically-referred youth ages 5 to 18 with a diagnosis of ADHD and reported sleep difficulties completed a 29-item survey covering three domains: (a) the severity of their child’s ADHD and sleep symptoms; (b) the importance of improvement in specific ADHD and sleep symptoms; and (c) the degree of improvement in ADHD and sleep symptoms that would be necessary in order for them to feel that treatment was meaningful (i.e., the Minimum Clinically Important Difference or MCID). Results: Overall, improvement in ADHD symptoms, day-to-day functioning, and sleep symptoms were all reported to be at least somewhat important by the majority of caregivers, though they viewed improvements in ADHD symptoms and functioning as more important than sleep symptoms. Among sleep symptoms, longer duration of sleep and maintaini…"
+    },
+    {
+      "id": "10.1177/13623613261516241",
+      "title": "Depression and Anxiety Symptoms in Autistic and Non-Autistic Adults in Midlife and Old Age: A Systematic Review and Meta-Analysis",
+      "authors": [
+        "Bethan Hearne",
+        "Lucy Gray",
+        "Elizabeth Hall",
+        "Amy Severs",
+        "Samantha Stern",
+        "Joshua Stott",
+        "Amber John",
+        "Gavin R. Stewart"
+      ],
+      "journal": "Autism",
+      "year": 2026,
+      "published_date": "2026-12-18",
+      "doi": "10.1177/13623613261516241",
+      "url": "https://doi.org/10.1177/13623613261516241",
+      "neurotype": [
+        "Autism"
+      ],
+      "domains": [
+        "Mental health"
+      ],
+      "abstract": "Autistic people commonly report higher anxiety and depression symptoms than non-autistic peers. This is the first meta-analysis examining if anxiety and depression symptoms remain elevated compared with non-autistic peers in mid- and later life. PubMed (MEDLINE), Scopus, APA PsychINFO (Ovid) and CINAHL databases yielded 7,289 studies. 148 full texts were assessed with 18 studies included in the final dataset. Eligible studies were cross-sectional or cohort designs comparing autistic (Diagnosis and/or elevated autistic traits) and non-autistic groups on quantitative measures of anxiety and/or depression. Studies with a mean age of ⩾40 were included. Random-effects meta-analyses were conducted using Hedge’s g for 10 studies investigating anxiety and 12 investigating depression. Autistic adults reported significantly higher symptoms of anxiety ( k = 10) ( g = 1.19, 95% CI [0.95, 1.42], p &lt; .001, I 2 = 88%) and depression ( k = 12) ( g = 1.19, 95% CI [1.03, 1.42], p &lt; .001, I 2 = 80%) than non-autistic adults, suggesting autistic middle-aged and older adults experience significantly higher symptoms of anxiety and/or depression than non-autistic peers. Sensitivity analyses indicat…",
+      "framing": "Neurodiversity-informed"
     },
     {
       "id": "10.1177/13623613261513521",
@@ -928,27 +955,6 @@
       "abstract": "Strengths-based autism research has called for greater use of positive psychology approaches, including the Character Strengths (CS) framework, to understand individual differences. However, the use of standardised CS assessments remains limited. This study explored the feasibility of the Values in Action Youth (VIA-Y) survey for assessing CS in autistic youths using a multi-informant approach (self, parent/carer and professional reports). Cognitive interviews were conducted with 13 autistic youths (12–15 years), 15 parents/carers and 11 professionals supporting autistic youths (8–15 years) in the United Kingdom. Responses were coded for alignment with the intended item meaning and requested clarifications alongside conventional content analysis of contextual factors influencing strengths expression. Overall, participants found the VIA-Y accessible, as approximately 50% of items were completed without assistance by each participant group. For measurement revision, participants highlighted the need to reduce abstract language used to improve clarity, and the need for items to have greater context specificity, as individual differences in social, cognitive, sensory and mental health…"
     },
     {
-      "id": "10.1080/20473869.2026.2770850",
-      "title": "The impact of restructured picture book-based intervention on emotional competence in autistic children",
-      "authors": [
-        "Jiahe Li",
-        "Kelan Qiu",
-        "Xu Liu",
-        "Liao Xu",
-        "Yi Chen",
-        "Jing Zhao"
-      ],
-      "journal": "International Journal of Developmental Disabilities",
-      "year": 2026,
-      "published_date": "2026-12-06",
-      "doi": "10.1080/20473869.2026.2770850",
-      "url": "https://doi.org/10.1080/20473869.2026.2770850",
-      "neurotype": [
-        "Autism"
-      ],
-      "framing": "Neurodiversity-informed"
-    },
-    {
       "id": "10.1080/20473869.2026.2768286",
       "title": "Serum zonulin, occludin, and vitamin D levels in children with autism spectrum disorder: associations with clinical severity and repetitive behaviors",
       "authors": [
@@ -969,6 +975,27 @@
         "Healthcare"
       ],
       "framing": "Mixed or transitional framing"
+    },
+    {
+      "id": "10.1080/20473869.2026.2770850",
+      "title": "The impact of restructured picture book-based intervention on emotional competence in autistic children",
+      "authors": [
+        "Jiahe Li",
+        "Kelan Qiu",
+        "Xu Liu",
+        "Liao Xu",
+        "Yi Chen",
+        "Jing Zhao"
+      ],
+      "journal": "International Journal of Developmental Disabilities",
+      "year": 2026,
+      "published_date": "2026-12-06",
+      "doi": "10.1080/20473869.2026.2770850",
+      "url": "https://doi.org/10.1080/20473869.2026.2770850",
+      "neurotype": [
+        "Autism"
+      ],
+      "framing": "Neurodiversity-informed"
     },
     {
       "id": "10.1002/aur.70379",
@@ -1426,27 +1453,6 @@
       ],
       "abstract": "Abstract Purpose The transition to kindergarten is a critical developmental milestone that may present unique challenges for children with autism spectrum disorder and their families. Despite extensive international research, little is known about families’ experiences with this transition in Saudi Arabia. This study explored the perspectives of parents whose children with autism spectrum disorder had recently transitioned to kindergarten. Methods Semi-structured interviews were conducted with 15 parents of children with autism spectrum disorder in Saudi Arabia. The interview data were analyzed using a thematic analysis approach. Results Six themes emerged: parents’ emotional experiences, family advocacy, systemic and institutional barriers, supportive networks, parental learning and empowerment, and parents’ vision for an inclusive educational system. Many families encountered barriers, including school rejection and limited teacher preparedness to support children with autism spectrum disorder. Consequently, parents often assumed extensive advocacy roles to secure appropriate educational opportunities for their children. Conclusion The findings highlighted the need for more coord…",
       "framing": "Mixed or transitional framing"
-    },
-    {
-      "id": "10.1007/s10803-026-07482-2",
-      "title": "Correction: Stepped-Care Digital Gaming Intervention Enhanced Emotion Recognition in Autistic Children: A Randomized Controlled Trial",
-      "authors": [
-        "Huixin Lu",
-        "Siqi Li",
-        "Shasha Peng",
-        "Yingjian Zhang",
-        "Na Li",
-        "Zhiguo Hu"
-      ],
-      "journal": "Journal of Autism and Developmental Disorders",
-      "year": 2026,
-      "published_date": "2026-12-01",
-      "doi": "10.1007/s10803-026-07482-2",
-      "url": "https://doi.org/10.1007/s10803-026-07482-2",
-      "neurotype": [
-        "Autism"
-      ],
-      "framing": "Neurodiversity-informed"
     },
     {
       "id": "10.1177/13623613261493635",
@@ -2964,6 +2970,27 @@
       ]
     },
     {
+      "id": "10.1177/13623613261503617",
+      "title": "Patterns of Persistent Absence Among Autistic Girls in State-Funded Primary and Secondary Mainstream Schools in England From 2016/2017 to 2022/2023",
+      "authors": [
+        "Chloe G. Eddy",
+        "Sarah Parsons",
+        "Hanna Kovshoff"
+      ],
+      "journal": "Autism",
+      "year": 2026,
+      "published_date": "2026-11-19",
+      "doi": "10.1177/13623613261503617",
+      "url": "https://doi.org/10.1177/13623613261503617",
+      "neurotype": [
+        "Autism"
+      ],
+      "domains": [
+        "Education"
+      ],
+      "abstract": "Persistent school absence (missing &gt;10% of school sessions) may negatively affect educational and well-being outcomes. Autistic pupils are disproportionately absent from school, yet little is known about whether this differs across sexes. We addressed this gap by examining persistent school absence across autistic girls, autistic boys and pupils without special educational needs (SEN). Through a Freedom of Information request, we obtained available annual attendance data for all state-funded primary and secondary mainstream schools in England from 2016/2017 to 2022/2023, comprising approximately five to six million pupils annually. Attendance data were disaggregated by sex, school type and primary SEN. We explored persistent absence using pairwise z-tests of proportions and chi-square tests of independence. Among secondary school pupils, autistic girls had higher rates of persistent absence relative to autistic boys and pupils without SEN, and this difference widened following the COVID-19 pandemic. Among primary school pupils, autistic girls were more persistently absent compared with girls and boys with no SEN and autistic boys post-pandemic. Thus, persistent absence dispariti…"
+    },
+    {
       "id": "10.1177/13623613261503634",
       "title": "Teachers’ Autism Knowledge and Self-Efficacy in Supporting Autistic Students and Associations With Role, School Level, Training and Experience: A Cross-Sectional Survey in England",
       "authors": [
@@ -2985,27 +3012,6 @@
       ],
       "abstract": "Autistic students experience high rates of school-related distress, and teachers’ knowledge of autism and self-efficacy are important for students’ school experiences. This study examined teachers’ autism knowledge and self-efficacy, and whether these were associated with prior training, experience, role and school level. A cross-sectional online survey was completed by 512 mainstream school teachers in England. Participants completed the Knowledge of Autism Questionnaire–UK and the Teacher Self-Efficacy for Autism Scale. Teachers demonstrated moderate-to-high knowledge ( Mdn = 26/34) and reported relatively high self-efficacy ( Mdn = 39.5/48). Special educational needs coordinators scored significantly higher on knowledge ( r = .42) and reported higher self-efficacy ( r = .16) than classroom teachers. Greater professional development (PD) volume was associated with higher knowledge (η 2 = 0.16) and self-efficacy (η 2 = 0.09), although differences plateaued at higher levels of exposure. Autism-specific teaching experience was associated with higher knowledge (η 2 = 0.06) and self-efficacy (η 2 = 0.03) but did not predict self-efficacy in the regression model ( f 2 = 0.14). PD volum…",
       "framing": "Neurodiversity-informed"
-    },
-    {
-      "id": "10.1177/13623613261503617",
-      "title": "Patterns of Persistent Absence Among Autistic Girls in State-Funded Primary and Secondary Mainstream Schools in England From 2016/2017 to 2022/2023",
-      "authors": [
-        "Chloe G. Eddy",
-        "Sarah Parsons",
-        "Hanna Kovshoff"
-      ],
-      "journal": "Autism",
-      "year": 2026,
-      "published_date": "2026-11-19",
-      "doi": "10.1177/13623613261503617",
-      "url": "https://doi.org/10.1177/13623613261503617",
-      "neurotype": [
-        "Autism"
-      ],
-      "domains": [
-        "Education"
-      ],
-      "abstract": "Persistent school absence (missing &gt;10% of school sessions) may negatively affect educational and well-being outcomes. Autistic pupils are disproportionately absent from school, yet little is known about whether this differs across sexes. We addressed this gap by examining persistent school absence across autistic girls, autistic boys and pupils without special educational needs (SEN). Through a Freedom of Information request, we obtained available annual attendance data for all state-funded primary and secondary mainstream schools in England from 2016/2017 to 2022/2023, comprising approximately five to six million pupils annually. Attendance data were disaggregated by sex, school type and primary SEN. We explored persistent absence using pairwise z-tests of proportions and chi-square tests of independence. Among secondary school pupils, autistic girls had higher rates of persistent absence relative to autistic boys and pupils without SEN, and this difference widened following the COVID-19 pandemic. Among primary school pupils, autistic girls were more persistently absent compared with girls and boys with no SEN and autistic boys post-pandemic. Thus, persistent absence dispariti…"
     },
     {
       "id": "10.1177/13623613261503619",
@@ -5008,29 +5014,6 @@
       "abstract": "Early diagnosis of autism is crucial for timely intervention, yet existing screening tools are often limited by administration time in clinical settings. This study developed and evaluated the Screening Tool for Autism in Two-Year-Olds—Brief Form (STAT-BF) for detecting autism in toddlers aged less than 36 months. In Study 1, two independent samples of 40 toddlers each (20 autistic and 20 with developmental delays [DDs]) were analyzed using chi-square tests to identify discriminative items. Five items (Turn-taking, Bubbles, Snack, Balloon, and Bag of Toys) were retained, with a cutoff score of 3 yielding optimal sensitivity and specificity. Study 2’s validation, based on a sample of 251 toddlers (81 autism, 55 mild- autism, 115 DDs), yielded high sensitivity for autism (0.91; 74/81) and mild-autism (0.91; 50/55), together with good specificity (0.81; 93/115). Administration time was reduced to 5 to 10 min while maintaining screening accuracy. These findings suggest that the STAT-BF may serve as a feasible and efficient Level 2 screening tool for early autism detection among toddlers referred for developmental concerns, particularly in resource-limited clinical settings. Further val…"
     },
     {
-      "id": "10.1177/13623613261433170",
-      "title": "Autism and Self-Esteem: A Systematic Review Quantifying Differences Between Autistic and Non-Autistic Adolescents and Investigating Associations With Mental Health Difficulties",
-      "authors": [
-        "Poppy Clayton",
-        "Katie Lindsay-Webb",
-        "Francesca Happé",
-        "Matthew J. Hollocks"
-      ],
-      "journal": "Autism",
-      "year": 2026,
-      "published_date": "2026-11-01",
-      "doi": "10.1177/13623613261433170",
-      "url": "https://doi.org/10.1177/13623613261433170",
-      "neurotype": [
-        "Autism"
-      ],
-      "domains": [
-        "Mental health"
-      ],
-      "abstract": "Autistic individuals are at increased risk of developing mental health difficulties. Self-esteem has been found to be a significant indicator of mental health in the general population yet remains underexplored in autistic adolescents. This review aimed to explore rates of low self-esteem in autistic versus non-autistic adolescents (10–19 years of age) and examine the relationship between self-esteem and mental health symptomatology. A comprehensive literature search was conducted across four databases to identify relevant studies published until March 2025. The systematic review included 30 studies of self-esteem in autistic adolescents, including 15 studies with a non-autistic comparison group, and 16 studies with measures of both self-esteem and mental health. Autistic adolescents reported significantly lower levels of self-esteem compared with non-autistic adolescents, with a moderate weighted pooled effect size (g = −0.47). Group differences were maintained when considering measure variance in self-esteem tools but observed to be greater when using the Self-Perception Profile (g = −0.55) in contrast to the Rosenberg Self-Esteem Scale ( g = −0.33). Lower self-esteem was associa…",
-      "framing": "Neurodiversity-informed"
-    },
-    {
       "id": "10.1080/20473869.2026.2754948",
       "title": "Wearable sensors and artificial intelligence in autism spectrum disorder: a systematic review of detection, monitoring, and behavioral assessment applications",
       "authors": [
@@ -6813,25 +6796,6 @@
       ]
     },
     {
-      "id": "10.1007/s10803-026-07557-0",
-      "title": "Autistic Masking and Mental Health Outcomes in Autistic Women: A Systematic Review (2015–2025)",
-      "authors": [
-        "E. Cuni",
-        "M. Cantero-García"
-      ],
-      "journal": "Journal of Autism and Developmental Disorders",
-      "year": 2026,
-      "published_date": "2026-10-16",
-      "doi": "10.1007/s10803-026-07557-0",
-      "url": "https://doi.org/10.1007/s10803-026-07557-0",
-      "neurotype": [
-        "Autism"
-      ],
-      "domains": [
-        "Mental health"
-      ]
-    },
-    {
       "id": "10.1007/s10803-026-07580-1",
       "title": "Cyber Dependent Crime May Be Predicted by Autism Diagnosis but Not Autistic Traits",
       "authors": [
@@ -6850,6 +6814,25 @@
         "disclosure"
       ],
       "abstract": "Abstract Purpose Previous research has produced mixed findings on the question of whether autism or the degree of autistic traits influence the prevalence of cybercrime. Our objective was to resolve some of these inconsistencies by investigating the relationships between autism diagnosis, autistic traits, advanced computer skills and different types of cybercrime in adults. Methods Autistic ( N = 138) and non-autistic ( N = 206) adults completed (a) the 50-item Autism Spectrum Quotient to assess degree of autistic traits, (b) the Cyber-Dependent Crime Questionnaire and the Cyber Crime Index to measure the prevalence of cyber-dependent and cyber-enabled crime, and (c) the LiES and the BIDR-16 to permit control for any tendency of participants to lie and provide socially desirable responses. Participants who endorsed any engagement in cybercrime also described the activity to ensure that any disclosure of cybercrime was in fact criminal activity. Results Autism diagnosis, but not autistic traits, was a significant predictor of cyber-dependent crime. However, this relationship was not mediated by advanced digital skills or theory of mind. Furthermore, neither autism diagnosis nor auti…"
+    },
+    {
+      "id": "10.1007/s10803-026-07557-0",
+      "title": "Autistic Masking and Mental Health Outcomes in Autistic Women: A Systematic Review (2015–2025)",
+      "authors": [
+        "E. Cuni",
+        "M. Cantero-García"
+      ],
+      "journal": "Journal of Autism and Developmental Disorders",
+      "year": 2026,
+      "published_date": "2026-10-16",
+      "doi": "10.1007/s10803-026-07557-0",
+      "url": "https://doi.org/10.1007/s10803-026-07557-0",
+      "neurotype": [
+        "Autism"
+      ],
+      "domains": [
+        "Mental health"
+      ]
     },
     {
       "id": "10.1007/s10803-026-07581-0",
@@ -8200,52 +8183,6 @@
         "participatory"
       ],
       "abstract": "Extended reality (XR) technologies, including virtual reality (VR), have long been investigated as tools to support autistic and other neurodivergent individuals, yet much of this work has prioritized researcher-defined outcomes over the lived experiences of neurodivergent users. Participatory and co-design approaches offer a means to address this gap, but limited research documents how neurodivergent adults experience authentic involvement in XR development. This study examines the experiences of neurodivergent co-designers engaged in the collaborative creation of uSucceed, a VR cybersecurity learning environment. Five neurodivergent adults employed as paid members of a university-based development lab participated in semi-structured interviews focused on expectations, learning, design responsibilities, collaboration, and perceived impact. Using a grounded theory approach, analysis involved iterative coding, constant comparison, and axial mapping of relationships among design practices, experiences, and outcomes. Co-designers reported substantial growth in technical skills such as Unity development, C# scripting, debugging, and animation, alongside gains in communication, persiste…"
-    },
-    {
-      "id": "10.1177/13623613261472147",
-      "title": "Linking Emotion Dysregulation to Autistic Traits Across Neurodiverse Samples",
-      "authors": [
-        "Rachel G. McDonald",
-        "Mary Isaac Cargill",
-        "Emily Lynch",
-        "Sadaf Khawar",
-        "Caroline Freden",
-        "Erin Kang"
-      ],
-      "journal": "Autism",
-      "year": 2026,
-      "published_date": "2026-10-01",
-      "doi": "10.1177/13623613261472147",
-      "url": "https://doi.org/10.1177/13623613261472147",
-      "neurotype": [
-        "Autism"
-      ],
-      "domains": [
-        "Communication",
-        "Emergency care",
-        "Mental health"
-      ],
-      "tags": [
-        "communication"
-      ],
-      "abstract": "Emotion dysregulation (ED) is defined as difficulty regulating emotions in response to activating situations, and subsequent difficulty choosing an environmentally appropriate strategy to modulate one’s emotions. Despite ED being identified as a transdiagnostic construct, little research has examined the links to constructs like social communication and interaction (SCI) and restricted and repetitive behaviors (RRBs). SCIs and RRBs are core components of neurodevelopmental conditions like autism, as well as other mental health conditions more broadly. This article sought to examine the effects of emotional dysphoria and emotional reactivity on SCI and RRBs. Caregivers of 99 youth (64 autistic) ages 6 to 17 completed questionnaires about their child’s ED, SCI, and RRBs. Path models were used to examine ED’s impact on SCI difficulties and RRBs. Results suggest that both SCI and RRBs are affected by ED dysphoria and reactivity, with some differences across autistic and non-autistic groups. These findings can inform treatments for medication management and intervention planning for different profiles of ED in both autistic and non-autistic youth. Lay Abstract Many youth experience stru…"
-    },
-    {
-      "id": "10.1177/13623613261480175",
-      "title": "Whose Outcomes Count? Rethinking Measurement in Global Autism Research",
-      "authors": [
-        "Shoba S. Meera",
-        "Mirko Uljarević",
-        "Rosa A. Hoekstra"
-      ],
-      "journal": "Autism",
-      "year": 2026,
-      "published_date": "2026-10-01",
-      "doi": "10.1177/13623613261480175",
-      "url": "https://doi.org/10.1177/13623613261480175",
-      "neurotype": [
-        "Autism"
-      ]
     },
     {
       "id": "10.1002/aur.70350",
@@ -9655,6 +9592,25 @@
       "framing": "Neurodiversity-informed"
     },
     {
+      "id": "10.1108/aia-01-2026-0006",
+      "title": "Diagnostic stability of autism spectrum disorder across the lifespan: systematic review and meta-analysis",
+      "authors": [
+        "Ola Khalid Alsalmi",
+        "Ruth D. Taylor",
+        "Steven Jones"
+      ],
+      "journal": "Advances in Autism",
+      "year": 2026,
+      "published_date": "2026-09-14",
+      "doi": "10.1108/aia-01-2026-0006",
+      "url": "https://doi.org/10.1108/aia-01-2026-0006",
+      "neurotype": [
+        "Autism"
+      ],
+      "abstract": "Purpose Autism spectrum disorder (ASD) is a neurodevelopmental disorder with highly variable presentation, developmental trajectories and outcomes. While traditionally considered a lifelong condition, recent evidence suggests that the diagnostic status may evolve over time in certain individuals. The aim of this systematic review with meta-analysis is to investigate long-term stability of ASD diagnosis at different developmental periods, considering the impact of diagnostic instruments, duration of follow-up and characteristics of individuals. Design/methodology/approach A systematic search following PRISMA 2020 guidelines using MEDLINE, PsycINFO and CINAHL. Studies included were longitudinal in design, published from 2014, with a follow-up period of 24 months or longer and had defined diagnostic criteria applied at both baseline and follow-up. Nine eligible studies (n = 4,436) were identified, and the pooled estimates of diagnostic stability were derived from the fixed- and random-effects models. Subgroup analyses assessed differences by follow-up, approach to diagnosis and age at diagnosis to age at follow-up. Findings Diagnostic stability estimates varied widely, with a pooled p…",
+      "framing": "Medical or diagnostic framing"
+    },
+    {
       "id": "10.1108/aia-06-2026-0082",
       "title": "Co-existing autism and personality disorder needs in adult inpatient services: prevalence and demographic profiling",
       "authors": [
@@ -9681,25 +9637,6 @@
         "access"
       ],
       "abstract": "Purpose Evidence suggests a complex relationship between autism and personality disorder, including overlap and co-occurrence of symptomology and aetiology. Yet, missed and misdiagnosis remain key challenges, particularly within secure care. This study aims to profile those with and without co-existing autism and personality disorder diagnoses, for the purpose of identifying potential disparities in care and ensuring access to holistic care pathways and better outcomes. Design/methodology/approach A retrospective file review of data was conducted to ascertain the prevalence of autism and personality disorder diagnoses, independently and concurrently, in 226 service users admitted to inpatient mental health services. Findings Overall, 9.7% of participants were autistic with a co-occurring personality disorder diagnosis. Participants more commonly had a personality disorder diagnosis without autism (29.2%), autism without a personality disorder diagnosis (16.4%), or neither diagnosis (44.7%). Gender was predictive of diagnostic group, with females more commonly having a personality disorder diagnosis (65.2% vs 20.1%) or co-existing diagnoses (15.2% vs 7.8%). Males were more commonly…"
-    },
-    {
-      "id": "10.1108/aia-01-2026-0006",
-      "title": "Diagnostic stability of autism spectrum disorder across the lifespan: systematic review and meta-analysis",
-      "authors": [
-        "Ola Khalid Alsalmi",
-        "Ruth D. Taylor",
-        "Steven Jones"
-      ],
-      "journal": "Advances in Autism",
-      "year": 2026,
-      "published_date": "2026-09-14",
-      "doi": "10.1108/aia-01-2026-0006",
-      "url": "https://doi.org/10.1108/aia-01-2026-0006",
-      "neurotype": [
-        "Autism"
-      ],
-      "abstract": "Purpose Autism spectrum disorder (ASD) is a neurodevelopmental disorder with highly variable presentation, developmental trajectories and outcomes. While traditionally considered a lifelong condition, recent evidence suggests that the diagnostic status may evolve over time in certain individuals. The aim of this systematic review with meta-analysis is to investigate long-term stability of ASD diagnosis at different developmental periods, considering the impact of diagnostic instruments, duration of follow-up and characteristics of individuals. Design/methodology/approach A systematic search following PRISMA 2020 guidelines using MEDLINE, PsycINFO and CINAHL. Studies included were longitudinal in design, published from 2014, with a follow-up period of 24 months or longer and had defined diagnostic criteria applied at both baseline and follow-up. Nine eligible studies (n = 4,436) were identified, and the pooled estimates of diagnostic stability were derived from the fixed- and random-effects models. Subgroup analyses assessed differences by follow-up, approach to diagnosis and age at diagnosis to age at follow-up. Findings Diagnostic stability estimates varied widely, with a pooled p…",
-      "framing": "Medical or diagnostic framing"
     },
     {
       "id": "10.1007/s10803-026-07489-9",
@@ -11249,115 +11186,6 @@
         "communication"
       ],
       "abstract": "Abstract Purpose Compared to neurotypical peers, neurodivergent students experience increased exposure and more intense responses to commonly upsetting events (emotional burden), contributing to poor mental health. Student and staff perspectives offer insights into sources of emotional burden in school and how they can be managed and reduced. However, student and staff perspectives are rarely explored together. Methods Focus groups with students (11–16 years, n = 11) with autism or ADHD diagnoses, and school staff (n = 12) were used to explore the impact of the school environment on students’ emotions. Multimedia methodologies supported communication and participation. Results Reflexive thematic analysis generated three themes: Theme 1 “Upsetting experiences in school that trigger negative emotions” with subthemes: (i) an overwhelming and uncertain physical environment; (ii) a lack of belonging and understanding; (iii) inflexible school policies; (iv) an overemphasis on academic achievement; Theme 2 “Staff-specific barriers to supporting neurodivergent students” with subthemes (i) staff wellbeing; (ii) inconsistent understandings of, and support for, neurodivergent students; and Th…"
-    },
-    {
-      "id": "10.1007/s10803-026-07479-x",
-      "title": "Teaching Earthquake Safety Skills to Students With Autism Using Video Modeling",
-      "authors": [
-        "Selda Gürsoy",
-        "Mehtap Kot"
-      ],
-      "journal": "Journal of Autism and Developmental Disorders",
-      "year": 2026,
-      "published_date": "2026-08-20",
-      "doi": "10.1007/s10803-026-07479-x",
-      "url": "https://doi.org/10.1007/s10803-026-07479-x",
-      "neurotype": [
-        "Autism"
-      ],
-      "framing": "Person-first language used"
-    },
-    {
-      "id": "10.1007/s10803-026-07485-z",
-      "title": "AI-Enhanced Science Learning for Primary Students With Autism Spectrum Disorder: A Quasi-Experimental Study With Educational Robotics and Virtual Reality",
-      "authors": [
-        "Konstantina Kotsari",
-        "Zacharoula Smyrnaiou",
-        "Angeliki Gena"
-      ],
-      "journal": "Journal of Autism and Developmental Disorders",
-      "year": 2026,
-      "published_date": "2026-08-20",
-      "doi": "10.1007/s10803-026-07485-z",
-      "url": "https://doi.org/10.1007/s10803-026-07485-z",
-      "neurotype": [
-        "Autism"
-      ],
-      "framing": "Mixed or transitional framing"
-    },
-    {
-      "id": "10.1007/s10803-026-07492-0",
-      "title": "Sleep Disorders and the Influence of Maternal Age in Young Children With Autism Spectrum Disorder: A Retrospective Cross-sectional Study",
-      "authors": [
-        "Marília Barbosa de Matos",
-        "Paulo B. N. Liberalesso",
-        "Tiago S. Bara",
-        "Giusi Figliano",
-        "Josiel Mileno Mack"
-      ],
-      "journal": "Journal of Autism and Developmental Disorders",
-      "year": 2026,
-      "published_date": "2026-08-20",
-      "doi": "10.1007/s10803-026-07492-0",
-      "url": "https://doi.org/10.1007/s10803-026-07492-0",
-      "neurotype": [
-        "Autism"
-      ],
-      "framing": "Mixed or transitional framing"
-    },
-    {
-      "id": "10.1108/aia-01-2026-0001",
-      "title": "A short report on neurodevelopmental conditions in individuals with zoophilia",
-      "authors": [
-        "Alexandra M. Zidenberg",
-        "Jocelyn Dautet-Plourde"
-      ],
-      "journal": "Advances in Autism",
-      "year": 2026,
-      "published_date": "2026-08-20",
-      "doi": "10.1108/aia-01-2026-0001",
-      "url": "https://doi.org/10.1108/aia-01-2026-0001",
-      "neurotype": [
-        "ADHD",
-        "Autism"
-      ],
-      "domains": [
-        "Mental health"
-      ],
-      "tags": [
-        "participatory"
-      ],
-      "abstract": "Purpose Given the paucity of research on neurodiversity within paraphilic populations, this study aims to examine the prevalence of formally diagnosed and self-diagnosed neurodevelopmental conditions and social anxiety disorder in a large community-based sample of individuals identifying as zoophiles. Design/methodology/approach The current study adopts a community-based participatory research action framework to explore the prevalence rates of formal and self-diagnosis of neurodevelopmental disorders in a sample of 2,197 adults identifying as zoophiles. Findings Participant’s ages ranged from 18 to 82 years old (M = 29.39, SD = 9.79), coming from more than 50 countries, notably the United States (43.2%), Germany, Canada and Australia. Results revealed high rates of attention deficit hyperactivity disorder (ADHD) (23.8% and 14.4% formal and self-diagnostics, respectively), autism spectrum disorder (15.7% and 16.2%, respectively) and social anxiety (17.7% and 16.5%). Only a third of participants did not report any neurodevelopmental disorder. Participants reported a wide variation of functional impacts of these disorders with ADHD and social anxiety showing the most uniformed distri…",
-      "framing": "Medical or diagnostic framing"
-    },
-    {
-      "id": "10.1177/10870547261476398",
-      "title": "A Systematic and Explorative Literature Review Investigating Parent Training Interventions For Parents with ADHD",
-      "authors": [
-        "Therese Lindström",
-        "Carlos López-Pinar",
-        "Rano Zakirova-Engstrand",
-        "Ulf Jonsson",
-        "Sven Bölte",
-        "Douglas Sjöwall",
-        "Tatja Hirvikoski"
-      ],
-      "journal": "Journal of Attention Disorders",
-      "year": 2026,
-      "published_date": "2026-08-20",
-      "doi": "10.1177/10870547261476398",
-      "url": "https://doi.org/10.1177/10870547261476398",
-      "neurotype": [
-        "ADHD"
-      ],
-      "domains": [
-        "Service design"
-      ],
-      "tags": [
-        "lived experience",
-        "service improvement"
-      ],
-      "abstract": "Objectives: It remains unclear how much parents with ADHD benefit from standard parenting interventions such as behavioral parent training (BPT). Our objective was to systematically review the literature on BPT aimed at adults with ADHD. As few studies with this focus were identified, we exploratively broadened our scope to quantitatively combine and qualitatively analyze studies of behavioral parenting interventions reporting parental ADHD characteristics. Method: A systematic review was conducted of studies evaluating BPT for (targeting) parents with ADHD. The broader literature was explored through meta-regressions and qualitative content analysis. Results: In the systematic review, five studies focusing on parents with ADHD were identified, including two randomized controlled trials. These studies used different strategies to facilitate parents’ BPT implementation: treating the parents’ ADHD or adapting the BPT itself for adults with ADHD. The number of studies was too small to meta-analyze but narratively suggested that BPT delivered with consideration of parental ADHD functioning and needs can be associated with, for example, increased positive parenting skills. None of our m…"
     }
   ]
 }
