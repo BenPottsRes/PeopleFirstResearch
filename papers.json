@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T12:23:01Z",
+  "generated_at": "2026-12-21T15:30:05Z",
   "source_summary": "Updated daily from Crossref using a journal watchlist plus person-focused filters, plus optional cross-domain keyword queries",
   "schema_version": "1.0",
   "papers": [
@@ -99,6 +99,31 @@
         "ADHD"
       ],
       "abstract": "Objective: Sleep problems are common among youth with ADHD, and they worsen symptoms as well as day-to-day functioning. As a result, they are of significant concern to caregivers, who are often the ones making treatment decisions. The goal of this study is to understand what caregivers of youth with ADHD and sleep problems want out of treatment. Methods: One hundred caregivers of clinically-referred youth ages 5 to 18 with a diagnosis of ADHD and reported sleep difficulties completed a 29-item survey covering three domains: (a) the severity of their child’s ADHD and sleep symptoms; (b) the importance of improvement in specific ADHD and sleep symptoms; and (c) the degree of improvement in ADHD and sleep symptoms that would be necessary in order for them to feel that treatment was meaningful (i.e., the Minimum Clinically Important Difference or MCID). Results: Overall, improvement in ADHD symptoms, day-to-day functioning, and sleep symptoms were all reported to be at least somewhat important by the majority of caregivers, though they viewed improvements in ADHD symptoms and functioning as more important than sleep symptoms. Among sleep symptoms, longer duration of sleep and maintaini…"
+    },
+    {
+      "id": "10.1177/13623613261513945",
+      "title": "Sex and Ethnicity Differences in Autism Diagnosis: Population-Level Findings From Linked Health and Education Data",
+      "authors": [
+        "Evie Shore",
+        "Robin Evans",
+        "Matthew Warburton",
+        "Faisal Mushtaq",
+        "Lydia Gunning",
+        "Megan Wood",
+        "Mark Mon-Williams"
+      ],
+      "journal": "Autism",
+      "year": 2026,
+      "published_date": "2026-12-20",
+      "doi": "10.1177/13623613261513945",
+      "url": "https://doi.org/10.1177/13623613261513945",
+      "neurotype": [
+        "Autism"
+      ],
+      "domains": [
+        "Education"
+      ],
+      "abstract": "There is limited population-level evidence on how differences in autism diagnosis by sex and ethnicity intersect and change across childhood. This study examined differences in the probability and timing of autism diagnosis by sex, ethnicity and their intersection, using school readiness at age 5 years to contextualise these patterns. Linked health and education records for 55,054 children in the north of England were analysed using Poisson regression. Females and children from minoritised ethnic backgrounds were less likely to receive a diagnosis. Ethnic differences widened across adolescence: South Asian heritage children tended to receive earlier diagnoses, but cumulative diagnoses increased more slowly thereafter, while diagnoses among White British children continued to increase, particularly among females. By age 18 years, South Asian heritage females had the lowest cumulative proportion diagnosed. Early developmental characteristics were associated with later diagnosis, but these associations varied by sex and ethnicity: children with similar levels of early personal, social and emotional development differed in their probability of autism diagnosis according to their demogr…"
     },
     {
       "id": "10.1177/13623613261513065",
@@ -1008,27 +1033,6 @@
       "abstract": "Strengths-based autism research has called for greater use of positive psychology approaches, including the Character Strengths (CS) framework, to understand individual differences. However, the use of standardised CS assessments remains limited. This study explored the feasibility of the Values in Action Youth (VIA-Y) survey for assessing CS in autistic youths using a multi-informant approach (self, parent/carer and professional reports). Cognitive interviews were conducted with 13 autistic youths (12–15 years), 15 parents/carers and 11 professionals supporting autistic youths (8–15 years) in the United Kingdom. Responses were coded for alignment with the intended item meaning and requested clarifications alongside conventional content analysis of contextual factors influencing strengths expression. Overall, participants found the VIA-Y accessible, as approximately 50% of items were completed without assistance by each participant group. For measurement revision, participants highlighted the need to reduce abstract language used to improve clarity, and the need for items to have greater context specificity, as individual differences in social, cognitive, sensory and mental health…"
     },
     {
-      "id": "10.1080/20473869.2026.2770850",
-      "title": "The impact of restructured picture book-based intervention on emotional competence in autistic children",
-      "authors": [
-        "Jiahe Li",
-        "Kelan Qiu",
-        "Xu Liu",
-        "Liao Xu",
-        "Yi Chen",
-        "Jing Zhao"
-      ],
-      "journal": "International Journal of Developmental Disabilities",
-      "year": 2026,
-      "published_date": "2026-12-06",
-      "doi": "10.1080/20473869.2026.2770850",
-      "url": "https://doi.org/10.1080/20473869.2026.2770850",
-      "neurotype": [
-        "Autism"
-      ],
-      "framing": "Neurodiversity-informed"
-    },
-    {
       "id": "10.1080/20473869.2026.2768286",
       "title": "Serum zonulin, occludin, and vitamin D levels in children with autism spectrum disorder: associations with clinical severity and repetitive behaviors",
       "authors": [
@@ -1049,6 +1053,27 @@
         "Healthcare"
       ],
       "framing": "Mixed or transitional framing"
+    },
+    {
+      "id": "10.1080/20473869.2026.2770850",
+      "title": "The impact of restructured picture book-based intervention on emotional competence in autistic children",
+      "authors": [
+        "Jiahe Li",
+        "Kelan Qiu",
+        "Xu Liu",
+        "Liao Xu",
+        "Yi Chen",
+        "Jing Zhao"
+      ],
+      "journal": "International Journal of Developmental Disabilities",
+      "year": 2026,
+      "published_date": "2026-12-06",
+      "doi": "10.1080/20473869.2026.2770850",
+      "url": "https://doi.org/10.1080/20473869.2026.2770850",
+      "neurotype": [
+        "Autism"
+      ],
+      "framing": "Neurodiversity-informed"
     },
     {
       "id": "10.1002/aur.70379",
@@ -2122,6 +2147,170 @@
       "framing": "Neurodiversity-informed"
     },
     {
+      "id": "10.1002/aur.70391",
+      "title": "Detailed Memory and the Self: Examining the Development of the Self‐Referential Effect in Autism",
+      "authors": [
+        "Hilary Sweatman",
+        "Delaram Shirzad",
+        "Kristen Chang",
+        "Haoran Yin",
+        "Isaac Bouhdana",
+        "Pascale Patenaude",
+        "Victor Dekarli",
+        "Xiaoqian J. Chai"
+      ],
+      "journal": "Autism Research",
+      "year": 2026,
+      "published_date": "2026-12-01",
+      "doi": "10.1002/aur.70391",
+      "url": "https://doi.org/10.1002/aur.70391",
+      "neurotype": [
+        "Autism"
+      ],
+      "abstract": "ABSTRACT The self‐referential effect (SRE), better memory for self‐related information, strengthens with age and includes certain source details. In autism, altered self‐referential processing may reduce the SRE, though findings remain mixed. Further, the effect of self‐referencing on source details is understudied in autism. We studied 37 (10 female) autistic and 64 (35 female) nonautistic children between the ages of 7 and 17 years using a self‐ vs. other‐referential encoding paradigm and a recognition task. Both groups showed stronger memory for self‐encoded words, but nonautistic children had higher average SRE. The SRE emerged for inherent (referent type) but not peripheral (word location) source memory in both groups. In nonautistic children, the SRE increased with age. Findings suggest self‐referential encoding can support memory and social learning in both autistic and nonautistic children."
+    },
+    {
+      "id": "10.1002/aur.70375",
+      "title": "Multimodal Communication in Early Autism: A Microanalytic Investigation of Gesture, Speech, and Temporal Synchrony During Parent–Child Interaction",
+      "authors": [
+        "A. Campisi",
+        "E. Leonardi",
+        "M. Proietti",
+        "Y. Ozturk",
+        "C. Carrozza",
+        "S. Pellizzoni",
+        "M. C. Passolunghi",
+        "G. Pioggia",
+        "M. Mastrogiuseppe",
+        "O. Capirci",
+        "L. Ruta"
+      ],
+      "journal": "Autism Research",
+      "year": 2026,
+      "published_date": "2026-12-01",
+      "doi": "10.1002/aur.70375",
+      "url": "https://doi.org/10.1002/aur.70375",
+      "neurotype": [
+        "Autism"
+      ],
+      "domains": [
+        "Communication"
+      ],
+      "tags": [
+        "communication"
+      ],
+      "abstract": "ABSTRACT Early communication is inherently multimodal, relying on the coordination of gestures, speech, and gaze in time. While differences in gesture and speech production have been widely documented in autism, far less is known about how these communicative modalities are integrated and temporally organized during early interactions, especially in very young children with a confirmed diagnosis. The present study investigated multimodal communication in 30 autistic and 26 neurotypical toddlers and young children during naturalistic parent–child play interactions, using a fine‐grained microanalytic coding approach. We examined gesture and speech production, their integration with gaze and with each other, and critically, the temporal synchrony between gesture and speech. Relative to neurotypical peers, autistic children produced fewer gestures and less spoken language, while relying more heavily on non‐word vocalizations. Beyond these modality‐specific differences, autistic children displayed lower rates of gesture–gaze and gesture–speech integration. Most notably, they exhibited a reduced temporal alignment between gesture and speech, indicating diminished gesture–speech synchrony…",
+      "framing": "Neurodiversity-informed"
+    },
+    {
+      "id": "10.1002/aur.70390",
+      "title": "Substantiation, Foster Care Entry, and Exit Type Among Children With Autism and Intellectual Disability: A Linked Child Welfare and Medicaid Study",
+      "authors": [
+        "Kristy A. Anderson",
+        "Leah P. Cheatham",
+        "Melissa Radey",
+        "Jessica E. Rast",
+        "Sarah Font"
+      ],
+      "journal": "Autism Research",
+      "year": 2026,
+      "published_date": "2026-12-01",
+      "doi": "10.1002/aur.70390",
+      "url": "https://doi.org/10.1002/aur.70390",
+      "neurotype": [
+        "Autism"
+      ],
+      "abstract": "ABSTRACT Children with autism spectrum disorder (ASD) and intellectual disability (ID) are disproportionately involved in child protective services (CPS). Whether these differences are concentrated at particular CPS decision points remains unclear. This study examined decision‐point disparities among children with ASD‐only ( N = 20,657), ID‐only ( N = 2419), co‐occurring ASD and ID (ASD + ID; N = 2168), and neither diagnosis ( N = 599,100). Using linked child welfare and Medicaid data from Florida (2016–2021), we estimated adjusted odds of substantiation among Medicaid‐observed children with at least one CPS report and of foster care entry among those with a substantiated report and modeled type of foster care exit (reunification, adoption, guardianship, or aging out) among children who exited custody. Diagnostic‐group differences were larger for substantiation than for foster care entry. Children with ID‐only and ASD + ID had higher adjusted odds of substantiated maltreatment than children with no ASD/ID, whereas the estimate for children with ASD‐only was only slightly elevated. No substantively meaningful diagnostic‐group differences in foster care entry were observed, although…",
+      "framing": "Mixed or transitional framing"
+    },
+    {
+      "id": "10.1002/aur.70386",
+      "title": "Quantifying the Impact of Social Cues and Focused‐Interest Objects on Joint Attention in Autistic Children via Eye‐Tracking",
+      "authors": [
+        "Adoración Antolí",
+        "Cristina López‐Soler",
+        "Carolina Pérez‐Dueñas",
+        "José Juan Cañas",
+        "Fátima Cuadrado",
+        "R. Ignacio Madrid",
+        "Purificación Checa",
+        "Julia Vacas"
+      ],
+      "journal": "Autism Research",
+      "year": 2026,
+      "published_date": "2026-12-01",
+      "doi": "10.1002/aur.70386",
+      "url": "https://doi.org/10.1002/aur.70386",
+      "neurotype": [
+        "Autism"
+      ],
+      "domains": [
+        "Communication"
+      ],
+      "tags": [
+        "communication"
+      ],
+      "abstract": "ABSTRACT Joint attention is a core social‐communication process that is affected in autistic children and may be key for early identification and targeted intervention. In this eye‐tracking study, we examine how social cues and focused‐interest objects modulate visual attention during joint attention tasks in autistic children and typically developing (TD) peers. Sixty‐six children (33 autistic: M = 51.88 months, SD = 13.38; 33 TD: M = 53.54 months, SD = 8.64) completed a visual preference task in which a model used gaze and pointing gestures directed toward or away from objects related or unrelated to focused interests. We analyzed static measures of attention allocation, including total fixation duration on the model and the object, and a dynamic measure of gaze transitions between them as an index of attentional coordination across the triadic elements involved in joint attention. Results indicated that autistic children showed reduced fixation duration on the model and made fewer gaze transitions than TD children. Across groups, focused‐interest objects reduced attention to the model, reflecting increased competition between social and object‐based information. Importantly, sen…",
+      "framing": "Neurodiversity-informed"
+    },
+    {
+      "id": "10.1002/aur.70385",
+      "title": "Adaptive Behavior Challenges Increase Into Young Adulthood and Are Predicted by Parent‐Reported Executive Function in Autistic Youth",
+      "authors": [
+        "Lauren Kenworthy",
+        "Jennifer R. Bertollo",
+        "Cara E. Pugliese",
+        "Caroline Candy",
+        "A. Chelsea Armour",
+        "Kelsey D. Csumitta",
+        "Gabrielle E. Reimann",
+        "Matthew S. Fritz",
+        "Gregory L. Wallace"
+      ],
+      "journal": "Autism Research",
+      "year": 2026,
+      "published_date": "2026-12-01",
+      "doi": "10.1002/aur.70385",
+      "url": "https://doi.org/10.1002/aur.70385",
+      "neurotype": [
+        "Autism"
+      ],
+      "domains": [
+        "Education",
+        "Mental health",
+        "Quality of life"
+      ],
+      "abstract": "ABSTRACT Everyday adaptive behavior skills are a strong predictor of independence, mental health, and quality of life for autistic people. However, autistic individuals' adaptive skills are typically below expectation for their age and their intellectual abilities. Executive function is related to concurrent adaptive behavior, but few longitudinal studies have evaluated it as a predictor of adaptive behavior development over time. This study examines the trajectories of parent‐reported adaptive behavior skills in autistic youth from early childhood to young adulthood and their relationship to parent‐reported flexibility, working memory, and inhibition challenges. Leveraging a longitudinal sample of 313 participants (age range = 2–25 years; 64 females; Full Scale IQ: M = 103.3, range = 52–159; number of visits per participant: M = 3.01, range = 2–9) across a total of 941 visits, we examined trajectories of adaptive skills and their relationship to executive function challenges using multilevel growth curve modeling. Age‐related adaptive skills decline with age in autistic people from 2 to 25 years old, regardless of parent education level. Parent‐reported executive function challeng…",
+      "framing": "Neurodiversity-informed"
+    },
+    {
+      "id": "10.1002/aur.70384",
+      "title": "Psychological and Neurodevelopmental Correlates of Extreme Demand Avoidance in a Clinical Sample, an Exploratory Study",
+      "authors": [
+        "Oliver Lack",
+        "Matthew J. Hollocks",
+        "Gillian Baird",
+        "Ann Ozsivadjian",
+        "Michael Absoud",
+        "Francesca Happé",
+        "Emily Simonoff"
+      ],
+      "journal": "Autism Research",
+      "year": 2026,
+      "published_date": "2026-12-01",
+      "doi": "10.1002/aur.70384",
+      "url": "https://doi.org/10.1002/aur.70384",
+      "neurotype": [
+        "ADHD",
+        "Autism"
+      ],
+      "domains": [
+        "Healthcare",
+        "Mental health"
+      ],
+      "abstract": "ABSTRACT Extreme/pathological demand avoidance (EDA) is a behavioral profile characterized by the avoidance of everyday demands, with significant impact on the individuals and those around them. Little is understood regarding the correlates and drivers of EDA; understanding these better may lead to targeted interventions and support strategies. Cross‐sectional data from parent‐rated measures were analyzed for 63 children referred to a specialist neurodevelopmental clinic in the United Kingdom. The relationship between EDA traits and a number of psychological (intolerance of uncertainty, anxiety, emotional dysregulation [reactivity and dysphoria], cognitive inflexibility, alexithymia [i.e., difficulty identifying emotions]), and neurodevelopmental (autistic and ADHD) traits was tested. No differences in EDA traits were found by diagnostic group (autistic vs. not‐autistic) or gender (male and female). Across the whole sample, EDA traits were negatively correlated with age and positively correlated with emotional dysregulation reactivity, ADHD traits, cognitive inflexibility, intolerance of uncertainty and alexithymia. EDA was not associated with autistic traits or anxiety. Path model…"
+    },
+    {
       "id": "10.1007/s10803-026-07625-5",
       "title": "Atypical Switching, Not Local Bias: Divided and Focused Attention in Navon Letters Task Among ASD Participants When Salience is Controlled",
       "authors": [
@@ -2970,29 +3159,6 @@
       "abstract": "The Neurodiversity Attitudes Questionnaire (NDAQ) is a newly developed measure of individuals’ attitudes towards neurodiversity. The researchers set out to replicate the results of the original study and validate the NDAQ for use in the South African context. Data were collected from 379 South African employees using a quantitative, cross-sectional research design. Exploratory structural equation modelling and confirmatory factor analysis were conducted in order to evaluate the factorial validity of the NDAQ. The results indicated that the original five-factor structure of the NDAQ could not be replicated in the South African context, and the researchers were unable to derive a model that accurately reflected the theoretical structure of the assessment. The study highlights the challenges of measuring attitudes towards neurodiversity and the limitations of applying internationally developed instruments across cultures without local validation. By reporting negative findings, the results from this study help counter publication bias and strengthen the transparency and integrity of research on measurement validation. Lay Abstract The Neurodiversity Attitudes Questionnaire (NDAQ) is a…"
     },
     {
-      "id": "10.1002/aur.70391",
-      "title": "Detailed Memory and the Self: Examining the Development of the Self‐Referential Effect in Autism",
-      "authors": [
-        "Hilary Sweatman",
-        "Delaram Shirzad",
-        "Kristen Chang",
-        "Haoran Yin",
-        "Isaac Bouhdana",
-        "Pascale Patenaude",
-        "Victor Dekarli",
-        "Xiaoqian J. Chai"
-      ],
-      "journal": "Autism Research",
-      "year": 2026,
-      "published_date": "2026-11-20",
-      "doi": "10.1002/aur.70391",
-      "url": "https://doi.org/10.1002/aur.70391",
-      "neurotype": [
-        "Autism"
-      ],
-      "abstract": "ABSTRACT The self‐referential effect (SRE), better memory for self‐related information, strengthens with age and includes certain source details. In autism, altered self‐referential processing may reduce the SRE, though findings remain mixed. Further, the effect of self‐referencing on source details is understudied in autism. We studied 37 (10 female) autistic and 64 (35 female) nonautistic children between the ages of 7 and 17 years using a self‐ vs. other‐referential encoding paradigm and a recognition task. Both groups showed stronger memory for self‐encoded words, but nonautistic children had higher average SRE. The SRE emerged for inherent (referent type) but not peripheral (word location) source memory in both groups. In nonautistic children, the SRE increased with age. Findings suggest self‐referential encoding can support memory and social learning in both autistic and nonautistic children."
-    },
-    {
       "id": "10.1007/s10803-026-07602-y",
       "title": "Mapping the Interplay of Depression and Autism-Related Traits in Adolescents: A Network Analysis Approach",
       "authors": [
@@ -3295,39 +3461,6 @@
         "Autism"
       ],
       "framing": "Medical or diagnostic framing"
-    },
-    {
-      "id": "10.1002/aur.70375",
-      "title": "Multimodal Communication in Early Autism: A Microanalytic Investigation of Gesture, Speech, and Temporal Synchrony During Parent–Child Interaction",
-      "authors": [
-        "A. Campisi",
-        "E. Leonardi",
-        "M. Proietti",
-        "Y. Ozturk",
-        "C. Carrozza",
-        "S. Pellizzoni",
-        "M. C. Passolunghi",
-        "G. Pioggia",
-        "M. Mastrogiuseppe",
-        "O. Capirci",
-        "L. Ruta"
-      ],
-      "journal": "Autism Research",
-      "year": 2026,
-      "published_date": "2026-11-17",
-      "doi": "10.1002/aur.70375",
-      "url": "https://doi.org/10.1002/aur.70375",
-      "neurotype": [
-        "Autism"
-      ],
-      "domains": [
-        "Communication"
-      ],
-      "tags": [
-        "communication"
-      ],
-      "abstract": "ABSTRACT Early communication is inherently multimodal, relying on the coordination of gestures, speech, and gaze in time. While differences in gesture and speech production have been widely documented in autism, far less is known about how these communicative modalities are integrated and temporally organized during early interactions, especially in very young children with a confirmed diagnosis. The present study investigated multimodal communication in 30 autistic and 26 neurotypical toddlers and young children during naturalistic parent–child play interactions, using a fine‐grained microanalytic coding approach. We examined gesture and speech production, their integration with gaze and with each other, and critically, the temporal synchrony between gesture and speech. Relative to neurotypical peers, autistic children produced fewer gestures and less spoken language, while relying more heavily on non‐word vocalizations. Beyond these modality‐specific differences, autistic children displayed lower rates of gesture–gaze and gesture–speech integration. Most notably, they exhibited a reduced temporal alignment between gesture and speech, indicating diminished gesture–speech synchrony…",
-      "framing": "Neurodiversity-informed"
     },
     {
       "id": "10.1007/s10803-026-07617-5",
@@ -3652,27 +3785,6 @@
         "Autism"
       ],
       "framing": "Person-first language used"
-    },
-    {
-      "id": "10.1002/aur.70390",
-      "title": "Substantiation, Foster Care Entry, and Exit Type Among Children With Autism and Intellectual Disability: A Linked Child Welfare and Medicaid Study",
-      "authors": [
-        "Kristy A. Anderson",
-        "Leah P. Cheatham",
-        "Melissa Radey",
-        "Jessica E. Rast",
-        "Sarah Font"
-      ],
-      "journal": "Autism Research",
-      "year": 2026,
-      "published_date": "2026-11-14",
-      "doi": "10.1002/aur.70390",
-      "url": "https://doi.org/10.1002/aur.70390",
-      "neurotype": [
-        "Autism"
-      ],
-      "abstract": "ABSTRACT Children with autism spectrum disorder (ASD) and intellectual disability (ID) are disproportionately involved in child protective services (CPS). Whether these differences are concentrated at particular CPS decision points remains unclear. This study examined decision‐point disparities among children with ASD‐only ( N = 20,657), ID‐only ( N = 2419), co‐occurring ASD and ID (ASD + ID; N = 2168), and neither diagnosis ( N = 599,100). Using linked child welfare and Medicaid data from Florida (2016–2021), we estimated adjusted odds of substantiation among Medicaid‐observed children with at least one CPS report and of foster care entry among those with a substantiated report and modeled type of foster care exit (reunification, adoption, guardianship, or aging out) among children who exited custody. Diagnostic‐group differences were larger for substantiation than for foster care entry. Children with ID‐only and ASD + ID had higher adjusted odds of substantiated maltreatment than children with no ASD/ID, whereas the estimate for children with ASD‐only was only slightly elevated. No substantively meaningful diagnostic‐group differences in foster care entry were observed, although…",
-      "framing": "Mixed or transitional framing"
     },
     {
       "id": "10.1177/25739581261505332",
@@ -4177,36 +4289,6 @@
       "framing": "Mixed or transitional framing"
     },
     {
-      "id": "10.1002/aur.70386",
-      "title": "Quantifying the Impact of Social Cues and Focused‐Interest Objects on Joint Attention in Autistic Children via Eye‐Tracking",
-      "authors": [
-        "Adoración Antolí",
-        "Cristina López‐Soler",
-        "Carolina Pérez‐Dueñas",
-        "José Juan Cañas",
-        "Fátima Cuadrado",
-        "R. Ignacio Madrid",
-        "Purificación Checa",
-        "Julia Vacas"
-      ],
-      "journal": "Autism Research",
-      "year": 2026,
-      "published_date": "2026-11-06",
-      "doi": "10.1002/aur.70386",
-      "url": "https://doi.org/10.1002/aur.70386",
-      "neurotype": [
-        "Autism"
-      ],
-      "domains": [
-        "Communication"
-      ],
-      "tags": [
-        "communication"
-      ],
-      "abstract": "ABSTRACT Joint attention is a core social‐communication process that is affected in autistic children and may be key for early identification and targeted intervention. In this eye‐tracking study, we examine how social cues and focused‐interest objects modulate visual attention during joint attention tasks in autistic children and typically developing (TD) peers. Sixty‐six children (33 autistic: M = 51.88 months, SD = 13.38; 33 TD: M = 53.54 months, SD = 8.64) completed a visual preference task in which a model used gaze and pointing gestures directed toward or away from objects related or unrelated to focused interests. We analyzed static measures of attention allocation, including total fixation duration on the model and the object, and a dynamic measure of gaze transitions between them as an index of attentional coordination across the triadic elements involved in joint attention. Results indicated that autistic children showed reduced fixation duration on the model and made fewer gaze transitions than TD children. Across groups, focused‐interest objects reduced attention to the model, reflecting increased competition between social and object‐based information. Importantly, sen…",
-      "framing": "Neurodiversity-informed"
-    },
-    {
       "id": "10.1007/s10803-026-07582-z",
       "title": "Awareness and Inclusion of Neurodiversity in the Healthcare Systems of Five Arab Countries: A Scoping Review",
       "authors": [
@@ -4544,36 +4626,6 @@
         "ADHD"
       ],
       "abstract": "Background: Attention deficit hyperactivity disorder (ADHD) is a prevalent neurodevelopmental disorder that affects both children and adults, impacting academic, social, and emotional functioning. Medication adherence remains a significant challenge in ADHD treatment. Discrete choice experiments (DCE) and best-worst scaling (BWS) are increasingly used to assess treatment preferences, yet their application to ADHD treatment is underexplored. Objectives: This systematic review aims to evaluate treatment preferences among ADHD caregivers and adult patients, assess methodological limitations, and identify research gaps in existing literature grounded in DCE and BWS methodologies. Methods: A systematic search was conducted across PubMed, Web of Science, and other databases from database inception to June 1, 2025. Studies using DCE, BWS, or conjoint analysis methods to assess ADHD treatment preferences were included. Data extraction focused on study characteristics, participant profiles, and preference outcomes, and quality was assessed using the PREFS framework. Results: Fifteen studies were included, with a predominant focus on medication attributes. The most important attributes ident…"
-    },
-    {
-      "id": "10.1002/aur.70385",
-      "title": "Adaptive Behavior Challenges Increase Into Young Adulthood and Are Predicted by Parent‐Reported Executive Function in Autistic Youth",
-      "authors": [
-        "Lauren Kenworthy",
-        "Jennifer R. Bertollo",
-        "Cara E. Pugliese",
-        "Caroline Candy",
-        "A. Chelsea Armour",
-        "Kelsey D. Csumitta",
-        "Gabrielle E. Reimann",
-        "Matthew S. Fritz",
-        "Gregory L. Wallace"
-      ],
-      "journal": "Autism Research",
-      "year": 2026,
-      "published_date": "2026-11-03",
-      "doi": "10.1002/aur.70385",
-      "url": "https://doi.org/10.1002/aur.70385",
-      "neurotype": [
-        "Autism"
-      ],
-      "domains": [
-        "Education",
-        "Mental health",
-        "Quality of life"
-      ],
-      "abstract": "ABSTRACT Everyday adaptive behavior skills are a strong predictor of independence, mental health, and quality of life for autistic people. However, autistic individuals' adaptive skills are typically below expectation for their age and their intellectual abilities. Executive function is related to concurrent adaptive behavior, but few longitudinal studies have evaluated it as a predictor of adaptive behavior development over time. This study examines the trajectories of parent‐reported adaptive behavior skills in autistic youth from early childhood to young adulthood and their relationship to parent‐reported flexibility, working memory, and inhibition challenges. Leveraging a longitudinal sample of 313 participants (age range = 2–25 years; 64 females; Full Scale IQ: M = 103.3, range = 52–159; number of visits per participant: M = 3.01, range = 2–9) across a total of 941 visits, we examined trajectories of adaptive skills and their relationship to executive function challenges using multilevel growth curve modeling. Age‐related adaptive skills decline with age in autistic people from 2 to 25 years old, regardless of parent education level. Parent‐reported executive function challeng…",
-      "framing": "Neurodiversity-informed"
     },
     {
       "id": "10.1007/s10803-026-07530-x",
@@ -6174,33 +6226,6 @@
       "abstract": "Purpose This study aims to examine and forecast the temporal behavior of Google search interest for the term “autism” in Brazil. The purpose of this study is to investigate the temporal dynamics of public attention and evaluate whether these dynamics can inform the planning of communication and inclusion policies. By linking digital attention patterns to policy timing, territorial outreach and inclusive public communication, the paper contributes to evidence-based strategies for autism awareness and social inclusion. Design/methodology/approach Monthly Google Trends data for Brazil were analyzed using time series forecasting models, including ARIMA, additive and multiplicative Holt–Winters specifications and additive and multiplicative Prophet models. The methodological procedure considered logarithmic transformation, stationarity assessment, differencing where required, residual diagnostics, information criteria and forecast accuracy indicators. The mathematical formulations of the models were retained to clarify the meaning of the stochastic process, smoothing components, seasonal effects and forecast errors. Findings The results indicate a marked seasonal pattern, with recurrent…"
     },
     {
-      "id": "10.1002/aur.70384",
-      "title": "Psychological and Neurodevelopmental Correlates of Extreme Demand Avoidance in a Clinical Sample, an Exploratory Study",
-      "authors": [
-        "Oliver Lack",
-        "Matthew J. Hollocks",
-        "Gillian Baird",
-        "Ann Ozsivadjian",
-        "Michael Absoud",
-        "Francesca Happé",
-        "Emily Simonoff"
-      ],
-      "journal": "Autism Research",
-      "year": 2026,
-      "published_date": "2026-10-23",
-      "doi": "10.1002/aur.70384",
-      "url": "https://doi.org/10.1002/aur.70384",
-      "neurotype": [
-        "ADHD",
-        "Autism"
-      ],
-      "domains": [
-        "Healthcare",
-        "Mental health"
-      ],
-      "abstract": "ABSTRACT Extreme/pathological demand avoidance (EDA) is a behavioral profile characterized by the avoidance of everyday demands, with significant impact on the individuals and those around them. Little is understood regarding the correlates and drivers of EDA; understanding these better may lead to targeted interventions and support strategies. Cross‐sectional data from parent‐rated measures were analyzed for 63 children referred to a specialist neurodevelopmental clinic in the United Kingdom. The relationship between EDA traits and a number of psychological (intolerance of uncertainty, anxiety, emotional dysregulation [reactivity and dysphoria], cognitive inflexibility, alexithymia [i.e., difficulty identifying emotions]), and neurodevelopmental (autistic and ADHD) traits was tested. No differences in EDA traits were found by diagnostic group (autistic vs. not‐autistic) or gender (male and female). Across the whole sample, EDA traits were negatively correlated with age and positively correlated with emotional dysregulation reactivity, ADHD traits, cognitive inflexibility, intolerance of uncertainty and alexithymia. EDA was not associated with autistic traits or anxiety. Path model…"
-    },
-    {
       "id": "10.1007/s10803-026-07539-2",
       "title": "Correlates of Anxiety in Children and Adults With Moderate to Profound Intellectual Disability",
       "authors": [
@@ -6849,6 +6874,25 @@
       ]
     },
     {
+      "id": "10.1007/s10803-026-07557-0",
+      "title": "Autistic Masking and Mental Health Outcomes in Autistic Women: A Systematic Review (2015–2025)",
+      "authors": [
+        "E. Cuni",
+        "M. Cantero-García"
+      ],
+      "journal": "Journal of Autism and Developmental Disorders",
+      "year": 2026,
+      "published_date": "2026-10-16",
+      "doi": "10.1007/s10803-026-07557-0",
+      "url": "https://doi.org/10.1007/s10803-026-07557-0",
+      "neurotype": [
+        "Autism"
+      ],
+      "domains": [
+        "Mental health"
+      ]
+    },
+    {
       "id": "10.1007/s10803-026-07580-1",
       "title": "Cyber Dependent Crime May Be Predicted by Autism Diagnosis but Not Autistic Traits",
       "authors": [
@@ -6867,25 +6911,6 @@
         "disclosure"
       ],
       "abstract": "Abstract Purpose Previous research has produced mixed findings on the question of whether autism or the degree of autistic traits influence the prevalence of cybercrime. Our objective was to resolve some of these inconsistencies by investigating the relationships between autism diagnosis, autistic traits, advanced computer skills and different types of cybercrime in adults. Methods Autistic ( N = 138) and non-autistic ( N = 206) adults completed (a) the 50-item Autism Spectrum Quotient to assess degree of autistic traits, (b) the Cyber-Dependent Crime Questionnaire and the Cyber Crime Index to measure the prevalence of cyber-dependent and cyber-enabled crime, and (c) the LiES and the BIDR-16 to permit control for any tendency of participants to lie and provide socially desirable responses. Participants who endorsed any engagement in cybercrime also described the activity to ensure that any disclosure of cybercrime was in fact criminal activity. Results Autism diagnosis, but not autistic traits, was a significant predictor of cyber-dependent crime. However, this relationship was not mediated by advanced digital skills or theory of mind. Furthermore, neither autism diagnosis nor auti…"
-    },
-    {
-      "id": "10.1007/s10803-026-07557-0",
-      "title": "Autistic Masking and Mental Health Outcomes in Autistic Women: A Systematic Review (2015–2025)",
-      "authors": [
-        "E. Cuni",
-        "M. Cantero-García"
-      ],
-      "journal": "Journal of Autism and Developmental Disorders",
-      "year": 2026,
-      "published_date": "2026-10-16",
-      "doi": "10.1007/s10803-026-07557-0",
-      "url": "https://doi.org/10.1007/s10803-026-07557-0",
-      "neurotype": [
-        "Autism"
-      ],
-      "domains": [
-        "Mental health"
-      ]
     },
     {
       "id": "10.1007/s10803-026-07581-0",
@@ -8102,140 +8127,6 @@
       ],
       "abstract": "Autism terminology preferences are the subject of considerable debate and various studies, the results of which sometimes conflict. This study examined diversity in terminology preferences in a U.S. sample of 3,181 non-autistic parents and 2,098 autistic people (including 451 autistic parents). The study also examined a particularly wide range of language issues: participants rated terms for autism, possible subgroups within autism, autistic people, autism likelihood, and autistic characteristics. Non-autistic parents’, autistic parents’, and autistic non-parents’ terminology ratings differed, but generally modestly. Using clustering to explore response patterns revealed greater variability. Almost half of the participants were grouped in the Open Cluster, characterised by liking or neutrality towards most terms. Others were grouped in the Identity-First Cluster, characterised by support for identity-first language, strong opposition to terms for possible autism subgroups, and rejection of many pathologising terms. Other participants were in the Person-First Cluster, characterised by support for person-first language, yet still some scepticism towards terms for possible autism subg…",
       "framing": "Neurodiversity-informed"
-    },
-    {
-      "id": "10.1177/13623613261474929",
-      "title": "Age at Autism Diagnosis in the Norwegian Mother, Father, and Child Cohort Study (MoBa): Exploring the Association With Family Well-Being",
-      "authors": [
-        "Bernt Damian Glaser",
-        "Meseret Mamo Bazezew",
-        "Daniela Bragantini",
-        "Laura Elizabeth Hegemann",
-        "Stian Orm",
-        "Morgan James Morgan",
-        "Somer L. Bishop",
-        "Stian Barbo Valand",
-        "Laurie John Hannigan",
-        "Alexandra Havdahl"
-      ],
-      "journal": "Autism",
-      "year": 2026,
-      "published_date": "2026-10-01",
-      "doi": "10.1177/13623613261474929",
-      "url": "https://doi.org/10.1177/13623613261474929",
-      "neurotype": [
-        "Autism"
-      ],
-      "domains": [
-        "Communication",
-        "Healthcare",
-        "Service design"
-      ],
-      "tags": [
-        "access",
-        "communication"
-      ],
-      "abstract": "For many autistic individuals, close family members represent a crucial source of support throughout their lifetime. Early autism diagnosis is thought to benefit both autistic individuals and their family members by facilitating early access to services and information. However, little research has empirically studied the relationship between age at diagnosis and well-being among autistic individuals and their family members. In this study, we examined predictors of age at autism diagnosis and its relationship with family well-being using the population-based Norwegian Mother, Father, and Child Cohort Study (MoBa). We found that the most important factors associated with a later age at diagnosis were fewer social communication difficulties at age three, fewer maternal concerns about development in early childhood, absence of a co-occurring intellectual disability diagnosis, female sex, and having older siblings. While a later age at diagnosis was associated with higher well-being for mothers and children during childhood, it was associated with lower well-being for children during adolescence. All associations were substantially attenuated after adjustment for various clinical, dem…",
-      "framing": "Neurodiversity-informed"
-    },
-    {
-      "id": "10.1177/13623613261476381",
-      "title": "Addressing Common Problems in Autism Research: Cohort Development and Sample Description for a Participatory, Real-World, Longitudinal Study of Outcomes in Autistic Adults",
-      "authors": [
-        "Christina Nicolaidis",
-        "Ian Moura",
-        "Mary Baker-Ericzén",
-        "Mirah Scharer",
-        "Joelle Maslak",
-        "Rachel Kripke-Ludwig",
-        "Willi Horner-Johnson",
-        "Julia Love",
-        "Dora M. Raymaker",
-        "Andrea Joyce",
-        "Shannon des Roches Rosa",
-        "Grace A. Herbert",
-        "Julie Lounds Taylor",
-        "Liu-Qin Yang",
-        "Katherine McDonald",
-        "Zack Siddeek",
-        "Steven K. Kapp",
-        "Emanuel Frowner",
-        "Ivanova Smith",
-        "Anna Furra Wallington",
-        "K. J. Flores",
-        "Noah Kaufman",
-        "Clarissa Kripke",
-        "Joseph Vera",
-        "Vivian D. Grillo",
-        "Finn Gardiner"
-      ],
-      "journal": "Autism",
-      "year": 2026,
-      "published_date": "2026-10-01",
-      "doi": "10.1177/13623613261476381",
-      "url": "https://doi.org/10.1177/13623613261476381",
-      "neurotype": [
-        "Autism"
-      ],
-      "domains": [
-        "Education"
-      ],
-      "tags": [
-        "participatory"
-      ],
-      "abstract": "Adult autism services research is plagued by methodological challenges, including difficulty obtaining representative or heterogeneous samples and a frequent mismatch between experimental methodologies and real-world settings. The Academic Autism Spectrum Partnership in Research and Education (AASPIRE) Outcomes Project used a community-based participatory research (CBPR) approach to (a) create the AASPIRE Measurement Toolkit – a set of self- and caregiver-reported accessible outcome measures to evaluate health and social services and (b) explore factors predicting changes in outcomes. We previously used a CBPR-nested Delphi process to identify high-priority outcomes and adapted or created instruments to measure them. We conducted a longitudinal survey to validate these measures in a pragmatic sample of autistic adults with subcohorts from two health care systems, two disability service systems, and the larger autistic community in the United States. This article (a) describes our study methods and the sample’s baseline characteristics and (b) compares characteristics among participants in the separate subcohorts and sites. We collected baseline data from 870 participants. Follow-up…",
-      "framing": "Neurodiversity-informed"
-    },
-    {
-      "id": "10.1177/13623613261478882",
-      "title": "Challenges in Independent Living for Middle-Aged Autistic Adults in China: A Qualitative Study",
-      "authors": [
-        "Xi Wang",
-        "Lihua Zhou"
-      ],
-      "journal": "Autism",
-      "year": 2026,
-      "published_date": "2026-10-01",
-      "doi": "10.1177/13623613261478882",
-      "url": "https://doi.org/10.1177/13623613261478882",
-      "neurotype": [
-        "Autism"
-      ],
-      "domains": [
-        "Emergency care"
-      ],
-      "tags": [
-        "lived experience"
-      ],
-      "abstract": "As the first cohort of formally diagnosed autistic individuals in China enters later life, the disruption of premature old-age care among middle-aged autistic adults—while they strive for independent living in old age—has emerged as an urgent public health issue. This study employed an exploratory qualitative design. Data collection methods included 34 semi-structured interviews and participant observation. Analysis revealed that premature care disruption unfolds through three sequential stages. First, while families still provided care, three resource deficits undermined independent aging for middle-aged autistic adults: lack of labor insurance, depleted household savings, and reduced care support in single-parent structures. Second, when family care capacity ruptured, reliance on institutional care was accompanied by multiple systemic limitations, including age-based exclusion and services that eroded rather than supported independent living. Third, families explored charitable trusts as an emerging strategy, yet these remained accessible primarily to middle-income households and left critical gaps in legal protection, asset management, and long-term social support. Middle-aged a…",
-      "framing": "Neurodiversity-informed"
-    },
-    {
-      "id": "10.1177/13623613261478883",
-      "title": "“There’s No Greater Feeling”: Empowerment and Achievement Through Neurodivergent Co-Design",
-      "authors": [
-        "Noah Glaser",
-        "Nigel Newbutt"
-      ],
-      "journal": "Autism",
-      "year": 2026,
-      "published_date": "2026-10-01",
-      "doi": "10.1177/13623613261478883",
-      "url": "https://doi.org/10.1177/13623613261478883",
-      "neurotype": [
-        "Autism"
-      ],
-      "domains": [
-        "Communication",
-        "Education",
-        "Employment"
-      ],
-      "tags": [
-        "communication",
-        "lived experience",
-        "participatory"
-      ],
-      "abstract": "Extended reality (XR) technologies, including virtual reality (VR), have long been investigated as tools to support autistic and other neurodivergent individuals, yet much of this work has prioritized researcher-defined outcomes over the lived experiences of neurodivergent users. Participatory and co-design approaches offer a means to address this gap, but limited research documents how neurodivergent adults experience authentic involvement in XR development. This study examines the experiences of neurodivergent co-designers engaged in the collaborative creation of uSucceed, a VR cybersecurity learning environment. Five neurodivergent adults employed as paid members of a university-based development lab participated in semi-structured interviews focused on expectations, learning, design responsibilities, collaboration, and perceived impact. Using a grounded theory approach, analysis involved iterative coding, constant comparison, and axial mapping of relationships among design practices, experiences, and outcomes. Co-designers reported substantial growth in technical skills such as Unity development, C# scripting, debugging, and animation, alongside gains in communication, persiste…"
     },
     {
       "id": "10.1002/aur.70350",
@@ -10991,106 +10882,6 @@
         "Autism"
       ],
       "framing": "Mixed or transitional framing"
-    },
-    {
-      "id": "10.1177/25739581261473460",
-      "title": "Gender Bias in Clinical Diagnosis of Borderline Personality Disorder and Autism Spectrum Disorder: A Retrospective Cohort Study",
-      "authors": [
-        "George Gillett",
-        "Sahiti Ramesh Ganduri",
-        "Amelia Jewell",
-        "Debbie Spain",
-        "Francesca Happé",
-        "Nicoletta Adamo"
-      ],
-      "journal": "Autism in Adulthood",
-      "year": 2026,
-      "published_date": "2026-08-22",
-      "doi": "10.1177/25739581261473460",
-      "url": "https://doi.org/10.1177/25739581261473460",
-      "neurotype": [
-        "Autism"
-      ],
-      "domains": [
-        "Communication",
-        "Healthcare",
-        "Mental health"
-      ],
-      "tags": [
-        "communication"
-      ],
-      "abstract": "Background: Autism spectrum disorder (ASD) and borderline personality disorder (BPD) share overlapping clinical features including social cognitive differences, interpersonal difficulties, emotional dysregulation, and alexithymia. The two conditions show different gender prevalence patterns, and it has been suggested that gender bias may exist in diagnostic patterns of ASD and BPD, with females being preferentially diagnosed with BPD instead of ASD. Methods: In this analysis of real-world clinical records from n = 417,752 adults receiving secondary mental health care, we use natural language processing methodology to assess the subsequent incidence of ASD in cohorts diagnosed with BPD and the incidence of BPD in cohorts diagnosed with ASD. To examine the possibility of gender-based diagnostic bias, we assess for an association between gender and the sequence and timing of diagnoses. Results: Results showed substantial rates of concurrent ASD and BPD; the 5-year cumulative incidence of later ASD diagnosis among people with BPD was 3.02% [95% CI: 2.62, 3.43] and of later BPD diagnosis among people with ASD was 3.84% [3.08, 4.60]. Consistent with predictions of unidirectional gender-b…",
-      "framing": "Medical or diagnostic framing"
-    },
-    {
-      "id": "10.1177/25739581261480482",
-      "title": "The Relationship Between Social Media Use and Self-Esteem in Attention-Deficit Hyperactivity Disorder and Autism: A Scoping Review",
-      "authors": [
-        "Anna O’Leary",
-        "Alice L. Potter",
-        "Kieran Rose",
-        "Georgia Pavlopoulou",
-        "Marc S. Tibber"
-      ],
-      "journal": "Autism in Adulthood",
-      "year": 2026,
-      "published_date": "2026-08-22",
-      "doi": "10.1177/25739581261480482",
-      "url": "https://doi.org/10.1177/25739581261480482",
-      "neurotype": [
-        "ADHD",
-        "Autism"
-      ],
-      "domains": [
-        "Mental health"
-      ],
-      "tags": [
-        "lived experience"
-      ],
-      "abstract": "Background: There is growing interest in the role of social media (SM) in the mental health (MH) and well-being of neurodivergent people, with evidence of both potential harms and benefits to engagement. Here, we undertook a scoping review to explore existing research into links between SM use and self-esteem in Autistic people and/or people with ADHD, with a focus on potential commonalities and differences in experiences. Method: We conducted a systematic search of four electronic databases. Two of us screened and coded records independently and conducted a narrative synthesis. We registered the protocol on the Open Science Framework (doi: 10.17605/OSF.IO/T5ZHG ) and followed PRISMA-ScR guidelines throughout. Results: We identified 16 reports, based on 16 studies, that met inclusion criteria. Eleven focused on children/adolescents, and five on adults. Five focused on autism, 10 on ADHD, and 1 on both. Studies of people with ADHD focused largely on addictive/problematic SM use and cyberbullying, whereas studies of Autistic people focused on cyberbullying and online connection/community. Cyberbullying and problematic use were associated with lower self-esteem, whereas online communi…",
-      "framing": "Neurodiversity-informed"
-    },
-    {
-      "id": "10.1007/s40489-026-00587-5",
-      "title": "Systematic Review of Emerging Technologies Used to Support Autistic Adults’ Transition to and Integration in the Workplace",
-      "authors": [
-        "Aricia Chuai",
-        "Delia DD Kan",
-        "Edwin Chng"
-      ],
-      "journal": "Review Journal of Autism and Developmental Disorders",
-      "year": 2026,
-      "published_date": "2026-08-22",
-      "doi": "10.1007/s40489-026-00587-5",
-      "url": "https://doi.org/10.1007/s40489-026-00587-5",
-      "neurotype": [
-        "Autism"
-      ],
-      "domains": [
-        "Employment"
-      ],
-      "framing": "Neurodiversity-informed"
-    },
-    {
-      "id": "10.1080/20473869.2026.2699876",
-      "title": "The impact of individualized shadow teacher support in inclusive preschool education on multi-domain development in children with autism: a quasi-experimental study",
-      "authors": [
-        "Pu Guo",
-        "Zeyu Wang",
-        "Mengli Zhuang"
-      ],
-      "journal": "International Journal of Developmental Disabilities",
-      "year": 2026,
-      "published_date": "2026-08-22",
-      "doi": "10.1080/20473869.2026.2699876",
-      "url": "https://doi.org/10.1080/20473869.2026.2699876",
-      "neurotype": [
-        "Autism"
-      ],
-      "domains": [
-        "Education"
-      ],
-      "framing": "Person-first language used"
     }
   ]
 }
