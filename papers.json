@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T13:25:57Z",
+  "generated_at": "2026-12-28T16:45:58Z",
   "source_summary": "Updated daily from Crossref using a journal watchlist plus person-focused filters, plus optional cross-domain keyword queries",
   "schema_version": "1.0",
   "papers": [
@@ -3904,6 +3904,41 @@
       ]
     },
     {
+      "id": "10.1177/13623613261498478",
+      "title": "Everyday Sensory Experiences of Autistic University Students in Australia: An Experience Sampling Approach",
+      "authors": [
+        "Patrick Dwyer",
+        "Laura T. Broadbent",
+        "Max Bower",
+        "Sarah Curtis",
+        "Caden Hariz",
+        "Keira Plozza",
+        "Elizabeth Briese",
+        "Katy Unwin"
+      ],
+      "journal": "Autism",
+      "year": 2026,
+      "published_date": "2026-11-16",
+      "doi": "10.1177/13623613261498478",
+      "url": "https://doi.org/10.1177/13623613261498478",
+      "neurotype": [
+        "Autism"
+      ],
+      "domains": [
+        "Education",
+        "Mental health",
+        "Sensory environment",
+        "Service design"
+      ],
+      "tags": [
+        "access",
+        "lived experience",
+        "sensory"
+      ],
+      "abstract": "Sensory differences and discomfort are significant on-campus barriers for many autistic postsecondary students, but we know relatively little about what makes sensory environments accessible or inaccessible for autistic students. In this study, 19 autistic university students in Australia answered experience sampling questions thrice daily for 2 weeks. Quantitative sensory comfort ratings were significantly poorer when participants reported states of greater anxiety, irritability, emotional reactivity and exhaustion. Participants also reported more quantitative sensory discomfort when open-ended answers described feeling tired/exhausted, anxious or stressed/overwhelmed, rather than feeling relaxed/good. Our study cannot resolve the causality of these relationships. Notably, however, between-person trait differences in anxiety, irritability and exhaustion were not statistically related to sensory comfort. Qualitative-quantitative triangulation suggested that participants experienced less sensory comfort: in open-access spaces (notably, on campus, travelling and shopping) compared to closed-access spaces (notably, at home); to high-intensity (e.g., loud) than low-intensity (e.g., qui…",
+      "framing": "Neurodiversity-informed"
+    },
+    {
       "id": "10.1177/13623613261500528",
       "title": "Data Sharing in Autism Research: Case Studies From the United States and the United Kingdom and Recommendations for Practice",
       "authors": [
@@ -3946,41 +3981,6 @@
         "participatory"
       ],
       "abstract": "Data sharing has become common in Autism research. In the context of a history of eugenics, additional risks are present, including re-identification, misinterpretation and deficit-framing of Autism. We, a group of community members and researchers, aimed to (a) describe our ‘opt-in’ data-sharing approach in two Community-Based Participatory Research studies based in the United States (AASPIRE Outcomes Project) and the United Kingdom (Autism from Menstruation to Menopause; AM2M), (b) report on how many people opted to data share and (c) co-develop recommendations for ethical data sharing in Autism research. In the AASPIRE Outcomes Project, 680 of 870 (78.2%) participants opted to share quantitative survey data, with no differences by demographic, disability, or health characteristics. In AM2M, 36 of 100 (36.0%) participants opted to share longitudinal qualitative data, with significant variation when controlling for family-wise error rate by menopause status ( p = .007). We provide recommendations for ethical data sharing in Autism research, directed at governments, policy makers, research funders, data repositories, ethics boards and researchers. We favour approaches that centre a…"
-    },
-    {
-      "id": "10.1177/13623613261498478",
-      "title": "Everyday Sensory Experiences of Autistic University Students in Australia: An Experience Sampling Approach",
-      "authors": [
-        "Patrick Dwyer",
-        "Laura T. Broadbent",
-        "Max Bower",
-        "Sarah Curtis",
-        "Caden Hariz",
-        "Keira Plozza",
-        "Elizabeth Briese",
-        "Katy Unwin"
-      ],
-      "journal": "Autism",
-      "year": 2026,
-      "published_date": "2026-11-16",
-      "doi": "10.1177/13623613261498478",
-      "url": "https://doi.org/10.1177/13623613261498478",
-      "neurotype": [
-        "Autism"
-      ],
-      "domains": [
-        "Education",
-        "Mental health",
-        "Sensory environment",
-        "Service design"
-      ],
-      "tags": [
-        "access",
-        "lived experience",
-        "sensory"
-      ],
-      "abstract": "Sensory differences and discomfort are significant on-campus barriers for many autistic postsecondary students, but we know relatively little about what makes sensory environments accessible or inaccessible for autistic students. In this study, 19 autistic university students in Australia answered experience sampling questions thrice daily for 2 weeks. Quantitative sensory comfort ratings were significantly poorer when participants reported states of greater anxiety, irritability, emotional reactivity and exhaustion. Participants also reported more quantitative sensory discomfort when open-ended answers described feeling tired/exhausted, anxious or stressed/overwhelmed, rather than feeling relaxed/good. Our study cannot resolve the causality of these relationships. Notably, however, between-person trait differences in anxiety, irritability and exhaustion were not statistically related to sensory comfort. Qualitative-quantitative triangulation suggested that participants experienced less sensory comfort: in open-access spaces (notably, on campus, travelling and shopping) compared to closed-access spaces (notably, at home); to high-intensity (e.g., loud) than low-intensity (e.g., qui…",
-      "framing": "Neurodiversity-informed"
     },
     {
       "id": "10.1177/13623613261502235",
@@ -7187,6 +7187,25 @@
       ]
     },
     {
+      "id": "10.1007/s10803-026-07557-0",
+      "title": "Autistic Masking and Mental Health Outcomes in Autistic Women: A Systematic Review (2015–2025)",
+      "authors": [
+        "E. Cuni",
+        "M. Cantero-García"
+      ],
+      "journal": "Journal of Autism and Developmental Disorders",
+      "year": 2026,
+      "published_date": "2026-10-16",
+      "doi": "10.1007/s10803-026-07557-0",
+      "url": "https://doi.org/10.1007/s10803-026-07557-0",
+      "neurotype": [
+        "Autism"
+      ],
+      "domains": [
+        "Mental health"
+      ]
+    },
+    {
       "id": "10.1007/s10803-026-07580-1",
       "title": "Cyber Dependent Crime May Be Predicted by Autism Diagnosis but Not Autistic Traits",
       "authors": [
@@ -7205,25 +7224,6 @@
         "disclosure"
       ],
       "abstract": "Abstract Purpose Previous research has produced mixed findings on the question of whether autism or the degree of autistic traits influence the prevalence of cybercrime. Our objective was to resolve some of these inconsistencies by investigating the relationships between autism diagnosis, autistic traits, advanced computer skills and different types of cybercrime in adults. Methods Autistic ( N = 138) and non-autistic ( N = 206) adults completed (a) the 50-item Autism Spectrum Quotient to assess degree of autistic traits, (b) the Cyber-Dependent Crime Questionnaire and the Cyber Crime Index to measure the prevalence of cyber-dependent and cyber-enabled crime, and (c) the LiES and the BIDR-16 to permit control for any tendency of participants to lie and provide socially desirable responses. Participants who endorsed any engagement in cybercrime also described the activity to ensure that any disclosure of cybercrime was in fact criminal activity. Results Autism diagnosis, but not autistic traits, was a significant predictor of cyber-dependent crime. However, this relationship was not mediated by advanced digital skills or theory of mind. Furthermore, neither autism diagnosis nor auti…"
-    },
-    {
-      "id": "10.1007/s10803-026-07557-0",
-      "title": "Autistic Masking and Mental Health Outcomes in Autistic Women: A Systematic Review (2015–2025)",
-      "authors": [
-        "E. Cuni",
-        "M. Cantero-García"
-      ],
-      "journal": "Journal of Autism and Developmental Disorders",
-      "year": 2026,
-      "published_date": "2026-10-16",
-      "doi": "10.1007/s10803-026-07557-0",
-      "url": "https://doi.org/10.1007/s10803-026-07557-0",
-      "neurotype": [
-        "Autism"
-      ],
-      "domains": [
-        "Mental health"
-      ]
     },
     {
       "id": "10.1007/s10803-026-07581-0",
@@ -9619,6 +9619,25 @@
       "framing": "Neurodiversity-informed"
     },
     {
+      "id": "10.1108/aia-01-2026-0006",
+      "title": "Diagnostic stability of autism spectrum disorder across the lifespan: systematic review and meta-analysis",
+      "authors": [
+        "Ola Khalid Alsalmi",
+        "Ruth D. Taylor",
+        "Steven Jones"
+      ],
+      "journal": "Advances in Autism",
+      "year": 2026,
+      "published_date": "2026-09-14",
+      "doi": "10.1108/aia-01-2026-0006",
+      "url": "https://doi.org/10.1108/aia-01-2026-0006",
+      "neurotype": [
+        "Autism"
+      ],
+      "abstract": "Purpose Autism spectrum disorder (ASD) is a neurodevelopmental disorder with highly variable presentation, developmental trajectories and outcomes. While traditionally considered a lifelong condition, recent evidence suggests that the diagnostic status may evolve over time in certain individuals. The aim of this systematic review with meta-analysis is to investigate long-term stability of ASD diagnosis at different developmental periods, considering the impact of diagnostic instruments, duration of follow-up and characteristics of individuals. Design/methodology/approach A systematic search following PRISMA 2020 guidelines using MEDLINE, PsycINFO and CINAHL. Studies included were longitudinal in design, published from 2014, with a follow-up period of 24 months or longer and had defined diagnostic criteria applied at both baseline and follow-up. Nine eligible studies (n = 4,436) were identified, and the pooled estimates of diagnostic stability were derived from the fixed- and random-effects models. Subgroup analyses assessed differences by follow-up, approach to diagnosis and age at diagnosis to age at follow-up. Findings Diagnostic stability estimates varied widely, with a pooled p…",
+      "framing": "Medical or diagnostic framing"
+    },
+    {
       "id": "10.1108/aia-06-2026-0082",
       "title": "Co-existing autism and personality disorder needs in adult inpatient services: prevalence and demographic profiling",
       "authors": [
@@ -9645,25 +9664,6 @@
         "access"
       ],
       "abstract": "Purpose Evidence suggests a complex relationship between autism and personality disorder, including overlap and co-occurrence of symptomology and aetiology. Yet, missed and misdiagnosis remain key challenges, particularly within secure care. This study aims to profile those with and without co-existing autism and personality disorder diagnoses, for the purpose of identifying potential disparities in care and ensuring access to holistic care pathways and better outcomes. Design/methodology/approach A retrospective file review of data was conducted to ascertain the prevalence of autism and personality disorder diagnoses, independently and concurrently, in 226 service users admitted to inpatient mental health services. Findings Overall, 9.7% of participants were autistic with a co-occurring personality disorder diagnosis. Participants more commonly had a personality disorder diagnosis without autism (29.2%), autism without a personality disorder diagnosis (16.4%), or neither diagnosis (44.7%). Gender was predictive of diagnostic group, with females more commonly having a personality disorder diagnosis (65.2% vs 20.1%) or co-existing diagnoses (15.2% vs 7.8%). Males were more commonly…"
-    },
-    {
-      "id": "10.1108/aia-01-2026-0006",
-      "title": "Diagnostic stability of autism spectrum disorder across the lifespan: systematic review and meta-analysis",
-      "authors": [
-        "Ola Khalid Alsalmi",
-        "Ruth D. Taylor",
-        "Steven Jones"
-      ],
-      "journal": "Advances in Autism",
-      "year": 2026,
-      "published_date": "2026-09-14",
-      "doi": "10.1108/aia-01-2026-0006",
-      "url": "https://doi.org/10.1108/aia-01-2026-0006",
-      "neurotype": [
-        "Autism"
-      ],
-      "abstract": "Purpose Autism spectrum disorder (ASD) is a neurodevelopmental disorder with highly variable presentation, developmental trajectories and outcomes. While traditionally considered a lifelong condition, recent evidence suggests that the diagnostic status may evolve over time in certain individuals. The aim of this systematic review with meta-analysis is to investigate long-term stability of ASD diagnosis at different developmental periods, considering the impact of diagnostic instruments, duration of follow-up and characteristics of individuals. Design/methodology/approach A systematic search following PRISMA 2020 guidelines using MEDLINE, PsycINFO and CINAHL. Studies included were longitudinal in design, published from 2014, with a follow-up period of 24 months or longer and had defined diagnostic criteria applied at both baseline and follow-up. Nine eligible studies (n = 4,436) were identified, and the pooled estimates of diagnostic stability were derived from the fixed- and random-effects models. Subgroup analyses assessed differences by follow-up, approach to diagnosis and age at diagnosis to age at follow-up. Findings Diagnostic stability estimates varied widely, with a pooled p…",
-      "framing": "Medical or diagnostic framing"
     },
     {
       "id": "10.1007/s10803-026-07489-9",
@@ -10499,96 +10499,6 @@
         "lived experience"
       ],
       "abstract": "Purpose This study aims to explore how autistic masking may be identifiable within routinely generated professional assessment narratives. While research on camouflaging has relied largely on interviews and retrospective self-report, educational and clinical assessments generate extensive narrative documentation describing pupils’ functioning across contexts. The paper advances the argument that practitioner-generated assessment narratives constitute an under-recognised form of naturally occurring qualitative data capable of illuminating masking-related processes in real-world developmental contexts. Design/methodology/approach This study adopts a conceptual and practice-informed methodological perspective drawing on three sources: existing research on autistic masking, qualitative traditions concerned with naturally occurring documentary data and practitioner-informed insights from applied educational assessment contexts. Three adapted and anonymised excerpts from routine assessment documentation are presented solely to illustrate how the proposed framework may operate in practice. The examples were reviewed with a second practitioner to consider plausible alternative interpretati…"
-    },
-    {
-      "id": "10.1007/s10803-026-07507-w",
-      "title": "Developing an Inventory of Workplace Stress Coping Strategies Among Autistic Adults: A Grounded Delphi Study",
-      "authors": [
-        "Kerstin Erdal",
-        "Marina Kröger",
-        "Johanna Finnemann"
-      ],
-      "journal": "Journal of Autism and Developmental Disorders",
-      "year": 2026,
-      "published_date": "2026-08-29",
-      "doi": "10.1007/s10803-026-07507-w",
-      "url": "https://doi.org/10.1007/s10803-026-07507-w",
-      "neurotype": [
-        "Autism"
-      ],
-      "domains": [
-        "Employment",
-        "Mental health",
-        "Quality of life"
-      ],
-      "tags": [
-        "lived experience",
-        "participatory"
-      ],
-      "abstract": "Abstract Background Stress levels are often elevated among autistic people, a pattern that also extends to the workplace. Effective coping strategies can reduce the negative impact of stress on work retention and overall wellbeing. However, the unique coping strategies of autistic people might not be represented in available inventories used for assessing coping styles such as the Brief COPE. Objective The aim of this study is to capture coping strategies applied by autistic adults at work and develop a pilot version of a coping inventory. Methods In a participatory, grounded Delphi method study we assessed coping strategies connected to work stress among autistic adults. Both quantitative (Brief COPE) and qualitative feedback of five autistic individuals and six professionals working with autistic employees was analyzed and continuously fed back in an iterative process. Results Autistic participants and professionals described 21 categories of stress management strategies for autistic employees that we clustered into the domains autism-specific coping strategies and the two existing Brief COPE domains emotion-oriented strategies and problem-oriented strategies. Conclusions This fi…",
-      "framing": "Neurodiversity-informed"
-    },
-    {
-      "id": "10.1007/s10803-026-07510-1",
-      "title": "Association of Parenting Stress and Family Management With Emotional and Behavioral Problems in Children With Autism Spectrum Disorders: A Latent Profile Analysis",
-      "authors": [
-        "Bin Ma",
-        "Jingyi Wang",
-        "Mengyuan Zhang",
-        "Yue Hou",
-        "Ou Chen"
-      ],
-      "journal": "Journal of Autism and Developmental Disorders",
-      "year": 2026,
-      "published_date": "2026-08-29",
-      "doi": "10.1007/s10803-026-07510-1",
-      "url": "https://doi.org/10.1007/s10803-026-07510-1",
-      "neurotype": [
-        "Autism"
-      ],
-      "domains": [
-        "Mental health"
-      ],
-      "framing": "Person-first language used"
-    },
-    {
-      "id": "10.1007/s10803-026-07513-y",
-      "title": "Cognitive Predictors of Early Algebra Performance in Students With and Without Autism",
-      "authors": [
-        "Irene Polo-Blanco",
-        "Demetra Pitta-Pantazi",
-        "Juncal Goñi-Cervera",
-        "Maria Chimoni"
-      ],
-      "journal": "Journal of Autism and Developmental Disorders",
-      "year": 2026,
-      "published_date": "2026-08-29",
-      "doi": "10.1007/s10803-026-07513-y",
-      "url": "https://doi.org/10.1007/s10803-026-07513-y",
-      "neurotype": [
-        "Autism"
-      ],
-      "abstract": "Abstract Purpose Students with autism spectrum disorder (ASD) are increasingly included in mainstream classrooms; however, little is known about how they approach early algebra tasks. This study investigates how different cognitive abilities support early algebraic thinking in students with and without ASD, focusing on performance in a figural pattern generalization task. Methods The sample comprised 52 children aged 6 to 12 years (26 with ASD and 26 without ASD), all without intellectual disabilities. Participants were assessed on working memory, processing speed, spatial reasoning, verbal reasoning, fluid reasoning, theory of mind, and mathematical age, which reflects early arithmetical ability relative to age-based expectations. Regression analyses were conducted to identify cognitive predictors of early algebra performance in each group. Results For students without ASD, fluid reasoning and mathematical age were significant predictors of performance. In contrast, for students with ASD, spatial reasoning and theory of mind emerged as significant predictors. These findings indicate distinct cognitive pathways underlying early algebraic thinking across groups. Conclusion The resul…",
-      "framing": "Mixed or transitional framing"
-    },
-    {
-      "id": "10.1177/10870547261483441",
-      "title": "Associations Between ADHD Symptoms and Diagnosis Across the Preschool Period",
-      "authors": [
-        "Julia S. Feldman",
-        "Arianna Schiff",
-        "Oliver Lindhiem",
-        "Heather M. Joseph"
-      ],
-      "journal": "Journal of Attention Disorders",
-      "year": 2026,
-      "published_date": "2026-08-29",
-      "doi": "10.1177/10870547261483441",
-      "url": "https://doi.org/10.1177/10870547261483441",
-      "neurotype": [
-        "ADHD"
-      ],
-      "abstract": "Objective: The purpose of the study was to examine which attention-deficit/hyperactivity disorder (ADHD) symptoms at ages 3 to 5 are most strongly associated with an ADHD diagnosis in a large dataset of preschoolers across the United States. Methods: Data were drawn from the Environmental Influences on Child Health Outcomes (ECHO) Program, a large national dataset in the United States. Children were included if their caregiver(s) completed at least one of five measures that assessed ADHD symptoms at age 3 ( N = 1,430), 4 ( N = 1,453), and/or 5 ( N = 2,029) years. ADHD diagnosis was determined by medical record and/or caregiver report. A series of logistic regression models were conducted with each symptom included as the independent variable and ADHD diagnosis as the dependent variable. Bootstrapped 99% confidence intervals of odds ratios were compared across symptoms. Next, age and interactions between age and symptoms were added to each logistic regression model. Results: All 10 symptoms assessed were significantly associated with an ADHD diagnosis. Being “on the go” and interrupts or intrudes were most strongly associated with a diagnosis. Associations between symptoms and diagn…"
     }
   ]
 }
