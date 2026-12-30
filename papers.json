@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T15:07:59Z",
+  "generated_at": "2026-12-30T14:26:57Z",
   "source_summary": "Updated daily from Crossref using a journal watchlist plus person-focused filters, plus optional cross-domain keyword queries",
   "schema_version": "1.0",
   "papers": [
@@ -55,32 +55,28 @@
       "abstract": "Objective: This study aims to investigate the relationship between children’s multilingualism, immigration background, and their attention difficulties, as well as the prevalence of ADHD diagnoses. Methods: Questionnaire data on 70,102 children from the Norwegian Mother, Father and Child Cohort Study (MoBa), including parental ratings of attention difficulties (Child Behavior Checklist, Parent/Teacher Rating Scale for Disruptive Behavior Disorders) and multilingual language use, was linked with registry data from the Norwegian Patient Registry concerning ADHD diagnoses. Results: Our findings indicate that multilingual children exhibited higher ratings of attention difficulties compared to their monolingual peers. However, the prevalence of ADHD diagnoses did not show significant differences based on multilingualism or parental language background. Nevertheless, there are indications that children with mothers from North Africa, the Middle East, Southeast Asia, East Asia, and Oceania may be at risk of being underdiagnosed for ADHD in Norway. In addition, girls whose mothers spoke a native language other than Norwegian were diagnosed with ADHD significantly later than girls with nati…"
     },
     {
-      "id": "10.1177/10870547261483443",
-      "title": "Barriers Associated With the Implementation of Homework in Behavioral Parent Training Among Parents With ADHD Symptoms",
+      "id": "10.1177/13623613261518360",
+      "title": "Prescription Patterns of Leucovorin and Co-Occurring Conditions Among Autistic Children in 2015–2023: A Retrospective Study Using the MarketScan Database",
       "authors": [
-        "Lauren M. Friedman",
-        "Gabrielle Fabrikant-Abzug",
-        "Lindsay C. Chromik"
+        "Joo-Young Byun",
+        "Ursulla Frempong",
+        "Li Wang",
+        "Chan Shen"
       ],
-      "journal": "Journal of Attention Disorders",
-      "year": 2027,
-      "published_date": "2027-01-01",
-      "doi": "10.1177/10870547261483443",
-      "url": "https://doi.org/10.1177/10870547261483443",
+      "journal": "Autism",
+      "year": 2026,
+      "published_date": "2026-12-30",
+      "doi": "10.1177/13623613261518360",
+      "url": "https://doi.org/10.1177/13623613261518360",
       "neurotype": [
-        "ADHD"
+        "ADHD",
+        "Autism"
       ],
       "domains": [
-        "Communication",
-        "Service design"
+        "Mental health"
       ],
-      "tags": [
-        "access",
-        "communication",
-        "lived experience",
-        "service improvement"
-      ],
-      "abstract": "Purpose: Behavioral Parent Training (BPT) is a front-line intervention for childhood ADHD, yet its effectiveness is reduced in families where parents also experience ADHD. Prior research suggests this attenuation stems from reduced BPT skill use among parents with ADHD symptoms. Beyond simply recognizing its occurrence, identifying the factors that contribute to poor skill use is essential for enhancing BPT effectiveness among parents with ADHD symptoms. The current study is the first, to our knowledge, to qualitatively examine barriers to BPT skill use in multiplex ADHD families. Methods: Parents with ADHD symptoms who recently completed a BPT program ( n = 16) and BPT clinicians ( n = 4) participated in focus groups or interviews. Qualitative data were analyzed to identify common and impairing barriers to consistent skill implementation at home. Results: Four primary themes emerged: (a) executive functioning and ADHD symptoms; (b) intervention fit (e.g., fast pace, poor skill understanding); (c) emotion regulation and motivation; and (d) child and family factors (e.g., multiple children, family communication). Conclusions: Findings highlight the unique cognitive, emotional, and c…"
+      "abstract": "Leucovorin use among autistic children is expected to increase following 2025 U.S. Food and Drug Administration (FDA) approval initiation for cerebral folate deficiency. We aimed to characterize preapproval leucovorin use patterns and co-occurring conditions, providing benchmark statistics for future research. Reviewing 2015–2023 MarketScan, a large-scale U.S. health insurance claims database, autistic children were identified and their co-occurring conditions were compared between those with and without leucovorin prescription. Leucovorin prescription (Leuco-Rx) patterns and drug costs were summarized. Among 283,858 autistic children, 1,425 (0.5%) received leucovorin. The most prevalent co-occurring condition was attention-deficit/hyperactivity disorder (ADHD/ADD) (34.0% for leucovorin users vs. 39.7% for nonusers, p &lt; .001), followed by anxiety disorders (28.5% vs. 29.2%, p = .562). Seizure/epilepsy was 3.3 times more prevalent among leucovorin users (18.5% vs. 5.6%, p &lt; .001), and sleep disorder, motor delay, obsessive-compulsive disorder, and intellectual disability were approximately twice as common (all p &lt; .001). The median number of Leuco-Rxs per person was 5, with…",
+      "framing": "Neurodiversity-informed"
     },
     {
       "id": "10.1177/13623613261519212",
@@ -1608,27 +1604,6 @@
       "abstract": "Strengths-based autism research has called for greater use of positive psychology approaches, including the Character Strengths (CS) framework, to understand individual differences. However, the use of standardised CS assessments remains limited. This study explored the feasibility of the Values in Action Youth (VIA-Y) survey for assessing CS in autistic youths using a multi-informant approach (self, parent/carer and professional reports). Cognitive interviews were conducted with 13 autistic youths (12–15 years), 15 parents/carers and 11 professionals supporting autistic youths (8–15 years) in the United Kingdom. Responses were coded for alignment with the intended item meaning and requested clarifications alongside conventional content analysis of contextual factors influencing strengths expression. Overall, participants found the VIA-Y accessible, as approximately 50% of items were completed without assistance by each participant group. For measurement revision, participants highlighted the need to reduce abstract language used to improve clarity, and the need for items to have greater context specificity, as individual differences in social, cognitive, sensory and mental health…"
     },
     {
-      "id": "10.1080/20473869.2026.2770850",
-      "title": "The impact of restructured picture book-based intervention on emotional competence in autistic children",
-      "authors": [
-        "Jiahe Li",
-        "Kelan Qiu",
-        "Xu Liu",
-        "Liao Xu",
-        "Yi Chen",
-        "Jing Zhao"
-      ],
-      "journal": "International Journal of Developmental Disabilities",
-      "year": 2026,
-      "published_date": "2026-12-06",
-      "doi": "10.1080/20473869.2026.2770850",
-      "url": "https://doi.org/10.1080/20473869.2026.2770850",
-      "neurotype": [
-        "Autism"
-      ],
-      "framing": "Neurodiversity-informed"
-    },
-    {
       "id": "10.1080/20473869.2026.2768286",
       "title": "Serum zonulin, occludin, and vitamin D levels in children with autism spectrum disorder: associations with clinical severity and repetitive behaviors",
       "authors": [
@@ -1649,6 +1624,27 @@
         "Healthcare"
       ],
       "framing": "Mixed or transitional framing"
+    },
+    {
+      "id": "10.1080/20473869.2026.2770850",
+      "title": "The impact of restructured picture book-based intervention on emotional competence in autistic children",
+      "authors": [
+        "Jiahe Li",
+        "Kelan Qiu",
+        "Xu Liu",
+        "Liao Xu",
+        "Yi Chen",
+        "Jing Zhao"
+      ],
+      "journal": "International Journal of Developmental Disabilities",
+      "year": 2026,
+      "published_date": "2026-12-06",
+      "doi": "10.1080/20473869.2026.2770850",
+      "url": "https://doi.org/10.1080/20473869.2026.2770850",
+      "neurotype": [
+        "Autism"
+      ],
+      "framing": "Neurodiversity-informed"
     },
     {
       "id": "10.1002/aur.70379",
@@ -7301,25 +7297,6 @@
       ]
     },
     {
-      "id": "10.1007/s10803-026-07557-0",
-      "title": "Autistic Masking and Mental Health Outcomes in Autistic Women: A Systematic Review (2015–2025)",
-      "authors": [
-        "E. Cuni",
-        "M. Cantero-García"
-      ],
-      "journal": "Journal of Autism and Developmental Disorders",
-      "year": 2026,
-      "published_date": "2026-10-16",
-      "doi": "10.1007/s10803-026-07557-0",
-      "url": "https://doi.org/10.1007/s10803-026-07557-0",
-      "neurotype": [
-        "Autism"
-      ],
-      "domains": [
-        "Mental health"
-      ]
-    },
-    {
       "id": "10.1007/s10803-026-07580-1",
       "title": "Cyber Dependent Crime May Be Predicted by Autism Diagnosis but Not Autistic Traits",
       "authors": [
@@ -7338,6 +7315,25 @@
         "disclosure"
       ],
       "abstract": "Abstract Purpose Previous research has produced mixed findings on the question of whether autism or the degree of autistic traits influence the prevalence of cybercrime. Our objective was to resolve some of these inconsistencies by investigating the relationships between autism diagnosis, autistic traits, advanced computer skills and different types of cybercrime in adults. Methods Autistic ( N = 138) and non-autistic ( N = 206) adults completed (a) the 50-item Autism Spectrum Quotient to assess degree of autistic traits, (b) the Cyber-Dependent Crime Questionnaire and the Cyber Crime Index to measure the prevalence of cyber-dependent and cyber-enabled crime, and (c) the LiES and the BIDR-16 to permit control for any tendency of participants to lie and provide socially desirable responses. Participants who endorsed any engagement in cybercrime also described the activity to ensure that any disclosure of cybercrime was in fact criminal activity. Results Autism diagnosis, but not autistic traits, was a significant predictor of cyber-dependent crime. However, this relationship was not mediated by advanced digital skills or theory of mind. Furthermore, neither autism diagnosis nor auti…"
+    },
+    {
+      "id": "10.1007/s10803-026-07557-0",
+      "title": "Autistic Masking and Mental Health Outcomes in Autistic Women: A Systematic Review (2015–2025)",
+      "authors": [
+        "E. Cuni",
+        "M. Cantero-García"
+      ],
+      "journal": "Journal of Autism and Developmental Disorders",
+      "year": 2026,
+      "published_date": "2026-10-16",
+      "doi": "10.1007/s10803-026-07557-0",
+      "url": "https://doi.org/10.1007/s10803-026-07557-0",
+      "neurotype": [
+        "Autism"
+      ],
+      "domains": [
+        "Mental health"
+      ]
     },
     {
       "id": "10.1007/s10803-026-07581-0",
@@ -9733,25 +9729,6 @@
       "framing": "Neurodiversity-informed"
     },
     {
-      "id": "10.1108/aia-01-2026-0006",
-      "title": "Diagnostic stability of autism spectrum disorder across the lifespan: systematic review and meta-analysis",
-      "authors": [
-        "Ola Khalid Alsalmi",
-        "Ruth D. Taylor",
-        "Steven Jones"
-      ],
-      "journal": "Advances in Autism",
-      "year": 2026,
-      "published_date": "2026-09-14",
-      "doi": "10.1108/aia-01-2026-0006",
-      "url": "https://doi.org/10.1108/aia-01-2026-0006",
-      "neurotype": [
-        "Autism"
-      ],
-      "abstract": "Purpose Autism spectrum disorder (ASD) is a neurodevelopmental disorder with highly variable presentation, developmental trajectories and outcomes. While traditionally considered a lifelong condition, recent evidence suggests that the diagnostic status may evolve over time in certain individuals. The aim of this systematic review with meta-analysis is to investigate long-term stability of ASD diagnosis at different developmental periods, considering the impact of diagnostic instruments, duration of follow-up and characteristics of individuals. Design/methodology/approach A systematic search following PRISMA 2020 guidelines using MEDLINE, PsycINFO and CINAHL. Studies included were longitudinal in design, published from 2014, with a follow-up period of 24 months or longer and had defined diagnostic criteria applied at both baseline and follow-up. Nine eligible studies (n = 4,436) were identified, and the pooled estimates of diagnostic stability were derived from the fixed- and random-effects models. Subgroup analyses assessed differences by follow-up, approach to diagnosis and age at diagnosis to age at follow-up. Findings Diagnostic stability estimates varied widely, with a pooled p…",
-      "framing": "Medical or diagnostic framing"
-    },
-    {
       "id": "10.1108/aia-06-2026-0082",
       "title": "Co-existing autism and personality disorder needs in adult inpatient services: prevalence and demographic profiling",
       "authors": [
@@ -9778,6 +9755,25 @@
         "access"
       ],
       "abstract": "Purpose Evidence suggests a complex relationship between autism and personality disorder, including overlap and co-occurrence of symptomology and aetiology. Yet, missed and misdiagnosis remain key challenges, particularly within secure care. This study aims to profile those with and without co-existing autism and personality disorder diagnoses, for the purpose of identifying potential disparities in care and ensuring access to holistic care pathways and better outcomes. Design/methodology/approach A retrospective file review of data was conducted to ascertain the prevalence of autism and personality disorder diagnoses, independently and concurrently, in 226 service users admitted to inpatient mental health services. Findings Overall, 9.7% of participants were autistic with a co-occurring personality disorder diagnosis. Participants more commonly had a personality disorder diagnosis without autism (29.2%), autism without a personality disorder diagnosis (16.4%), or neither diagnosis (44.7%). Gender was predictive of diagnostic group, with females more commonly having a personality disorder diagnosis (65.2% vs 20.1%) or co-existing diagnoses (15.2% vs 7.8%). Males were more commonly…"
+    },
+    {
+      "id": "10.1108/aia-01-2026-0006",
+      "title": "Diagnostic stability of autism spectrum disorder across the lifespan: systematic review and meta-analysis",
+      "authors": [
+        "Ola Khalid Alsalmi",
+        "Ruth D. Taylor",
+        "Steven Jones"
+      ],
+      "journal": "Advances in Autism",
+      "year": 2026,
+      "published_date": "2026-09-14",
+      "doi": "10.1108/aia-01-2026-0006",
+      "url": "https://doi.org/10.1108/aia-01-2026-0006",
+      "neurotype": [
+        "Autism"
+      ],
+      "abstract": "Purpose Autism spectrum disorder (ASD) is a neurodevelopmental disorder with highly variable presentation, developmental trajectories and outcomes. While traditionally considered a lifelong condition, recent evidence suggests that the diagnostic status may evolve over time in certain individuals. The aim of this systematic review with meta-analysis is to investigate long-term stability of ASD diagnosis at different developmental periods, considering the impact of diagnostic instruments, duration of follow-up and characteristics of individuals. Design/methodology/approach A systematic search following PRISMA 2020 guidelines using MEDLINE, PsycINFO and CINAHL. Studies included were longitudinal in design, published from 2014, with a follow-up period of 24 months or longer and had defined diagnostic criteria applied at both baseline and follow-up. Nine eligible studies (n = 4,436) were identified, and the pooled estimates of diagnostic stability were derived from the fixed- and random-effects models. Subgroup analyses assessed differences by follow-up, approach to diagnosis and age at diagnosis to age at follow-up. Findings Diagnostic stability estimates varied widely, with a pooled p…",
+      "framing": "Medical or diagnostic framing"
     },
     {
       "id": "10.1007/s10803-026-07489-9",
