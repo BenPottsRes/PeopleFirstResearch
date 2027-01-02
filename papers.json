@@ -1,8 +1,207 @@
 {
-  "generated_at": "2027-01-01T15:01:08Z",
+  "generated_at": "2027-01-02T13:48:31Z",
   "source_summary": "Updated daily from Crossref using a journal watchlist plus person-focused filters, plus optional cross-domain keyword queries",
   "schema_version": "1.0",
   "papers": [
+    {
+      "id": "10.1177/10870547261494970",
+      "title": "Training Physicians to Prevent Diversion of Stimulant Medication for Attention-Deficit/Hyperactivity Disorder: A Cluster-Randomized Controlled Trial in Pediatric Primary Care",
+      "authors": [
+        "Brooke S. G. Molina",
+        "Heidi L. Kipp",
+        "Sarah L. Pedersen",
+        "David J. Kolko",
+        "Rachel A. Lindstrom",
+        "Daniel J. Bauer",
+        "Andrea L. Howard",
+        "Heather M. Joseph"
+      ],
+      "journal": "Journal of Attention Disorders",
+      "year": 2027,
+      "published_date": "2027-02-01",
+      "doi": "10.1177/10870547261494970",
+      "url": "https://doi.org/10.1177/10870547261494970",
+      "neurotype": [
+        "ADHD"
+      ],
+      "domains": [
+        "Healthcare"
+      ],
+      "abstract": "Objectives Evidence-based methods to deter the misuse of stimulant medications for attention-deficit/hyperactivity disorder (ADHD) are lacking. Diversion is the most common means by which stimulants are obtained for non-medical use and prevention should begin early. The current study is the first randomized controlled trial testing whether brief training of pediatricians in Stimulant Diversion Prevention (SDP) can reduce diversion by their adolescent patients with ADHD. Methods A cluster-randomized controlled trial was conducted across seven pediatric practices in the U.S. (ClinicalTrials.gov NCT03080259). A detailed description of the study protocol is provided as well as results for pre-registered primary and secondary outcomes. Results Thirty-two prescribing providers, 357 adolescent patients, and one parent or guardian for each patient participated. Three practices were randomly assigned to training, and four waves of electronic surveys were administered to all participants (at baseline and 6-, 12-, and 18-months post-training) with high retention (e.g., 89%–97% of providers, 92%–96% of patients). Methods for recruitment and retention and provider and staff training were succes…"
+    },
+    {
+      "id": "10.1177/10870547261492120",
+      "title": "Extended-Release Guanfacine Hydrochloride is Safe and Effective as Mono- and Adjunctive Therapy in Children and Adolescents with ADHD: A Naturalistic, Multi-Center, Patient-Reported Outcome Measures–Based Study",
+      "authors": [
+        "Meryem Ozlem Kutuk",
+        "Ali Evren Tufan",
+        "Fethiye Kilicaslan",
+        "Neslihan Tastepe",
+        "Yasemin Imrek",
+        "Oznur Adiguzel Akman",
+        "Sevay Alsen Guney",
+        "Huseyin Burak Baykara",
+        "Fadime Bayraktar",
+        "Aynur Akay Pekcanlar",
+        "Gulenay Korkmaz",
+        "Seda Ozcan",
+        "Nazlı Burcu Ozbaran",
+        "Gülen Guler Aksu",
+        "Fevziye Toros",
+        "Aylin Deniz Uzun Cakir",
+        "Burak Cakir",
+        "Merve Koksal",
+        "Hansa Betul Oz",
+        "Aziz Kara",
+        "Yekta Ozkan",
+        "Cagla Celikkol Sadic",
+        "Hacer Gizem Gercek",
+        "Berna Polat Tuysuz",
+        "Ayse Nur Kilic Guder",
+        "Caner Mutlu",
+        "Safak Eray Camli",
+        "Serkan Turan",
+        "Bedia Sultan Onal",
+        "Gulsum Yitik Tonkaz",
+        "Cansu Cobanoglu Osmanli",
+        "Berkan Sahin",
+        "Hatice Unver",
+        "Ugur Tekeoglu",
+        "Yuksel Sumeyra Naralan",
+        "Bürge Kabukcu Basay",
+        "Omer Basay",
+        "Ahmet Buber",
+        "Muhammed Furkan Tanir",
+        "Ahmet Sefa Gumussoy",
+        "Irem Damla Cimen",
+        "Ozlem Yildiz Gundogdu",
+        "Esen Yildirim Demirdogen",
+        "Abdullah Bozkurt",
+        "Mehmet Akif Akinci",
+        "Burcin Seyda Buran",
+        "Gonca Ozyurt",
+        "Veysel Ozdag",
+        "Nilfer Sahin",
+        "Duygu Karagoz",
+        "Bahadir Turan",
+        "Esra Hosoglu",
+        "Ifakat Sule Korkmaz",
+        "Yagmur Gunduz Cilci",
+        "Erman Esnafoglu",
+        "Esra Nazli Ikiz",
+        "Fatma Subasi Turgut",
+        "Masum Ozturk",
+        "Hakan Kayis",
+        "Fatma Benk Durmus",
+        "Semiha Comertoglu Arslan",
+        "Hatice Altun",
+        "Hakan Ogutlu",
+        "Sibelnur Avcil",
+        "Berrin Bilgic",
+        "Mustafa Dincer",
+        "Neslisah Gur Kurcaloglu",
+        "Leyla Bozatli",
+        "Hasan Cem Aykutlu",
+        "Gunay Budagova",
+        "Cilem Bilginer",
+        "Mehmet Akif Cansiz",
+        "Hasan Kandemir",
+        "Cem Gokcen",
+        "Neslihan Inal",
+        "Eyup Sabri Ercan"
+      ],
+      "journal": "Journal of Attention Disorders",
+      "year": 2027,
+      "published_date": "2027-02-01",
+      "doi": "10.1177/10870547261492120",
+      "url": "https://doi.org/10.1177/10870547261492120",
+      "neurotype": [
+        "ADHD"
+      ],
+      "domains": [
+        "Healthcare"
+      ],
+      "abstract": "Aims: Attention-deficit hyperactivity disorder (ADHD) is characterized by impairing and age-inappropriate inattention, hyperactivity, and impulsivity. Extended-release guanfacine hydrochloride (GXR) is a selective α2A-adrenergic agonist approved as mono- and adjunctive therapy to psychostimulant medications for ADHD. This multicenter retrospective study aimed to assess patients with ADHD initiating treatment with GXR as mono- and adjunctive therapy in a non-Western, real-world clinical setting. Methods: The study was designed as a naturalistic, Patient-Reported Outcome Measures (PROMs)-based, clinic-based, multi-center study; thirty-two child and adolescent psychiatry clinics from 26 cities located in seven geographical regions of Türkiye were included. Clinicians evaluated ADHD symptom severity at baseline and at the end of the 6th month with Clinical Global Impressions (CGI)-Severity, Improvement, and Adverse Effect scales while parents evaluated symptoms with the DSM-IV-Based Screening Scale for Disruptive Behavior Disorders. Adverse effects after GXR treatment were determined from patient records. Dose equivalents for stimulants, antidepressants, antipsychotics, and mood stabil…"
+    },
+    {
+      "id": "10.1177/10870547261493758",
+      "title": "The Effect of Stimulant Medications on Symptom and Treatment Outcomes in Adults With Comorbid Attention-Deficit/Hyperactivity and Substance Use Disorder: A Systematic Review and Meta-Analysis",
+      "authors": [
+        "Madeline B. Benz",
+        "Katherine Rieke",
+        "Yuliia Sereda",
+        "Htun Ja Mai",
+        "James L. Rudolph",
+        "Rachel E. Dew",
+        "Jennifer M. Primack",
+        "John E. McGeary",
+        "Taylor Rickard",
+        "Thomas A. Trikalinos",
+        "Eric Jutkowitz"
+      ],
+      "journal": "Journal of Attention Disorders",
+      "year": 2027,
+      "published_date": "2027-02-01",
+      "doi": "10.1177/10870547261493758",
+      "url": "https://doi.org/10.1177/10870547261493758",
+      "neurotype": [
+        "ADHD"
+      ],
+      "abstract": "Objective Symptoms of Attention-Deficit/Hyperactivity Disorder (ADHD) are increasingly recognized among adults and frequently co-occur with substance use disorders (SUD). Changing guidelines and complexity of treatment merit a review of approaches for managing this diagnostic overlap among adults. Methods We conducted a systematic review for randomized controlled trials (RCT) and nonrandomized comparative studies (NRCS) focused on the benefits and harms of non-stimulant/nonpharmacological ADHD treatment compared to psychostimulant medications for those with comorbid ADHD and SUD by searching: Medline (via PubMed), Embase, and PsycINFO from inception to December 14, 2023, the Cochrane library from inception to January 30, 2024, and ClinicalTrials.gov from inception to February 23, 2024. After screening, evidence from eligible studies was qualitatively and quantitatively synthesized by a multidisciplinary team of researchers and clinicians. Results Of 6,419 unique records screened, six RCTs and one NRCS were eligible for review, analyzing a total of N = 662 people. There was no evidence of differences in ADHD treatment adherence, substance use, SUD symptom change, or substance abstin…"
+    },
+    {
+      "id": "10.1177/10870547261483444",
+      "title": "Clinically Meaningful Within-Patient Change in Core Attention-Deficit/Hyperactivity Disorder Symptoms in Children and Adolescents Treated With Centanafadine: Results From Two Phase 3 Randomized Clinical Trials",
+      "authors": [
+        "Caroline L. Ward",
+        "Dorothee Oberdhan",
+        "Na Jin",
+        "Taisa Skubiak",
+        "Judy van Stralen",
+        "Gregory W. Mattingly",
+        "Ann C. Childress"
+      ],
+      "journal": "Journal of Attention Disorders",
+      "year": 2027,
+      "published_date": "2027-02-01",
+      "doi": "10.1177/10870547261483444",
+      "url": "https://doi.org/10.1177/10870547261483444",
+      "neurotype": [
+        "ADHD"
+      ],
+      "domains": [
+        "Healthcare"
+      ],
+      "abstract": "Background: Attention-deficit/hyperactivity disorder (ADHD) is characterized by core symptoms of inattention, hyperactivity, and impulsivity that are persistent and can interfere with daily functioning. Centanafadine is a norepinephrine, dopamine, and serotonin reuptake inhibitor (NDSRI) and cental nervous symstem simulant recently FDA approved for the treatment of ADHD in both adult and pediatric patients. This secondary analysis explores the efficacy of centanafadine for the treatment of ADHD core symptoms as measured by the clinical scales, Conners 3–Parent Short and Conners 3–Self-Report Short, in a children and adolescents over 6 weeks of treatment. Methods: Two phase 3, multicenter, randomized, double-blind, placebo-controlled trials were conducted in the United States and Canada (children: NCT05428033; adolescents: NCT05257265).This analysis included children (6–12 years) or adolescents (13–17 years) with a primary diagnosis of ADHD randomized (1:1:1) to receive once-daily extended-release high-dose centanafadine, low-dose centanafadine, or placebo for 6 weeks without initial titration. Secondary outcomes presented here include the change from baseline in Conners 3–Parent Sh…"
+    },
+    {
+      "id": "10.1177/10870547261483457",
+      "title": "Electroencephalographic Signatures of Methylphenidate in ADHD: A Systematic Review and 10 Recommendations for Future Research",
+      "authors": [
+        "Declan M. Quinn",
+        "Clodagh Earley",
+        "Iulia-Mara Scarlat",
+        "Robert Whelan",
+        "Jane McGrath"
+      ],
+      "journal": "Journal of Attention Disorders",
+      "year": 2027,
+      "published_date": "2027-02-01",
+      "doi": "10.1177/10870547261483457",
+      "url": "https://doi.org/10.1177/10870547261483457",
+      "neurotype": [
+        "ADHD"
+      ],
+      "domains": [
+        "Communication",
+        "Sensory environment"
+      ],
+      "tags": [
+        "communication",
+        "sensory"
+      ],
+      "abstract": "Objective: Methylphenidate is the first-line treatment for ADHD, yet its neurocognitive mechanisms remain incompletely understood. Electroencephalography (EEG) has been used to examine methylphenidate’s effects on brain function and has been proposed as a potential tool for monitoring treatment response. This systematic review addressed whether EEG can (a) clarify methylphenidate’s neurocognitive mechanisms and (b) serve as a biomarker of treatment response. Methods: A PRISMA-compliant systematic review (PROSPERO: CRD42024538039) searched six databases for English-language studies published after 1994. Included studies involved individuals with ADHD, used within-subject designs with acute methylphenidate administration, and collected resting-state or task-based EEG. Assessment of study quality and risk of bias assessment was conducted. Results: Forty-four studies were included. The most consistent finding was an increase in P3 amplitude following methylphenidate administration, observed in eleven of twenty P3 studies. In contrast, there was little evidence to support effects on early sensory processing, movement planning or response monitoring event-related potentials. Findings fro…"
+    },
     {
       "id": "10.1177/10870547261489132",
       "title": "Integrating Behavioral Sleep Medicine with Behavioral Parent Training for Preschool ADHD: Stakeholder Insights for an Early Childhood Intervention",
@@ -25,6 +224,28 @@
         "lived experience"
       ],
       "abstract": "Objectives: Behavioral Parenting Training (BPT), the gold-standard treatment for preschool attention-deficit/hyperactivity disorder (ADHD), does not consistently improve core symptoms of inattention and hyperactivity/impulsivity. Pairing BPT with complementary preventative therapies targeting biological mechanisms, such as sleep dysregulation, may improve treatment outcomes. This qualitative study with key stakeholders aims to inform the development of parent-based interventions that incorporate behavioral sleep medicine (BSM) strategies to improve ADHD-related outcomes in preschoolers. Method: Three stakeholder groups participated in two rounds of semi-structured focus group sessions: parents/caregivers of preschoolers with elevated ADHD symptoms ( n = 8), pediatricians ( n = 9), and pediatric behavioral health providers ( n = 6). Each session included a review of a potential integrated BPT-BSM treatment. Participants provided iterative feedback on its helpfulness, appeal, and accessibility and recommended changes. Group session transcripts were coded and thematically analyzed using inductive and deductive approaches. Results: Dominant themes across stakeholders concerned treatmen…"
+    },
+    {
+      "id": "10.1002/aur.70410",
+      "title": "Longitudinal Adaptive Behavior Differences and the Unique Predictive Role of Emotional Empathy in Autistic Versus Non‐Autistic Employees",
+      "authors": [
+        "Yael Lousky",
+        "Efrat Selanikyo",
+        "Esther Ben‐Itzchak"
+      ],
+      "journal": "Autism Research",
+      "year": 2027,
+      "published_date": "2027-01-01",
+      "doi": "10.1002/aur.70410",
+      "url": "https://doi.org/10.1002/aur.70410",
+      "neurotype": [
+        "Autism"
+      ],
+      "domains": [
+        "Employment"
+      ],
+      "abstract": "ABSTRACT Adaptive behavior is a central predictor of adult independence and employment outcomes among autistic individuals, yet longitudinal comparisons with non‐autistic peers in real‐world vocational settings remain scarce. This longitudinal study examined adaptive behavior trajectories over 2 years of vocational military service among autistic young adults participating in the Ro'im Rachok Program (RRP), compared with non‐autistic peers serving in the same technological units, and explored predictors of adaptive functioning. Participants included 46 autistic and 41 non‐autistic young adults. Adaptive behavior was assessed using the Adaptive Behavior Assessment System–II (ABAS‐II) at three time points: upon unit integration, after 1 year, and after 2 years of vocational service. Cognitive ability, autism characteristics, and empathy were assessed at baseline. Group differences and longitudinal changes were analyzed using repeated‐measures MANOVA, Bayesian analyses, and hierarchical regression models. Across all time points, autistic participants demonstrated adaptive behavior within the normative range but were significantly lower than non‐autistic peers in the conceptual, social…",
+      "framing": "Neurodiversity-informed"
     },
     {
       "id": "10.1177/13623613261518716",
@@ -5266,28 +5487,6 @@
       ]
     },
     {
-      "id": "10.1007/s10803-026-07362-9",
-      "title": "Relative Impact of Family Processes and Child and Systemic Factors on Behavioral and Academic Outcomes for Autistic Children in Mainstream Education",
-      "authors": [
-        "Billy Fitzgerald",
-        "Christopher McCusker",
-        "Maria Dempsey",
-        "Audrey Dunn Galvin"
-      ],
-      "journal": "Journal of Autism and Developmental Disorders",
-      "year": 2026,
-      "published_date": "2026-11-01",
-      "doi": "10.1007/s10803-026-07362-9",
-      "url": "https://doi.org/10.1007/s10803-026-07362-9",
-      "neurotype": [
-        "Autism"
-      ],
-      "domains": [
-        "Education"
-      ],
-      "framing": "Neurodiversity-informed"
-    },
-    {
       "id": "10.1177/13623613261493269",
       "title": "“It Is Awful for Your Morale”: A Need for Person-Centered Approaches to Speech-Language Services for Autistic Young Adults",
       "authors": [
@@ -5595,79 +5794,6 @@
         "communication"
       ],
       "abstract": "Telemedicine is reshaping how early autism detection can be delivered, particularly in resource-limited settings. Yet, most existing tele-assessment tools were developed in Western contexts, limiting their cultural applicability. To address this gap, we evaluated the Social Communication Scale (SCS), a brief video-based tool, for telemedicine-supported screening in Chinese toddlers. A total of 170 Chinese toddlers aged 16 to 30 months were recruited. Parent–child interaction videos were recorded at home and subsequently coded using the SCS scheme. Autism likelihood (Elevated vs. Low) was defined using the Autism Diagnostic Observation Schedule, Second Edition (ADOS-2) classifications. Reliability and validity were evaluated. Screening accuracy was evaluated using total-score cutoff, logistic regression, and Random Forest (RF) models. The SCS demonstrated good inter-rater reliability (intraclass correlation coefficient [ICC] = 0.87) and moderate convergent validity with ADOS-2 and parent-reported measures of socialization and communication. Both logistic regression and RF outperformed the total-score approach, with RF yielding more balanced performance across metrics. Including demo…"
-    },
-    {
-      "id": "10.1177/13623613261481552",
-      "title": "Minimal Clinically Important Difference on the Social Responsiveness Scale in Autistic Children Aged 4 to 10 Years",
-      "authors": [
-        "Hangyu Tan",
-        "Lingli Zhang",
-        "Zhenzhen Xie",
-        "Luan Chen",
-        "Wenjun Xu",
-        "Wei Zhou",
-        "Tai Ren",
-        "Fei Li"
-      ],
-      "journal": "Autism",
-      "year": 2026,
-      "published_date": "2026-11-01",
-      "doi": "10.1177/13623613261481552",
-      "url": "https://doi.org/10.1177/13623613261481552",
-      "neurotype": [
-        "Autism"
-      ],
-      "domains": [
-        "Healthcare"
-      ],
-      "abstract": "The Social Responsiveness Scale (SRS) is widely used in autism clinical trials to assess treatment effects on core symptoms. However, its minimal clinically important difference (MCID) remains undefined, limiting meaningful interpretation of treatment efficacy. This study pooled data from four clinical trials (542 observations from 319 autistic children, aged 4–10 years) to estimate an anchor-based MCID. Using the Clinical Global Impression-Improvement (CGI-I) scale as an anchor, we employed linear mixed-effects models to estimate MCID, defined as the between-group difference between participants reporting minimal improvement versus no change. We tested interactions among baseline SRS score and clinical characteristics. To complement the anchor-based approach, we also incorporated distribution-based MCID estimates using data from 1,405 autistic children (aged 4–10 years) drawn from an autism registry. We found that MCID depended on baseline SRS score, described by the formula MCID = 10.33 − 0.18 × (baseline SRS score). This translates to MCIDs of 5.87 and 9.47 for baseline SRS scores of 90 and 110, respectively. No significant interactions were found with sex, age, or co-occurring…",
-      "framing": "Neurodiversity-informed"
-    },
-    {
-      "id": "10.1177/13623613261478886",
-      "title": "Building Teacher Capacity for Inclusive Practice With Autistic Pupils: A Mixed-Methods Study of Self-Efficacy, Training, Attitudes, and School Context",
-      "authors": [
-        "Anna Cook",
-        "Alice Boddy"
-      ],
-      "journal": "Autism",
-      "year": 2026,
-      "published_date": "2026-11-01",
-      "doi": "10.1177/13623613261478886",
-      "url": "https://doi.org/10.1177/13623613261478886",
-      "neurotype": [
-        "Autism"
-      ],
-      "domains": [
-        "Education"
-      ],
-      "abstract": "Autistic pupils in mainstream secondary schools often experience unmet needs, yet limited research has examined the combined influence of multiple theoretically relevant predictors of teachers’ self-efficacy and intentions to implement inclusive practice for autistic pupils. This mixed-methods study surveyed 126 staff from six secondary schools, assessing autism-specific training, perceived inclusiveness of the school environment, experience with autistic pupils, neurodiversity-affirming attitudes, personal connection to autism, and staff role. Teacher self-efficacy and intentions for inclusive practice were measured using adapted scales, and hierarchical multiple regression identified significant predictors. Autism-specific training, perceived quality of the inclusive environment, years of experience with autistic pupils, classroom teacher role, and neurodiversity-affirming attitudes predicted higher self-efficacy. Together, these explained 42.1% of the variance. Intentions for inclusive practice were predicted by neurodiversity-affirming attitudes and training, explaining 27.5% of the variance. Thematic analysis of open-text responses revealed practical adjustments including clea…"
-    },
-    {
-      "id": "10.1177/13623613261478892",
-      "title": "Oscillatory Traveling Waves During Visual Entrainment in Autistic and Non-Autistic Adults",
-      "authors": [
-        "Andrea Alamia",
-        "Jakob C. B. Schwenk",
-        "Johan Wagemans",
-        "Laurie-Anne Sapey-Triomphe"
-      ],
-      "journal": "Autism",
-      "year": 2026,
-      "published_date": "2026-11-01",
-      "doi": "10.1177/13623613261478892",
-      "url": "https://doi.org/10.1177/13623613261478892",
-      "neurotype": [
-        "Autism"
-      ],
-      "domains": [
-        "Sensory environment"
-      ],
-      "tags": [
-        "sensory"
-      ],
-      "abstract": "Neural oscillations and traveling waves play a crucial role in cognition. In scalp electroencephalography (EEG), waves typically travel along the anterior-posterior axis: forward waves (occipital-to-frontal) predominate during sensory stimulation, while backward waves (frontal-to-occipital) emerge during rest and top-down modulation. Within the predictive coding framework, backward waves reflect predictive signals, whereas forward waves convey sensory processes and prediction errors. In this study, we investigated traveling wave dynamics during a visual entrainment task in non-autistic and autistic adults. Our results show an increase in backward waves during rhythmic visual stimulation in the non-autistic group, consistent with enhanced top-down predictions. Notably, we observed the opposite pattern in the autism group, characterized by a pronounced increase in forward waves at the entrained frequency (ω 2 = 0.132). These results align with predictive coding accounts of autistic perception, which hypothesize a difference in balance between predictions and sensory evidence. Specifically, an increase in forward waves may reflect a bias toward sensory signaling over predictive feedba…",
-      "framing": "Neurodiversity-informed"
     },
     {
       "id": "10.1080/20473869.2026.2754948",
@@ -6520,32 +6646,6 @@
       "framing": "Mixed or transitional framing"
     },
     {
-      "id": "10.1177/10870547261494970",
-      "title": "Training Physicians to Prevent Diversion of Stimulant Medication for Attention-Deficit/Hyperactivity Disorder: A Cluster-Randomized Controlled Trial in Pediatric Primary Care",
-      "authors": [
-        "Brooke S. G. Molina",
-        "Heidi L. Kipp",
-        "Sarah L. Pedersen",
-        "David J. Kolko",
-        "Rachel A. Lindstrom",
-        "Daniel J. Bauer",
-        "Andrea L. Howard",
-        "Heather M. Joseph"
-      ],
-      "journal": "Journal of Attention Disorders",
-      "year": 2026,
-      "published_date": "2026-10-26",
-      "doi": "10.1177/10870547261494970",
-      "url": "https://doi.org/10.1177/10870547261494970",
-      "neurotype": [
-        "ADHD"
-      ],
-      "domains": [
-        "Healthcare"
-      ],
-      "abstract": "Objectives Evidence-based methods to deter the misuse of stimulant medications for attention-deficit/hyperactivity disorder (ADHD) are lacking. Diversion is the most common means by which stimulants are obtained for non-medical use and prevention should begin early. The current study is the first randomized controlled trial testing whether brief training of pediatricians in Stimulant Diversion Prevention (SDP) can reduce diversion by their adolescent patients with ADHD. Methods A cluster-randomized controlled trial was conducted across seven pediatric practices in the U.S. (ClinicalTrials.gov NCT03080259). A detailed description of the study protocol is provided as well as results for pre-registered primary and secondary outcomes. Results Thirty-two prescribing providers, 357 adolescent patients, and one parent or guardian for each patient participated. Three practices were randomly assigned to training, and four waves of electronic surveys were administered to all participants (at baseline and 6-, 12-, and 18-months post-training) with high retention (e.g., 89%–97% of providers, 92%–96% of patients). Methods for recruitment and retention and provider and staff training were succes…"
-    },
-    {
       "id": "10.1177/10883576261493051",
       "title": "Relationship Between Self-Determination and Academic Achievement for Autistic High School Students",
       "authors": [
@@ -7265,100 +7365,6 @@
       "abstract": "Individuals with developmental disabilities often struggle to learn hygiene skills, which can lower their quality of life. Video prompting (VP) is an evidence-based practice used to teach skills to individuals with disabilities. This article extends the current literature on VP interventions by focusing on teaching hygiene skills. It investigates the efficacy, social validity, and level of independence of using VP via a multiple-baseline across behaviors research design. Three junior high school–age participants with developmental disabilities were given a VP intervention on an iPad to improve hygiene skills. Skills taught included teeth brushing, teeth flossing, face washing, and eye makeup application. All three participants reached and maintained mastery of each target skill. Social validity data indicated that using VP interventions was socially acceptable. Not every participant was able to access the VP intervention independently. VP is a viable intervention to teach hygiene skills to individuals with developmental disabilities."
     },
     {
-      "id": "10.1177/10870547261492120",
-      "title": "Extended-Release Guanfacine Hydrochloride is Safe and Effective as Mono- and Adjunctive Therapy in Children and Adolescents with ADHD: A Naturalistic, Multi-Center, Patient-Reported Outcome Measures–Based Study",
-      "authors": [
-        "Meryem Ozlem Kutuk",
-        "Ali Evren Tufan",
-        "Fethiye Kilicaslan",
-        "Neslihan Tastepe",
-        "Yasemin Imrek",
-        "Oznur Adiguzel Akman",
-        "Sevay Alsen Guney",
-        "Huseyin Burak Baykara",
-        "Fadime Bayraktar",
-        "Aynur Akay Pekcanlar",
-        "Gulenay Korkmaz",
-        "Seda Ozcan",
-        "Nazlı Burcu Ozbaran",
-        "Gülen Guler Aksu",
-        "Fevziye Toros",
-        "Aylin Deniz Uzun Cakir",
-        "Burak Cakir",
-        "Merve Koksal",
-        "Hansa Betul Oz",
-        "Aziz Kara",
-        "Yekta Ozkan",
-        "Cagla Celikkol Sadic",
-        "Hacer Gizem Gercek",
-        "Berna Polat Tuysuz",
-        "Ayse Nur Kilic Guder",
-        "Caner Mutlu",
-        "Safak Eray Camli",
-        "Serkan Turan",
-        "Bedia Sultan Onal",
-        "Gulsum Yitik Tonkaz",
-        "Cansu Cobanoglu Osmanli",
-        "Berkan Sahin",
-        "Hatice Unver",
-        "Ugur Tekeoglu",
-        "Yuksel Sumeyra Naralan",
-        "Bürge Kabukcu Basay",
-        "Omer Basay",
-        "Ahmet Buber",
-        "Muhammed Furkan Tanir",
-        "Ahmet Sefa Gumussoy",
-        "Irem Damla Cimen",
-        "Ozlem Yildiz Gundogdu",
-        "Esen Yildirim Demirdogen",
-        "Abdullah Bozkurt",
-        "Mehmet Akif Akinci",
-        "Burcin Seyda Buran",
-        "Gonca Ozyurt",
-        "Veysel Ozdag",
-        "Nilfer Sahin",
-        "Duygu Karagoz",
-        "Bahadir Turan",
-        "Esra Hosoglu",
-        "Ifakat Sule Korkmaz",
-        "Yagmur Gunduz Cilci",
-        "Erman Esnafoglu",
-        "Esra Nazli Ikiz",
-        "Fatma Subasi Turgut",
-        "Masum Ozturk",
-        "Hakan Kayis",
-        "Fatma Benk Durmus",
-        "Semiha Comertoglu Arslan",
-        "Hatice Altun",
-        "Hakan Ogutlu",
-        "Sibelnur Avcil",
-        "Berrin Bilgic",
-        "Mustafa Dincer",
-        "Neslisah Gur Kurcaloglu",
-        "Leyla Bozatli",
-        "Hasan Cem Aykutlu",
-        "Gunay Budagova",
-        "Cilem Bilginer",
-        "Mehmet Akif Cansiz",
-        "Hasan Kandemir",
-        "Cem Gokcen",
-        "Neslihan Inal",
-        "Eyup Sabri Ercan"
-      ],
-      "journal": "Journal of Attention Disorders",
-      "year": 2026,
-      "published_date": "2026-10-17",
-      "doi": "10.1177/10870547261492120",
-      "url": "https://doi.org/10.1177/10870547261492120",
-      "neurotype": [
-        "ADHD"
-      ],
-      "domains": [
-        "Healthcare"
-      ],
-      "abstract": "Aims: Attention-deficit hyperactivity disorder (ADHD) is characterized by impairing and age-inappropriate inattention, hyperactivity, and impulsivity. Extended-release guanfacine hydrochloride (GXR) is a selective α2A-adrenergic agonist approved as mono- and adjunctive therapy to psychostimulant medications for ADHD. This multicenter retrospective study aimed to assess patients with ADHD initiating treatment with GXR as mono- and adjunctive therapy in a non-Western, real-world clinical setting. Methods: The study was designed as a naturalistic, Patient-Reported Outcome Measures (PROMs)-based, clinic-based, multi-center study; thirty-two child and adolescent psychiatry clinics from 26 cities located in seven geographical regions of Türkiye were included. Clinicians evaluated ADHD symptom severity at baseline and at the end of the 6th month with Clinical Global Impressions (CGI)-Severity, Improvement, and Adverse Effect scales while parents evaluated symptoms with the DSM-IV-Based Screening Scale for Disruptive Behavior Disorders. Adverse effects after GXR treatment were determined from patient records. Dose equivalents for stimulants, antidepressants, antipsychotics, and mood stabil…"
-    },
-    {
       "id": "10.1007/s10803-026-07567-y",
       "title": "Development of Number Sense in Preschoolers With Autism and its Relation to Approximate Number System Acuity",
       "authors": [
@@ -7372,6 +7378,25 @@
       "url": "https://doi.org/10.1007/s10803-026-07567-y",
       "neurotype": [
         "Autism"
+      ]
+    },
+    {
+      "id": "10.1007/s10803-026-07557-0",
+      "title": "Autistic Masking and Mental Health Outcomes in Autistic Women: A Systematic Review (2015–2025)",
+      "authors": [
+        "E. Cuni",
+        "M. Cantero-García"
+      ],
+      "journal": "Journal of Autism and Developmental Disorders",
+      "year": 2026,
+      "published_date": "2026-10-16",
+      "doi": "10.1007/s10803-026-07557-0",
+      "url": "https://doi.org/10.1007/s10803-026-07557-0",
+      "neurotype": [
+        "Autism"
+      ],
+      "domains": [
+        "Mental health"
       ]
     },
     {
@@ -7393,25 +7418,6 @@
         "disclosure"
       ],
       "abstract": "Abstract Purpose Previous research has produced mixed findings on the question of whether autism or the degree of autistic traits influence the prevalence of cybercrime. Our objective was to resolve some of these inconsistencies by investigating the relationships between autism diagnosis, autistic traits, advanced computer skills and different types of cybercrime in adults. Methods Autistic ( N = 138) and non-autistic ( N = 206) adults completed (a) the 50-item Autism Spectrum Quotient to assess degree of autistic traits, (b) the Cyber-Dependent Crime Questionnaire and the Cyber Crime Index to measure the prevalence of cyber-dependent and cyber-enabled crime, and (c) the LiES and the BIDR-16 to permit control for any tendency of participants to lie and provide socially desirable responses. Participants who endorsed any engagement in cybercrime also described the activity to ensure that any disclosure of cybercrime was in fact criminal activity. Results Autism diagnosis, but not autistic traits, was a significant predictor of cyber-dependent crime. However, this relationship was not mediated by advanced digital skills or theory of mind. Furthermore, neither autism diagnosis nor auti…"
-    },
-    {
-      "id": "10.1007/s10803-026-07557-0",
-      "title": "Autistic Masking and Mental Health Outcomes in Autistic Women: A Systematic Review (2015–2025)",
-      "authors": [
-        "E. Cuni",
-        "M. Cantero-García"
-      ],
-      "journal": "Journal of Autism and Developmental Disorders",
-      "year": 2026,
-      "published_date": "2026-10-16",
-      "doi": "10.1007/s10803-026-07557-0",
-      "url": "https://doi.org/10.1007/s10803-026-07557-0",
-      "neurotype": [
-        "Autism"
-      ],
-      "domains": [
-        "Mental health"
-      ]
     },
     {
       "id": "10.1007/s10803-026-07581-0",
@@ -7685,32 +7691,6 @@
       ],
       "abstract": "Purpose Autistic people experience academic, vocational, social, lifestyle and independence barriers. Understanding how these barriers differ across demographic groups is essential for designing targeted supports and interventions. This study aims to investigate the influence of age and gender on the types and frequency of barriers reported by autistic individuals. Design/methodology/approach Survey data were collected from 158 autistic participants, who reported on 40 barriers across three domains: academic and career challenges, social interactions and relationships and lifestyle and independence. A 2 × 5 independent measures factorial ANOVA was conducted to examine the effects of gender, age and their interaction on the number of barriers reported within each domain. Findings No significant differences were found in the number of barriers endorsed based on gender, age or their interaction for academic and career domain barriers. However, significant main effects of gender were identified for social and lifestyle barriers, with females reporting more barriers than males in both domains (social: p = 0.035; lifestyle: p = 0.002). Barrier frequencies by gender and age group were als…",
       "framing": "Neurodiversity-informed"
-    },
-    {
-      "id": "10.1177/10870547261493758",
-      "title": "The Effect of Stimulant Medications on Symptom and Treatment Outcomes in Adults With Comorbid Attention-Deficit/Hyperactivity and Substance Use Disorder: A Systematic Review and Meta-Analysis",
-      "authors": [
-        "Madeline B. Benz",
-        "Katherine Rieke",
-        "Yuliia Sereda",
-        "Htun Ja Mai",
-        "James L. Rudolph",
-        "Rachel E. Dew",
-        "Jennifer M. Primack",
-        "John E. McGeary",
-        "Taylor Rickard",
-        "Thomas A. Trikalinos",
-        "Eric Jutkowitz"
-      ],
-      "journal": "Journal of Attention Disorders",
-      "year": 2026,
-      "published_date": "2026-10-14",
-      "doi": "10.1177/10870547261493758",
-      "url": "https://doi.org/10.1177/10870547261493758",
-      "neurotype": [
-        "ADHD"
-      ],
-      "abstract": "Objective Symptoms of Attention-Deficit/Hyperactivity Disorder (ADHD) are increasingly recognized among adults and frequently co-occur with substance use disorders (SUD). Changing guidelines and complexity of treatment merit a review of approaches for managing this diagnostic overlap among adults. Methods We conducted a systematic review for randomized controlled trials (RCT) and nonrandomized comparative studies (NRCS) focused on the benefits and harms of non-stimulant/nonpharmacological ADHD treatment compared to psychostimulant medications for those with comorbid ADHD and SUD by searching: Medline (via PubMed), Embase, and PsycINFO from inception to December 14, 2023, the Cochrane library from inception to January 30, 2024, and ClinicalTrials.gov from inception to February 23, 2024. After screening, evidence from eligible studies was qualitatively and quantitatively synthesized by a multidisciplinary team of researchers and clinicians. Results Of 6,419 unique records screened, six RCTs and one NRCS were eligible for review, analyzing a total of N = 662 people. There was no evidence of differences in ADHD treatment adherence, substance use, SUD symptom change, or substance abstin…"
     },
     {
       "id": "10.1007/s10803-026-07560-5",
@@ -9254,31 +9234,6 @@
       "framing": "Neurodiversity-informed"
     },
     {
-      "id": "10.1177/10870547261483444",
-      "title": "Clinically Meaningful Within-Patient Change in Core Attention-Deficit/Hyperactivity Disorder Symptoms in Children and Adolescents Treated With Centanafadine: Results From Two Phase 3 Randomized Clinical Trials",
-      "authors": [
-        "Caroline L. Ward",
-        "Dorothee Oberdhan",
-        "Na Jin",
-        "Taisa Skubiak",
-        "Judy van Stralen",
-        "Gregory W. Mattingly",
-        "Ann C. Childress"
-      ],
-      "journal": "Journal of Attention Disorders",
-      "year": 2026,
-      "published_date": "2026-09-23",
-      "doi": "10.1177/10870547261483444",
-      "url": "https://doi.org/10.1177/10870547261483444",
-      "neurotype": [
-        "ADHD"
-      ],
-      "domains": [
-        "Healthcare"
-      ],
-      "abstract": "Background: Attention-deficit/hyperactivity disorder (ADHD) is characterized by core symptoms of inattention, hyperactivity, and impulsivity that are persistent and can interfere with daily functioning. Centanafadine is a norepinephrine, dopamine, and serotonin reuptake inhibitor (NDSRI) and cental nervous symstem simulant recently FDA approved for the treatment of ADHD in both adult and pediatric patients. This secondary analysis explores the efficacy of centanafadine for the treatment of ADHD core symptoms as measured by the clinical scales, Conners 3–Parent Short and Conners 3–Self-Report Short, in a children and adolescents over 6 weeks of treatment. Methods: Two phase 3, multicenter, randomized, double-blind, placebo-controlled trials were conducted in the United States and Canada (children: NCT05428033; adolescents: NCT05257265).This analysis included children (6–12 years) or adolescents (13–17 years) with a primary diagnosis of ADHD randomized (1:1:1) to receive once-daily extended-release high-dose centanafadine, low-dose centanafadine, or placebo for 6 weeks without initial titration. Secondary outcomes presented here include the change from baseline in Conners 3–Parent Sh…"
-    },
-    {
       "id": "10.1007/s10803-026-07542-7",
       "title": "Compassion-Focused Therapy for Mothers of Children With Autism Spectrum Disorder: Impact on Parental Burnout, Self-Criticism, and Psychological Distress",
       "authors": [
@@ -10330,34 +10285,6 @@
       "framing": "Medical or diagnostic framing"
     },
     {
-      "id": "10.1177/10870547261483457",
-      "title": "Electroencephalographic Signatures of Methylphenidate in ADHD: A Systematic Review and 10 Recommendations for Future Research",
-      "authors": [
-        "Declan M. Quinn",
-        "Clodagh Earley",
-        "Iulia-Mara Scarlat",
-        "Robert Whelan",
-        "Jane McGrath"
-      ],
-      "journal": "Journal of Attention Disorders",
-      "year": 2026,
-      "published_date": "2026-09-08",
-      "doi": "10.1177/10870547261483457",
-      "url": "https://doi.org/10.1177/10870547261483457",
-      "neurotype": [
-        "ADHD"
-      ],
-      "domains": [
-        "Communication",
-        "Sensory environment"
-      ],
-      "tags": [
-        "communication",
-        "sensory"
-      ],
-      "abstract": "Objective: Methylphenidate is the first-line treatment for ADHD, yet its neurocognitive mechanisms remain incompletely understood. Electroencephalography (EEG) has been used to examine methylphenidate’s effects on brain function and has been proposed as a potential tool for monitoring treatment response. This systematic review addressed whether EEG can (a) clarify methylphenidate’s neurocognitive mechanisms and (b) serve as a biomarker of treatment response. Methods: A PRISMA-compliant systematic review (PROSPERO: CRD42024538039) searched six databases for English-language studies published after 1994. Included studies involved individuals with ADHD, used within-subject designs with acute methylphenidate administration, and collected resting-state or task-based EEG. Assessment of study quality and risk of bias assessment was conducted. Results: Forty-four studies were included. The most consistent finding was an increase in P3 amplitude following methylphenidate administration, observed in eleven of twenty P3 studies. In contrast, there was little evidence to support effects on early sensory processing, movement planning or response monitoring event-related potentials. Findings fro…"
-    },
-    {
       "id": "10.1007/s10803-026-07505-y",
       "title": "Multidimensional Correlates of Mental Health and Quality of Life in Chinese Caregivers of Preschool-Aged Autistic Children",
       "authors": [
@@ -10519,39 +10446,6 @@
         "Mental health"
       ],
       "abstract": "Objective: Although ADHD is characterized as a lifelong condition, emerging evidence indicates that symptom severity can fluctuate day-to-day. In this study, we examined whether these fluctuations are directionally associated with fluctuations in perceived stress, using 28 days of ecological momentary assessment data. Method: Participants were 187 undergraduate students (M age = 19.7 years; 78% women). We estimated temporal, contemporaneous, and between-subject networks. Results: At the sum-score level, ADHD and perceived stress were consistently positively associated across all three network types. In analyses of ADHD symptoms and perceived stress, increases in ADHD-related concentration difficulties and procrastination were associated with higher levels of perceived stress on the following day. Conversely, increases in perceived stress, particularly feelings of lacking control, were associated with elevated ADHD symptoms the next day. In the contemporaneous network, ADHD-related procrastination, restlessness, and concentration difficulties showed the strongest associations with perceived stress. These symptoms were also prominent in the between-person network, which additionally…"
-    },
-    {
-      "id": "10.1177/25739581261482021",
-      "title": "It Is Literally Saving Me Spoons: Autistic People’s Experiences of Eating and Feeding Disorders—A Photovoice Study",
-      "authors": [
-        "Kyle Buchan",
-        "Ellen Maloney",
-        "Fiona Duffy",
-        "Michelle Sader",
-        "Emy Nimbley",
-        "Sarah Kettley",
-        "Helen Sharpe",
-        "Karri Gillespie-Smith"
-      ],
-      "journal": "Autism in Adulthood",
-      "year": 2026,
-      "published_date": "2026-09-03",
-      "doi": "10.1177/25739581261482021",
-      "url": "https://doi.org/10.1177/25739581261482021",
-      "neurotype": [
-        "Autism"
-      ],
-      "domains": [
-        "Emergency care",
-        "Healthcare",
-        "Sensory environment"
-      ],
-      "tags": [
-        "lived experience",
-        "sensory"
-      ],
-      "abstract": "Background: Despite the high prevalence of eating disorders (EDs) in Autistic people, few qualitative studies explore this overlap beyond Autistic women with anorexia nervosa (AN). Methods: We used Photovoice to explore the experiences of Autistic people with EDs across diverse genders and ED typologies. Our final sample included 14 Autistic individuals (male n = 3, female n = 8, gender-queer n = 3; m = 31.07 years). Participants completed five workshops across four groups ( n = 20 group sessions), capturing images that best represented their ED experiences and discussing them with their group. We conducted content analysis on the images and inductive-reflexive thematic analysis on the workshop transcripts, Microsoft Teams messages, and image narratives. Results: Our analysis produced five key themes: (1) Autistic identity: how autism diagnoses shape ED experiences and perceptions of normality; (2) the “overwhelm bucket”: how cognitive and sensory overload trigger ED behaviors; (3) diagnostic intersectionality: how traits interact across Autism, EDs, and co-occurring diagnoses, complicating clinical separation; (4) “go without me” (social consequences): how ED-driven social withdra…",
-      "framing": "Neurodiversity-informed"
     }
   ]
 }
